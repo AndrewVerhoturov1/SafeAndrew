@@ -2,21 +2,21 @@
 id: source-ean-pns-cidp-2021-card
 ntype: scientific-review
 status: active
-updated: 2026-10-05
+updated: 2026-12-09
 source_kind: controlled-source-card
 source_stage: 1
 original_immutable: true
 selection_mode: full
 source_storage: url
-source_file: ""
+source_file: "pubmed-xml/PMID_34327760.xml"
 source_url: "https://onlinelibrary.wiley.com/doi/full/10.1111/ene.14959"
-source_sha256: "не применимо"
-source_size_bytes:
-retrieved: 2026-10-05
+source_sha256: "7c552f0c429595c3b68fd22c82226e6b78cb5bcff584f0ad3e4038d1ab034c97"
+source_size_bytes: 65691
+retrieved: 2026-12-09
 organization: "European Academy of Neurology; Peripheral Nerve Society"
 authors: "Van den Bergh PYK et al."
 year: 2021
-version: "Second revision; corrected online version"
+version: "Second revision; corrected online 2021-12-18; Erratum Eur J Neurol 2022;29(4):1288 (PMID 35032084)"
 doi: "10.1111/ene.14959"
 pmid: "34327760"
 isbn: ""
@@ -39,11 +39,10 @@ license: "Free Access on Wiley; copyright © 2021 European Academy of Neurology 
 - **Точное местоположение / URL:** https://onlinelibrary.wiley.com/doi/full/10.1111/ene.14959
 - **PDF:** https://onlinelibrary.wiley.com/doi/pdf/10.1111/ene.14959
 - **PubMed:** https://pubmed.ncbi.nlm.nih.gov/34327760/
-- **Дата получения / доступа:** 2026-10-05
-- **Размер, байт:** не применимо
-- **SHA-256:** не применимо
-- **Проверка целостности:** не применимо для URL
-- **Полнота полученного источника:** полный официальный HTML
+- **Дата получения / доступа:** 2026-10-05 (радар `Erratum/CommentIn` и сверка XML в сейфе — `2026-12-09`)
+- **Каноническая запись PubMed XML в локальном сейфе:** `pubmed-xml/PMID_34327760.xml` (`65 691` байт, `SHA-256`: `7c552f0c429595c3b68fd22c82226e6b78cb5bcff584f0ad3e4038d1ab034c97`)
+- **Проверка целостности:** `совпадает` для локальной записи PubMed XML; полный HTML/PDF издателя хранится по официальному URL Wiley
+- **Полнота полученного источника:** полный официальный HTML Wiley + каноническая запись PubMed XML
 - **Язык оригинала:** английский
 
 ### Сопубликованная версия
@@ -72,11 +71,10 @@ license: "Free Access on Wiley; copyright © 2021 European Academy of Neurology 
 - **Режим доступа:** Free Access
 - **Правообладатель:** © 2021 European Academy of Neurology and Peripheral Nerve Society
 
-### Версия
+### Версия, официальный Erratum и редакционный комментарий (`CommentsCorrections`)
 
-Используется текущая исправленная онлайн-версия. На странице Wiley указана коррекция от **18.12.2021** для Table 3: из раздела Possible CIDP удалена фраза "but in only one nerve".
-
-Для формальных критериев следует использовать именно текущую исправленную версию, а не случайную раннюю копию PDF.
+1. **Официальный печатный `ErratumIn` — `PMID 35032084`:** *Eur J Neurol*. `2022 Apr;29(4):1288` (электронная публикация `2022-01-14`), `DOI 10.1111/ene.15225` (в локальном сейфе `pubmed-xml/PMID_35032084.xml`, `3 025` байт, `SHA-256`: `2dd3f7090a97e6983f31a1908aecc0e763e6e154cfdc02b2a1a6a75b50d9761a`). Одновременно выпущен параллельный Erratum к сопубликации в *J Peripher Nerv Syst* (`2022 Mar;27(1):94`, `DOI 10.1111/jns.12479`, `ErratumFor PMID 34085743`). Этот печатный Erratum официально закрепляет онлайн-коррекцию Wiley от **18.12.2021** для **Table 3** (сенсорные критерии): из строки *Possible CIDP* удалена ошибочная фраза `"but in only one nerve"`. Для формальной проверки ЭНМГ необходимо применять только исправленную редакцию (после `Erratum PMID 35032084`), а не ранние неисправленные PDF лета–осени 2021 года.
+2. **Сопроводительный редакционный `CommentIn` — `PMID 34152068`:** Vallat J.-M., Mathis S., Magy L. *Diagnosis and treatment of chronic inflammatory demyelinating polyneuropathy: A "grand cru" of updated data*. *Eur J Neurol*. `2021 Nov;28(11):3545–3546` (epub `2021-07-03`), `DOI 10.1111/ene.14989` (в локальном сейфе `pubmed-xml/PMID_34152068.xml`, `6 025` байт, `SHA-256`: `9e522c0b3240eec14d2fc3f9faf093a725fa0665176852c69f72cc95df66c66d`) — комментарий французского референс-центра редких периферических нейропатий (Лимож / Бордо), подчёркивающий патоморфологическое отделение макрофаг-опосредованной сегментарной демиелинизации при истинной CIDP от аутоиммунных нодопатий (`anti-NF155`, `anti-CNTN1`, `anti-Caspr1`), парапротеинемических нейропатий и нейропатий при лимфомах.
 
 ## 3. Режим отбора этапа 1
 
@@ -136,11 +134,10 @@ license: "Free Access on Wiley; copyright © 2021 European Academy of Neurology 
 
 ## 8. Связанные темы этапа 3
 
-Пока не созданы. После добавления независимых источников планируются:
-
-- Формальная проверка CIDP по EAN-PNS 2021;
-- Как отличать аксональное замедление от первичной демиелинизации;
-- Качество и сопоставимость ЭНМГ между лабораториями.
+- [[07 Научная база/Темы/CIDP — формальное применение критериев EAN-PNS 2021]]
+- [[07 Научная база/Темы/CIDP — диагностические ловушки и защита от пере- и недодиагностики]]
+- [[07 Научная база/Темы/Когда после ЭНМГ искать autoimmune nodopathy]]
+- [[07 Научная база/Темы/ЭНМГ — первичная демиелинизация против вторичного замедления]]
 
 ## 9. Версии и замены
 
