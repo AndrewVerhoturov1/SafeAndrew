@@ -77,9 +77,15 @@ def strip_code_fences(text: str) -> str:
     return no_inline
 
 
-def classify_reading_depth(card_name: str, text: str) -> str:
+def classify_reading_depth(card_name: str, text: str, fm: dict[str, Any] | None = None) -> str:
     if "выдержки.md" in card_name:
         return "legacy_extract"
+    if fm:
+        rd = str(fm.get("reading_depth", "")).strip().lower()
+        if rd in ("full_text", "targeted_sections", "full_or_sections"):
+            return "full_or_sections"
+        if rd in ("abstract_only", "abstract_or_snippets", "abstract"):
+            return "abstract_or_snippets"
     low = text.lower()
     m_comp = re.search(r"полнота[^:\n]*:\*\*\s*([^\n]+)", low)
     cline = m_comp.group(1) if m_comp else ""
@@ -294,7 +300,7 @@ def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool =
         nbk_list = re.findall(r"\bNBK\d{4,9}\b", txt, re.I)
         nbk_id = orig.get("nbk_id") or (nbk_list[0].upper() if nbk_list else "")
 
-        depth = classify_reading_depth(Path(c_rel).name, txt)
+        depth = classify_reading_depth(Path(c_rel).name, txt, fm)
         full_orig = orig.get("full_original") or None
 
         card_sha_match = re.search(r"\b([0-9a-fA-F]{64})\b", txt)
