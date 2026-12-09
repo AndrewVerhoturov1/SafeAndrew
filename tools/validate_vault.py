@@ -3,16 +3,16 @@
 SafeAndrew 2.0 — Автоматический валидатор целостности хранилища и сборщик evidence-index.json.
 
 Проверяет (0 внешних pip-зависимостей, стандартная библиотека Python 3):
-1. Наличие и корректность YAML-свойств (`id`, `ntype`, `status`, `updated`) во всех документах базы.
+1. Наличие и корректность YAML-свойств (`id`, `ntype`, `status`, `updated`) во всех активных документах базы.
 2. Глобальную уникальность машинных `id` по всему репозиторию.
 3. Целостность внутренних ссылок Obsidian `[[Файл#Якорь|Текст]]` и стандартных относительных
-   Markdown-ссылок `[Текст](путь.md)` (для веб-витрины GitHub).
-4. Отсутствие случайных дублей `DOI` и `PMID` среди карточек `07 Научная база/Источники/`.
-5. Собирает (при флаге `--write-index`) единый машиночитаемый граф `07 Научная база/evidence-index.json`,
-   объединяющий метаданные карточек, связи с производными разборами и темами, результаты локального
-   сейфа оригиналов `SafeAndrew-Originals/originals-manifest.json` (`SHA-256`, наличие полного XML/PDF,
-   флаг `upgrade_ready` для карточек, ранее читавшихся только по аннотациям) и статус радара
-   `Erratum / Retraction / CommentIn` без публикации локальных путей Windows.
+   Markdown-ссылок `[Текст](путь.md)` (для веб-витрины GitHub), а также изоляцию исторического контура
+   `99 Архив/` от активных боевых разделов (`ARCHIVE_LEAK`).
+4. При флаге `--include-archive` — валидность YAML frontmatter, глобальную уникальность `id`,
+   строгий статус `status: archived` и наличие баннера `> [!WARNING]` во всех файлах `99 Архив/`.
+5. Отсутствие случайных дублей `DOI` и `PMID` среди карточек `07 Научная база/Источники/`.
+6. Собирает (при флаге `--write-index`) единый машиночитаемый граф `07 Научная база/evidence-index.json`,
+   индексирующий исключительно активный боевой контур (без `99 Архив/`).
 """
 
 from __future__ import annotations
@@ -29,6 +29,8 @@ from typing import Any
 DEFAULT_VAULT = Path(r"D:\Codex+opencode_new\Proect_C_O\SafeAndrew")
 DEFAULT_ORIGINALS = Path(r"D:\Codex+opencode_new\Proect_C_O\SafeAndrew-Originals")
 
+ARCHIVE_DIR_NAME = "99 Архив"
+
 SKIP_YAML_PREFIXES = (
     ".agents/",
     "docs/",
@@ -39,6 +41,32 @@ SKIP_YAML_ROOT_FILES = {
     "AGENTS.md",
     "README.md",
 }
+
+ARCHIVE_LINK_ALLOWLIST = {
+    "README.md",
+    "00 Главная.md",
+    "AGENTS.md",
+    "system/AI_AGENT_ENTRYPOINT.md",
+    ".agents/skills/research-medical-hypothesis/SKILL.md",
+}
+
+
+def is_immutable_historical_record(rel: str) -> bool:
+    return (
+        (rel.startswith("02 Первичные документы/") and rel != "02 Первичные документы/README.md")
+        or (rel.startswith("01 Медицинская картина/") and "со слов пациента" in rel)
+        or rel.startswith("09 Ежедневный контроль/")
+        or rel.startswith("07 Научная база/Источники/")
+        or (rel.startswith("07 Научная база/Производные/") and rel != "07 Научная база/Производные/README.md")
+    )
+
+
+def _is_within(path: Path, root: Path) -> bool:
+    try:
+        path.relative_to(root)
+        return True
+    except ValueError:
+        return False
 
 
 def parse_frontmatter(text: str) -> tuple[bool, dict[str, Any]]:
@@ -115,16 +143,38 @@ def classify_reading_depth(card_name: str, text: str, fm: dict[str, Any] | None 
     return "full_or_sections"
 
 
-def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool = False) -> tuple[int, dict[str, Any]]:
+def validate_and_index(
+    vault_dir: Path,
+    originals_dir: Path,
+    write_index: bool = False,
+    include_archive: bool = False,
+) -> tuple[int, dict[str, Any]]:
+    vault_dir = vault_dir.resolve()
+    archive_dir = vault_dir / ARCHIVE_DIR_NAME
+    archive_root = archive_dir.resolve()
+
     md_files: list[Path] = []
     for dirpath, dirnames, filenames in os.walk(vault_dir):
-        dirnames[:] = [d for d in dirnames if d not in (".git", ".obsidian", "__pycache__", ".workpack")]
+        dirnames[:] = [
+            d
+            for d in dirnames
+            if d not in (".git", ".obsidian", "__pycache__", ".workpack", ARCHIVE_DIR_NAME)
+        ]
         for fn in filenames:
             if fn.endswith(".md"):
                 md_files.append(Path(dirpath) / fn)
     md_files.sort()
 
-    # Build lookup maps for Obsidian WikiLink resolution
+    archive_md_files: list[Path] = []
+    if archive_dir.exists():
+        for dirpath, dirnames, filenames in os.walk(archive_dir):
+            dirnames[:] = [d for d in dirnames if d not in (".git", ".obsidian", "__pycache__", ".workpack")]
+            for fn in filenames:
+                if fn.endswith(".md"):
+                    archive_md_files.append(Path(dirpath) / fn)
+        archive_md_files.sort()
+
+    # Build lookup maps for active Obsidian WikiLink resolution
     rel_no_ext_set: set[str] = set()
     rel_exact_set: set[str] = set()
     stem_map: dict[str, list[str]] = {}
@@ -137,11 +187,27 @@ def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool =
         stem_map.setdefault(p.stem, []).append(rel)
         stem_map.setdefault(p.stem.lower(), []).append(rel)
 
+    # Build lookup maps for isolated 99 Архив/ files
+    archive_rel_set: set[str] = set()
+    archive_no_ext_set: set[str] = set()
+    archive_stem_map: dict[str, list[str]] = {}
+    for p in archive_md_files:
+        rel = str(p.relative_to(vault_dir)).replace("\\", "/")
+        archive_rel_set.add(rel)
+        archive_rel_set.add(rel.lower())
+        rel_no_ext = rel[:-3] if rel.endswith(".md") else rel
+        archive_no_ext_set.add(rel_no_ext)
+        archive_no_ext_set.add(rel_no_ext.lower())
+        if p.stem.lower() != "readme":
+            archive_stem_map.setdefault(p.stem.lower(), []).append(rel)
+
     id_seen: dict[str, str] = {}
     duplicate_ids: list[tuple[str, str, str]] = []
     yaml_warnings: list[str] = []
     broken_wikilinks: list[tuple[str, str]] = []
     broken_mdlinks: list[tuple[str, str]] = []
+    archive_leaks: list[tuple[str, str]] = []
+    archive_errors: list[str] = []
 
     file_frontmatters: dict[str, dict[str, Any]] = {}
     file_texts: dict[str, str] = {}
@@ -179,7 +245,31 @@ def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool =
             if target_norm.endswith(".md"):
                 target_norm = target_norm[:-3]
             rel_candidate = (p.parent / (target_norm + ".md")).resolve()
-            found_rel = rel_candidate.exists()
+            cand_in_archive = _is_within(rel_candidate, archive_root)
+            explicit_archive_wl = (
+                cand_in_archive
+                or target_norm.lower() == ARCHIVE_DIR_NAME.lower()
+                or target_norm.lower().startswith(ARCHIVE_DIR_NAME.lower() + "/")
+                or ("/" + ARCHIVE_DIR_NAME.lower() + "/") in ("/" + target_norm.lower())
+            )
+
+            if explicit_archive_wl:
+                exists_in_archive = (
+                    (cand_in_archive and rel_candidate.is_file())
+                    or target_norm in archive_no_ext_set
+                    or target_norm.lower() in archive_no_ext_set
+                    or any(
+                        r.endswith("/" + target_norm) or r.endswith("/" + target_norm.lower())
+                        for r in archive_no_ext_set
+                    )
+                )
+                if not exists_in_archive:
+                    broken_wikilinks.append((rel, raw_wl))
+                elif rel not in ARCHIVE_LINK_ALLOWLIST:
+                    archive_leaks.append((rel, f"[[{raw_wl}]]"))
+                continue
+
+            found_rel = rel_candidate.is_file() and not cand_in_archive
             found_suffix = any(r.endswith("/" + target_norm) or r.endswith("/" + target_norm.lower()) for r in rel_no_ext_set)
             if (
                 not found_rel
@@ -189,7 +279,12 @@ def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool =
                 and target_norm not in stem_map
                 and target_norm.lower() not in stem_map
             ):
-                broken_wikilinks.append((rel, raw_wl))
+                stem_key = Path(target_norm).name.lower()
+                if stem_key in archive_stem_map:
+                    if not is_immutable_historical_record(rel):
+                        archive_leaks.append((rel, f"[[{raw_wl}]]"))
+                else:
+                    broken_wikilinks.append((rel, raw_wl))
 
         # Check relative Markdown links [label](path.md)
         for m_md in re.finditer(r"(?<!!)\[[^\]]+\]\(([^)\n]+)\)", clean_txt):
@@ -200,8 +295,50 @@ def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool =
             if not href_path:
                 continue
             resolved = (p.parent / href_path).resolve()
+            href_norm_low = href_path.replace("\\", "/").lower()
+            res_in_archive = _is_within(resolved, archive_root)
+            explicit_archive_md = (
+                res_in_archive
+                or href_norm_low == ARCHIVE_DIR_NAME.lower()
+                or href_norm_low.startswith(ARCHIVE_DIR_NAME.lower() + "/")
+                or ("/" + ARCHIVE_DIR_NAME.lower() + "/") in ("/" + href_norm_low + "/")
+            )
+            if explicit_archive_md:
+                if not (res_in_archive and resolved.is_file()):
+                    broken_mdlinks.append((rel, href))
+                elif rel not in ARCHIVE_LINK_ALLOWLIST:
+                    archive_leaks.append((rel, href))
+                continue
+
             if not resolved.exists():
                 broken_mdlinks.append((rel, href))
+
+    if include_archive:
+        for p in archive_md_files:
+            arch_rel = str(p.relative_to(vault_dir)).replace("\\", "/")
+            arch_txt = p.read_text(encoding="utf-8", errors="replace")
+            has_fm, fm = parse_frontmatter(arch_txt)
+            if not has_fm:
+                archive_errors.append(f"{arch_rel}: отсутствует валидный YAML frontmatter")
+            else:
+                for req_k in ("id", "ntype", "status", "updated"):
+                    if not str(fm.get(req_k, "")).strip():
+                        archive_errors.append(f"{arch_rel}: пустое или отсутствующее поле YAML '{req_k}'")
+                if fm.get("status") != "archived":
+                    archive_errors.append(
+                        f"{arch_rel}: статус YAML должен быть 'archived' (получено: '{fm.get('status')}')"
+                    )
+                arch_id = str(fm.get("id", "")).strip()
+                if arch_id:
+                    if arch_id in id_seen:
+                        duplicate_ids.append((arch_id, id_seen[arch_id], arch_rel))
+                        archive_errors.append(
+                            f"{arch_rel}: дублирующийся YAML id '{arch_id}' (уже занят в {id_seen[arch_id]})"
+                        )
+                    else:
+                        id_seen[arch_id] = arch_rel
+            if "> [!WARNING]" not in arch_txt:
+                archive_errors.append(f"{arch_rel}: отсутствует предупреждающий баннер '> [!WARNING]'")
 
     # Load SafeAndrew-Originals manifest if present
     orig_by_id: dict[str, dict[str, Any]] = {}
@@ -366,10 +503,15 @@ def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool =
 
     print("=== SafeAndrew Vault Validation Report ===")
     print(f"Markdown files scanned : {len(md_files)}")
+    if include_archive:
+        print(f"Archive MD files       : {len(archive_md_files)} (errors: {len(archive_errors)})")
+    else:
+        print(f"Archive MD files       : {len(archive_md_files)} (isolated; pass --include-archive to validate)")
     print(f"Unique IDs             : {len(id_seen)} (duplicates: {len(duplicate_ids)})")
     print(f"YAML warnings          : {len(yaml_warnings)}")
     print(f"Broken [[WikiLinks]]   : {len(broken_wikilinks)}")
     print(f"Broken Markdown links  : {len(broken_mdlinks)}")
+    print(f"Archive leaks          : {len(archive_leaks)}")
     print(f"Duplicate DOIs         : {len(dup_dois)}")
     print(f"Duplicate PMIDs        : {len(dup_pmids)}")
     print("Index stats            :", json.dumps(index_payload["stats"], ensure_ascii=False))
@@ -382,12 +524,24 @@ def validate_and_index(vault_dir: Path, originals_dir: Path, write_index: bool =
         print(f"  [BROKEN WIKILINK] {src_f} -> [[{wl}]]")
     for src_f, ml in broken_mdlinks[:20]:
         print(f"  [BROKEN MDLINK]   {src_f} -> ({ml})")
+    for src_f, lnk in archive_leaks[:20]:
+        print(f"  [ARCHIVE_LEAK] {src_f} -> {lnk}")
+    for ae in archive_errors[:20]:
+        print(f"  [ARCHIVE_ERROR] {ae}")
     for d, fls in dup_dois.items():
         print(f"  [DUP DOI]  {d}: {fls}")
     for p, fls in dup_pmids.items():
         print(f"  [DUP PMID] {p}: {fls}")
 
-    hard_errors = len(duplicate_ids) + len(broken_wikilinks) + len(broken_mdlinks)
+    hard_errors = (
+        len(duplicate_ids)
+        + len(broken_wikilinks)
+        + len(broken_mdlinks)
+        + len(archive_leaks)
+        + len(dup_dois)
+        + len(dup_pmids)
+        + len(archive_errors)
+    )
     return (1 if hard_errors > 0 else 0), index_payload
 
 
@@ -397,9 +551,19 @@ def main() -> None:
     ap.add_argument("--originals-dir", default=str(DEFAULT_ORIGINALS))
     ap.add_argument("--write-index", action="store_true", help="Write 07 Научная база/evidence-index.json")
     ap.add_argument("--strict", action="store_true", help="Return non-zero exit code on broken links or duplicate IDs")
+    ap.add_argument(
+        "--include-archive",
+        action="store_true",
+        help="Also validate YAML frontmatter, unique IDs, status: archived, and warning banner in 99 Архив/",
+    )
     args = ap.parse_args()
 
-    code, _ = validate_and_index(Path(args.vault_dir), Path(args.originals_dir), write_index=args.write_index)
+    code, _ = validate_and_index(
+        Path(args.vault_dir),
+        Path(args.originals_dir),
+        write_index=args.write_index,
+        include_archive=args.include_archive,
+    )
     if args.strict and code != 0:
         sys.exit(code)
 

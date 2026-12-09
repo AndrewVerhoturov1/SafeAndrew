@@ -36,7 +36,7 @@ architecture:
     validator_tool: tools/validate_vault.py
     harvester_tool: tools/harvest_sources.py
 metrics:
-  as_of: 2026-12-09
+  as_of: 2026-12-10
   primary_medical_document_cards: 86
   medical_domains_count: 5
   scientific_sources_total: 221
@@ -46,7 +46,8 @@ metrics:
     - ja
     - de
   derived_russian_reviews_total: 221
-  topic_syntheses_total: 45
+  topic_syntheses_total: 40
+  archived_historical_files_isolated: 57
   local_verified_sha256_originals: 150
   pubmed_errata_and_comments_tracked: 27
   agent_skills_target_contour: 8
@@ -65,6 +66,7 @@ medical_policy:
   uncertainty_must_be_explicit: true
   diagnostic_blind_spots_must_be_explicit: true
   emergency_risk_must_be_highlighted: true
+  archive_dir_excluded_from_clinical_reasoning: "99 Архив"
 entry_points:
   - README.md
   - AGENTS.md
@@ -74,4 +76,4 @@ entry_points:
   - 10 Врачи и приёмы/README.md
   - system/medical-domains.yaml
   - .agents/skills/SKILLS_INDEX.md
-updated: 2026-12-09
+updated: 2026-12-10
