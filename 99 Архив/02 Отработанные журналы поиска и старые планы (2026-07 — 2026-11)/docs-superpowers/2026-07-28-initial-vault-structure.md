@@ -1,3 +1,14 @@
+---
+id: archive-superpowers-2026-07-28-initial-vault-structure
+ntype: engineering-plan
+status: archived
+updated: 2026-07-28
+---
+
+> [!WARNING]
+> **ИСТОРИЧЕСКИЙ АРХИВ (выведен из боевого контура в декабре 2026 г., SafeAndrew 2.0).**
+> Этот документ содержит промежуточные до-декабрьские оценки, старые планы или черновые выводы до получения осенних анализов 2026 г. и расширения научной базы до 221 источника. **НЕ использовать для врачебных решений и клинических выводов ИИ-агентов.** Актуальная замена: `07 Научная база/Мастер-план 2026-12-09 — доведение SafeAndrew до эталонного состояния.md` и `system/repo-context.yaml`.
+
 # Initial SafeAndrew Vault Structure Implementation Plan
 
 > **For agentic workers:** Execute this plan task-by-task and verify every created file and link.
