@@ -1,7 +1,7 @@
 ---
 id: literature-plan-agid-autoimmune-autonomic
 ntype: scientific-review
-status: active
+status: archived
 updated: 2026-10-08
 source_kind: literature-acquisition-plan
 confidence: curated
@@ -11,6 +11,10 @@ tags:
   - autonomic-neuropathy
   - neurogastroenterology
 ---
+
+> [!WARNING]
+> **ИСТОРИЧЕСКИЙ АРХИВ (выведен из боевого контура в декабре 2026 г., SafeAndrew 2.0).**
+> Этот документ содержит промежуточные до-декабрьские оценки, старые планы или черновые выводы до получения осенних анализов 2026 г. и расширения научной базы до 221 источника. **НЕ использовать для врачебных решений и клинических выводов ИИ-агентов.** Актуальная замена: `07 Научная база/README.md`, `07 Научная база/evidence-index.json` и `07 Научная база/Мастер-план 2026-12-09 — доведение SafeAndrew до эталонного состояния.md`.
 
 # План пополнения научной базы — AGID и аутоиммунная дисавтономия
 
