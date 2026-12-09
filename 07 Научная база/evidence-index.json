@@ -2,15 +2,15 @@
   "schema_version": 2,
   "repository": "AndrewVerhoturov1/SafeAndrew",
   "stats": {
-    "total_vault_markdown_files": 614,
-    "source_cards": 181,
-    "derived_reviews": 181,
-    "topic_syntheses": 41,
-    "reading_depth_full_or_sections": 131,
-    "reading_depth_abstract_or_snippets": 49,
-    "local_full_originals_verified_sha256": 113,
+    "total_vault_markdown_files": 698,
+    "source_cards": 221,
+    "derived_reviews": 221,
+    "topic_syntheses": 45,
+    "reading_depth_full_or_sections": 168,
+    "reading_depth_abstract_or_snippets": 52,
+    "local_full_originals_verified_sha256": 150,
     "abstract_cards_now_upgrade_ready": 6,
-    "cards_with_pubmed_errata_or_comments": 18
+    "cards_with_pubmed_errata_or_comments": 27
   },
   "sources": [
     {
@@ -380,7 +380,9 @@
       "topic_paths": [
         "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md",
         "07 Научная база/Темы/Генетическая стратегия — нейропатия плюс тяжёлая дисмоторика ЖКТ.md",
-        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md"
+        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
       ]
     },
     {
@@ -1272,7 +1274,9 @@
         "07 Научная база/Производные/Basilisco 2024 — adult CIPO — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md"
+        "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
       ]
     },
     {
@@ -1357,7 +1361,9 @@
       "topic_paths": [
         "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md",
         "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
-        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md"
+        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -2003,7 +2009,8 @@
       ],
       "topic_paths": [
         "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md",
-        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md"
+        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
       ]
     },
     {
@@ -2556,7 +2563,9 @@
         "07 Научная база/Производные/Nightingale 2020 — тяжёлая дисмоторика тонкой кишки — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md"
+        "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -2583,7 +2592,10 @@
         "07 Научная база/Производные/Nightingale 2022 — потери жидкости при илеостоме — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md"
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -2652,7 +2664,8 @@
         "07 Научная база/Производные/Ozata 2024 — наблюдаемые показатели и повторные госпитализации — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md"
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -2735,7 +2748,8 @@
         "07 Научная база/Производные/Pedersen 2019 — разовый натрий мочи и потери соли — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md"
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -2790,7 +2804,10 @@
       ],
       "topic_paths": [
         "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md",
-        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md"
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -3177,7 +3194,9 @@
       ],
       "topic_paths": [
         "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md",
-        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md"
+        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -3593,7 +3612,9 @@
         "07 Научная база/Производные/Di Nardo-Stanghellini-De Giorgio 2023 — фармакологическая и нутритивная терапия CIPO — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
       ]
     },
     {
@@ -3701,6 +3722,7 @@
         "07 Научная база/Производные/HAS PNDS 2021 — хроническая кишечная псевдообструкция POIC MaRDi-FIMATHO — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
         "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
       ]
     },
@@ -3755,6 +3777,7 @@
         "07 Научная база/Производные/Sabbagh-Amiot-Joly 2013 — хирургическая тактика без трансплантации у 63 взрослых с CIPO — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
         "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
       ]
     },
@@ -3918,6 +3941,8 @@
         "07 Научная база/Производные/Ohkubo-Nakajima 2024 — РКИ фазы IIa рифаксимина при взрослой CIPO — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md",
         "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
       ]
     },
@@ -3999,6 +4024,7 @@
         "07 Научная база/Производные/Tanaka-Ohkubo-Nakajima 2023 — естественное течение взрослой CIPO и потребность в паллиативной помощи — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
         "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
       ]
     },
@@ -4784,7 +4810,8 @@
         "07 Научная база/Производные/Berger 2022 — руководство ESPEN по микронутриентам — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md"
+        "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -4817,7 +4844,8 @@
         "07 Научная база/Производные/Berger 2024 — краткое практическое руководство ESPEN по микронутриентам — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md"
+        "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -4979,7 +5007,10 @@
         "07 Научная база/Производные/Overton-Bunik 2025 — тиамин желудочно-кишечный бери-бери и холинергическая передача — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md"
+        "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md",
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md",
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md",
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
       ]
     },
     {
@@ -5034,6 +5065,1195 @@
       ],
       "topic_paths": [
         "07 Научная база/Темы/Витамины B1 и A-D-E-K, микроэлементы и органические кислоты при илеостоме и кишечном стазе.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-berger-langebrake-2024-ostomy-drug-therapy-best-practice-card",
+      "card_path": "07 Научная база/Источники/Berger-Langebrake 2024 — оптимизация лекарственной терапии и лекарственных форм при стоме — карточка источника.md",
+      "title": "Berger & Langebrake 2024 — оптимизация лекарственной терапии и лекарственных форм при стоме — карточка источника",
+      "authors": "Berger Vivien; Reeh Matthias; Scherer Martin; Härterich Steffen; Möller Sven; Wansing Eva-Maria Anette; van der Linde Annika; Langebrake Claudia",
+      "organization": "Hospital Pharmacy, Department of General, Visceral and Thoracic Surgery, Department of Primary Medical Care and Department of Stem Cell Transplantation, University Medical Center Hamburg-Eppendorf (UKE), Hamburg, Germany",
+      "year": "2024",
+      "language": "en",
+      "doi": "10.1371/journal.pone.0305047",
+      "pmid": "38843261",
+      "pmcid": "PMC11156294",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11156294/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "434d6a521d97f0e164f8fed62fbba1a009bff5478f058ecf7c09cbc10f537dbb",
+      "original_size_bytes": 130706,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Berger-Langebrake 2024 — оптимизация лекарственной терапии и лекарственных форм при стоме — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-foerster-lamprecht-berg-2026-aldosterone-urine-na-k-targets-card",
+      "card_path": "07 Научная база/Источники/Foerster-Lamprecht-Berg 2026 — альдостерон натрий мочи и отношение Na-K при кишечной недостаточности — карточка источника.md",
+      "title": "Foerster, Lamprecht & Berg 2026 — альдостерон, натрий мочи и отношение Na/K при кишечной недостаточности — карточка источника",
+      "authors": "Foerster Robert H; Lamprecht Georg; Sørensen Mads V; Leipziger Jens; Berg Peder",
+      "organization": "Division of Gastroenterology and Endocrinology, Department of Medicine II, Rostock University Medical Center, Rostock, Germany; Department of Biomedicine, Aarhus University, Aarhus, Denmark",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.3389/fnut.2026.1864539",
+      "pmid": "42523547",
+      "pmcid": "PMC13407092",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13407092/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "a44d785ac54067a4f6ff3c08c6facd5913743043478adcf769a1ad8dc16350ac",
+      "original_size_bytes": 109959,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Foerster-Lamprecht-Berg 2026 — альдостерон натрий мочи и отношение Na-K при кишечной недостаточности — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-harbaugh-hendren-2026-high-output-ileostomy-review-card",
+      "card_path": "07 Научная база/Источники/Harbaugh-Hendren 2026 — диагностика и ведение илеостомы с высоким дебитом — карточка источника.md",
+      "title": "Harbaugh & Hendren 2026 — диагностика и ведение илеостомы с высоким дебитом — карточка источника",
+      "authors": "Harbaugh Calista; Chandhrasekhar Deepa; Monge Evan; Haller Emily; Gibbs Kelli; Lynett Amanda; Regenbogen Scott; Rice Michael; Hendren Samantha",
+      "organization": "Department of Surgery and Division of Gastroenterology and Hepatology, University of Michigan Medical Center (Taubman Center), Ann Arbor, Michigan, USA",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.1007/s10620-026-10229-9",
+      "pmid": "42742826",
+      "pmcid": "PMC13823884",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823884/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "f57a43ff94ba5d5b8b216e9b82397a4480867cf3565adf7feeb39dcdb019fce2",
+      "original_size_bytes": 139680,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Harbaugh-Hendren 2026 — диагностика и ведение илеостомы с высоким дебитом — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-hoeg-teigen-2026-ileostomy-ors-scoping-review-card",
+      "card_path": "07 Научная база/Источники/Hoeg-Teigen 2026 — растворы пероральной регидратации при илеостоме — карточка источника.md",
+      "title": "Hoeg & Teigen 2026 — растворы пероральной регидратации при илеостоме — карточка источника",
+      "authors": "Hoeg Austin J; Jaques Jessica; Johnson Remy; Kocher Megan; Weingarden Alexa; Vaughn Byron; Khoruts Alexander; Jahansouz Cyrus; Hurt Ryan T; Teigen Levi M",
+      "organization": "School of Graduate Medical Education and Division of General Internal Medicine, Mayo Clinic, Rochester, Minnesota; Department of Food Science and Nutrition, Division of Gastroenterology, Hepatology and Nutrition, and Division of Colon and Rectal Surgery, University of Minnesota, Minneapolis, Minnesota, USA",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.1002/jpen.70050",
+      "pmid": "41508901",
+      "pmcid": "PMC13047308",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13047308/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "dbfec20166ba6e7377b7bc494f0000c35b1df867262fcfe05616b2d7b32267da",
+      "original_size_bytes": 115708,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Hoeg-Teigen 2026 — растворы пероральной регидратации при илеостоме — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-korzilius-wanten-2023-sbs-oral-antimicrobials-pk-card",
+      "card_path": "07 Научная база/Источники/Korzilius-Wanten 2023 — биодоступность пероральных антимикробных препаратов при синдроме короткой кишки — карточка источника.md",
+      "title": "Korzilius & Wanten 2023 — биодоступность пероральных антимикробных препаратов при синдроме короткой кишки — карточка источника",
+      "authors": "Korzilius Julia W; Gompelman Michelle; Wezendonk Guus T J; Jager Nynke G L; Rovers Chantal P; Brüggemann Roger J M; Wanten Geert J A",
+      "organization": "Department of Gastroenterology and Hepatology, Department of Pharmacy and Department of Internal Medicine/Infectious Diseases, Radboud university medical center (Radboudumc), Nijmegen, the Netherlands",
+      "year": "2023",
+      "language": "en",
+      "doi": "10.1093/jac/dkad198",
+      "pmid": "37390353",
+      "pmcid": "PMC10393866",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393866/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "5b3cfff0a89b34a088552c71ae21307733bf07b741409d4f073aef280e32fb10",
+      "original_size_bytes": 78164,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "ErratumIn",
+          "ref_source": "J Antimicrob Chemother. 2024 Jul 1;79(7):1719-1720. doi: 10.1093/jac/dkae150.",
+          "pmid": "38753675"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "J Antimicrob Chemother. 2024 Nov 4;79(11):3048-3049. doi: 10.1093/jac/dkae321.",
+          "pmid": "39271122"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Korzilius-Wanten 2023 — биодоступность пероральных антимикробных препаратов при синдроме короткой кишки — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-low-tan-wong-2024-hos-opioid-cyp-inducers-card",
+      "card_path": "07 Научная база/Источники/Low-Tan-Wong 2024 — высокий сброс стомы при взаимодействии лоперамида и опиоидов с индукторами CYP — карточка источника.md",
+      "title": "Low, Tan & Wong 2024 — высокий сброс стомы при взаимодействии лоперамида и опиоидов с индукторами CYP — карточка источника",
+      "authors": "Low Elizabeth Sl; Tan Katrina; Wong Darren",
+      "organization": "Department of Gastroenterology, Department of Clinical Nutrition and Intestinal Failure and Department of Infectious Diseases, Austin Health, Melbourne, Victoria, Australia",
+      "year": "2024",
+      "language": "en",
+      "doi": "10.1016/j.intf.2024.100033",
+      "pmid": "41647101",
+      "pmcid": "PMC12851188",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851188/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "bd3f7b3c893bedf42c070ed46f45eea2d6b22c2a91c28383b5c05a64af7046cd",
+      "original_size_bytes": 32542,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Low-Tan-Wong 2024 — высокий сброс стомы при взаимодействии лоперамида и опиоидов с индукторами CYP — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-papagiannidou-dalamaga-2026-hypomagnesemia-romk-salts-update-card",
+      "card_path": "07 Научная база/Источники/Papagiannidou-Dalamaga 2026 — гипомагниемия каналы ROMK и биодоступность солей магния — карточка источника.md",
+      "title": "Papagiannidou & Dalamaga 2026 — гипомагниемия, каналы ROMK и биодоступность солей магния — карточка источника",
+      "authors": "Papagiannidou Anastasia; Mitropoulou Maria; Papantzikos Konstantinos; Petropoulou Dimitra; Tsilingiris Dimitrios; Magkos Faidon; Dalamaga Maria",
+      "organization": "Department of Biological Chemistry, Medical School, National and Kapodistrian University of Athens, Athens, Greece; Department of Nutrition, Exercise and Sports, University of Copenhagen, Frederiksberg, Denmark",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.1007/s13668-026-00745-5",
+      "pmid": "41872423",
+      "pmcid": "PMC13009017",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009017/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "f1932823b07c099be8a8210171451cfdea904dc5d12d8d38045877ed8ed18cf6",
+      "original_size_bytes": 389312,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Papagiannidou-Dalamaga 2026 — гипомагниемия каналы ROMK и биодоступность солей магния — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-remane-bertsche-2025-ostomy-drug-dissolution-card",
+      "card_path": "07 Научная база/Источники/Remane-Bertsche 2025 — проблемы растворения пероральных лекарств у пациентов со стомой — карточка источника.md",
+      "title": "Remane & Bertsche 2025 — проблемы растворения пероральных лекарств у пациентов со стомой — карточка источника",
+      "authors": "Remane Yvonne; Stolz Maria Astrid; Heinitz Katrin; Hoffmeister Albrecht; Mehdorn Matthias; Niebisch Stefan; Lincke Kirsten; Huke Annett; Seehofer Daniel; Bertsche Thilo",
+      "organization": "Pharmacy, Clinical Pharmacy, Medical Department II (Gastroenterology) and Department of Visceral, Transplant, Thoracic and Vascular Surgery, Leipzig University Medical Center and Leipzig University, Leipzig, Germany",
+      "year": "2025",
+      "language": "en",
+      "doi": "10.1007/s00384-025-04907-9",
+      "pmid": "40347231",
+      "pmcid": "PMC12065682",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12065682/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "ada0f64ac27b7db15144f8601857f9f38fdf26e7b83d9d1e900ba73bb8fbf24c",
+      "original_size_bytes": 69167,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Remane-Bertsche 2025 — проблемы растворения пероральных лекарств у пациентов со стомой — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-vorre-jeppesen-christensen-2022-sbs-drug-use-card",
+      "card_path": "07 Научная база/Источники/Vorre-Jeppesen-Christensen 2022 — применение и дозирование лекарств при синдроме короткой кишки — карточка источника.md",
+      "title": "Vorre, Jeppesen & Christensen 2022 — применение и дозирование лекарств при синдроме короткой кишки — карточка источника",
+      "authors": "Vorre Mette Medom; Johansson Karl Sebastian; Fuglsang Kristian Asp; Horwitz Henrik; Solem Espen Jimenez; Jeppesen Palle Bekker; Christensen Mikkel Bring",
+      "organization": "Department of Clinical Pharmacology, Copenhagen University Hospital - Bispebjerg and Frederiksberg Hospital; Department of Medical Intestinal Failure and Liver Diseases, Copenhagen University Hospital - Rigshospitalet, Copenhagen, Denmark",
+      "year": "2022",
+      "language": "en",
+      "doi": "",
+      "pmid": "35485788",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://content.ugeskriftet.dk/sites/default/files/scientific_article_files/2022-04/a12210940_web.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "927b816f8d8aeea4d09db1662013b463b00198c3a4871f32d2e6552b5970ee81",
+      "original_size_bytes": 429662,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Vorre-Jeppesen-Christensen 2022 — применение и дозирование лекарств при синдроме короткой кишки — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s1-wen-lv-2026-hos-fluids-electrolytes-systematic-review-card",
+      "card_path": "07 Научная база/Источники/Wen-Lv 2026 — стратегии коррекции жидкости и электролитов при высоком дебите стомы — карточка источника.md",
+      "title": "Wen & Lv 2026 — стратегии коррекции жидкости и электролитов при высоком дебите стомы — карточка источника",
+      "authors": "Wen Anna; Jiao Yanxia; Wang Ning; Xu Jie; Xu Xinyue; Du Li; Lv Lin",
+      "organization": "Evidence-Based Nursing Center, School of Nursing, Lanzhou University; Department of General Surgery, Gansu Provincial Hospital, Lanzhou, Gansu, China",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.2147/JMDH.S564953",
+      "pmid": "41710394",
+      "pmcid": "PMC12912077",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912077/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "7e3665ac36216b2e838e0663f4e7c2ab37ecd964c75133b490ee119cce1b24f4",
+      "original_size_bytes": 122868,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Wen-Lv 2026 — стратегии коррекции жидкости и электролитов при высоком дебите стомы — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Фармакокинетика пероральных лекарств, регидратация и электролитный контроль при функционирующей илеостоме.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-bharucha-2008-pyridostigmine-autonomic-neuropathy-card",
+      "card_path": "07 Научная база/Источники/Bharucha 2008 — пиридостигмин и проба с неостигмином при вегетативной нейропатии и дисмоторике — карточка источника.md",
+      "title": "Bharucha et al. 2008 — пиридостигмин и проба с неостигмином при вегетативной нейропатии и дисмоторике — карточка источника",
+      "authors": "Bharucha Adil E; Camilleri Michael; Burton Duane; Low Phillip A; Gehrking Tonette L; Zinsmeister Alan R",
+      "organization": "Clinical and Enteric Neuroscience Translational and Epidemiological Research Program (C.E.N.T.E.R.) and Department of Neurology, Mayo Clinic, Rochester, MN, USA",
+      "year": "2008",
+      "language": "en",
+      "doi": "10.1007/s10286-008-0476-x",
+      "pmid": "18622640",
+      "pmcid": "PMC2536749",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2536749/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "f30653dc7759eec8211ff9ab74c89b2d10a23575bd8523253404821fc298b3af",
+      "original_size_bytes": 86964,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Bharucha 2008 — пиридостигмин и проба с неостигмином при вегетативной нейропатии и дисмоторике — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-cocchi-2026-neostigmine-pyridostigmine-cipo-sr-card",
+      "card_path": "07 Научная база/Источники/Cocchi 2026 — систематический обзор неостигмина и пиридостигмина при CIPO — карточка источника.md",
+      "title": "Cocchi et al. 2026 — систематический обзор неостигмина и пиридостигмина при CIPO — карточка источника",
+      "authors": "Cocchi Caterina; Rossetti Vanessa; Zupin Luisa; Lega Sara; Di Leo Grazia; Barbi Egidio; Peri Francesca",
+      "organization": "University of Trieste; Institute for Maternal and Child Health - IRCCS Burlo Garofolo, Trieste, Italy",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.1007/s40272-025-00736-z",
+      "pmid": "41701472",
+      "pmcid": "PMC12992420",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12992420/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "883b27fa824f0ba76c888e792dc077b99d08dae19b7b358411a5989e62d7c14b",
+      "original_size_bytes": 128382,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Cocchi 2026 — систематический обзор неостигмина и пиридостигмина при CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-daneman-2021-metronidazole-neuropathy-encephalopathy-card",
+      "card_path": "07 Научная база/Источники/Daneman 2021 — периферическая нейропатия и церебеллярная энцефалопатия при терапии метронидазолом — карточка источника.md",
+      "title": "Daneman et al. 2021 — периферическая нейропатия и церебеллярная энцефалопатия при терапии метронидазолом — карточка источника",
+      "authors": "Daneman Nick; Cheng Yi; Gomes Tara; Guan Jun; Mamdani Muhammad M; Saxena Farah E; Juurlink David N",
+      "organization": "ICES; Sunnybrook Research Institute & Sunnybrook Health Sciences Centre; St Michael's Hospital; University of Toronto, Toronto, Ontario, Canada",
+      "year": "2021",
+      "language": "en",
+      "doi": "10.1093/cid/ciaa395",
+      "pmid": "32303736",
+      "pmcid": "PMC8204771",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8204771/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_full_html",
+      "original_sha256": "a1aa7f041340f436d804c5fa0dad75a9a5ec430a3a581972eac3bb9baa490498",
+      "original_size_bytes": 161975,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Clin Infect Dis. 2021 Jun 15;72(12):2101-2102. doi: 10.1093/cid/ciaa400.",
+          "pmid": "32266372"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Daneman 2021 — периферическая нейропатия и церебеллярная энцефалопатия при терапии метронидазолом — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-darkoh-2010-bile-acids-rifaximin-solubility-card",
+      "card_path": "07 Научная база/Источники/Darkoh 2010 — желчнокислотная растворимость и антибактериальная активность рифаксимина — карточка источника.md",
+      "title": "Darkoh et al. 2010 — желчнокислотная растворимость и антибактериальная активность рифаксимина — карточка источника",
+      "authors": "Darkoh Charles; Lichtenberger Lenard M; Ajami Nadim; Dial Elizabeth J; Jiang Zhi-Dong; DuPont Herbert L",
+      "organization": "University of Texas Graduate School of Biomedical Sciences, Medical School & School of Public Health; Baylor College of Medicine; St. Luke's Episcopal Hospital, Houston, TX, USA",
+      "year": "2010",
+      "language": "en",
+      "doi": "10.1128/AAC.00161-10",
+      "pmid": "20547807",
+      "pmcid": "PMC2934964",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2934964/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_full_html",
+      "original_sha256": "9fc7f127de387e5810721fff9c89721bccfa66f97fb4487409f4ce417de366a8",
+      "original_size_bytes": 187209,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Darkoh 2010 — желчнокислотная растворимость и антибактериальная активность рифаксимина — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-emmanuel-2012-prucalopride-cipo-rct-card",
+      "card_path": "07 Научная база/Источники/Emmanuel 2012 — РКИ прукалоприда при взрослой CIPO — карточка источника.md",
+      "title": "Emmanuel et al. 2012 — РКИ прукалоприда при взрослой CIPO — карточка источника",
+      "authors": "Emmanuel Anton V; Kamm Michael A; Roy A J; Kerstens René; Vandeplassche Lieve",
+      "organization": "University College London, UK; St Vincent's Hospital & University of Melbourne, Australia; Imperial College London, UK; Shire-Movetis NV, Turnhout, Belgium",
+      "year": "2012",
+      "language": "en",
+      "doi": "10.1111/j.1365-2036.2011.04907.x",
+      "pmid": "22061077",
+      "pmcid": "PMC3298655",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3298655/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "df610a99e5a0b49f1ba2933b6b72f3176e94c057efe0076f653b97fcc78edb41",
+      "original_size_bytes": 64932,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Aliment Pharmacol Ther. 2012 Feb;35(3):398-9. doi: 10.1111/j.1365-2036.2011.04947.x.",
+          "pmid": "22221087"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Emmanuel 2012 — РКИ прукалоприда при взрослой CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-hammer-2022-european-guideline-breath-tests-card",
+      "card_path": "07 Научная база/Источники/Hammer 2022 — европейское руководство EAGEN-ESNM по водородным и метановым дыхательным тестам — карточка источника.md",
+      "title": "Hammer et al. 2022 — европейское руководство EAGEN-ESNM по водородным и метановым дыхательным тестам — карточка источника",
+      "authors": "Hammer Heinz F; Fox Mark R; Keller Jutta; Salvatore Silvia; Basilisco Guido; Hammer Johann; Lopetuso Loris; Benninga Marc; Borrelli Osvaldo; Dumitrascu Dan; Hauser Bruno; Herszenyi Laszlo; Nakov Radislav; Pohl Daniel; Thapar Nikhil; Sonyi Marc; European H2-CH4-Breath Test Group",
+      "organization": "European Association for Gastroenterology, Endoscopy and Nutrition (EAGEN); European Society of Neurogastroenterology and Motility (ESNM); European Society for Paediatric Gastroenterology Hepatology and Nutrition (ESPGHAN)",
+      "year": "2022",
+      "language": "en",
+      "doi": "10.1002/ueg2.12133",
+      "pmid": "34431620",
+      "pmcid": "PMC8830282",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8830282/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "767b1ca6e075ac7dc443910fe60edceae01a5c41cc7b7e78ff009f6a10de61b3",
+      "original_size_bytes": 373746,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "United European Gastroenterol J. 2022 Feb;10(1):124. doi: 10.1002/ueg2.12184.",
+          "pmid": "34882996"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "United European Gastroenterol J. 2022 Feb;10(1):125. doi: 10.1002/ueg2.12187.",
+          "pmid": "34898051"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Hammer 2022 — европейское руководство EAGEN-ESNM по водородным и метановым дыхательным тестам — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-morales-2019-fluoroquinolones-peripheral-neuropathy-card",
+      "card_path": "07 Научная база/Источники/Morales 2019 — системные фторхинолоны и относительный риск периферической нейропатии — карточка источника.md",
+      "title": "Morales et al. 2019 — системные фторхинолоны и относительный риск периферической нейропатии — карточка источника",
+      "authors": "Morales Daniel; Pacurariu Alexandra; Slattery Jim; Pinheiro Luis; McGettigan Patricia; Kurz Xavier",
+      "organization": "Division of Population Health and Genomics, University of Dundee; Department of Pharmacovigilance and Epidemiology, European Medicines Agency (EMA), London; Queen Mary University of London, UK",
+      "year": "2019",
+      "language": "en",
+      "doi": "10.1001/jamaneurol.2019.0887",
+      "pmid": "31034074",
+      "pmcid": "PMC6583699",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583699/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_full_html",
+      "original_sha256": "c8fb09fde031d16a76731c1b330f2930e57fafac79e18fdcba1f5b926dbca3a6",
+      "original_size_bytes": 180339,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "JAMA Neurol. 2019 Jul 1;76(7):753-754. doi: 10.1001/jamaneurol.2019.0886.",
+          "pmid": "31034010"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Morales 2019 — системные фторхинолоны и относительный риск периферической нейропатии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-quigley-2020-aga-clinical-practice-update-sibo-card",
+      "card_path": "07 Научная база/Источники/Quigley-Murray-Pimentel 2020 — клиническое обновление AGA по диагностике и терапии СИБР — карточка источника.md",
+      "title": "Quigley, Murray & Pimentel 2020 — клиническое обновление AGA по диагностике и терапии СИБР — карточка источника",
+      "authors": "Quigley Eamonn M M; Murray Joseph A; Pimentel Mark",
+      "organization": "American Gastroenterological Association (AGA) Institute Clinical Practice Updates Committee; Houston Methodist Hospital; Mayo Clinic, Rochester; Cedars-Sinai Medical Center, Los Angeles, USA",
+      "year": "2020",
+      "language": "en",
+      "doi": "10.1053/j.gastro.2020.06.090",
+      "pmid": "32679220",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32679220/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "30193cb5ceacbf3d1c01889b4d8d3f6b8500c64ebb41b56c0a99d000c4e5e767",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Quigley-Murray-Pimentel 2020 — клиническое обновление AGA по диагностике и терапии СИБР — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-rezaie-2017-north-american-breath-test-consensus-card",
+      "card_path": "07 Научная база/Источники/Rezaie 2017 — Североамериканский консенсус по водородным и метановым дыхательным тестам — карточка источника.md",
+      "title": "Rezaie et al. 2017 — Североамериканский консенсус по водородным и метановым дыхательным тестам — карточка источника",
+      "authors": "Rezaie Ali; Buresi Michelle; Lembo Anthony; Lin Henry; McCallum Richard; Rao Satish; Schmulson Max; Valdovinos Miguel; Zakko Salam; Pimentel Mark",
+      "organization": "North American Breath Testing Consensus Group; Cedars-Sinai Medical Center, Los Angeles; University of Calgary; Beth Israel Deaconess Medical Center, Harvard Medical School; Augusta University, USA",
+      "year": "2017",
+      "language": "en",
+      "doi": "10.1038/ajg.2017.46",
+      "pmid": "28323273",
+      "pmcid": "PMC5418558",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5418558/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "58c94e7e6907c5e931cf5e6d1b7e8d2494c7c31d3917e35979edaaa27b9f676f",
+      "original_size_bytes": 116185,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2017 Dec;112(12):1886. doi: 10.1038/ajg.2017.172.",
+          "pmid": "29215609"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2017 Dec;112(12):1888-1889. doi: 10.1038/ajg.2017.233.",
+          "pmid": "29215610"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2017 Dec;112(12):1892. doi: 10.1038/ajg.2017.198.",
+          "pmid": "29215615"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2017 Dec;112(12):1886-1888. doi: 10.1038/ajg.2017.382.",
+          "pmid": "29215616"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2017 Dec;112(12):1889-1892. doi: 10.1038/ajg.2017.373.",
+          "pmid": "29215623"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2017 Dec;112(12):1892. doi: 10.1038/ajg.2017.383.",
+          "pmid": "29215628"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2018 Mar;113(3):440. doi: 10.1038/ajg.2017.392.",
+          "pmid": "29535443"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Am J Gastroenterol. 2018 Mar;113(3):440-441. doi: 10.1038/ajg.2017.503.",
+          "pmid": "29535445"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Rezaie 2017 — Североамериканский консенсус по водородным и метановым дыхательным тестам — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s2-soudah-1991-octreotide-mmc-sibo-scleroderma-card",
+      "card_path": "07 Научная база/Источники/Soudah-Owyang 1991 — октреотид фаза III ММК тонкой кишки и СИБР при склеродермии — карточка источника.md",
+      "title": "Soudah, Hasler & Owyang 1991 — октреотид, фаза III ММК тонкой кишки и СИБР при склеродермии — карточка источника",
+      "authors": "Soudah H C; Hasler William L; Owyang Chung",
+      "organization": "Division of Gastroenterology, Department of Internal Medicine, University of Michigan Medical Center, Ann Arbor, MI, USA",
+      "year": "1991",
+      "language": "en",
+      "doi": "10.1056/NEJM199111213252102",
+      "pmid": "1944424",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/1944424/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "37fcbcb105a9158046bb12b9c5313ab4d2b53ce8a7c57f3d0309bd909c3984e4",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "N Engl J Med. 1991 Nov 21;325(21):1508-9. doi: 10.1056/NEJM199111213252110.",
+          "pmid": "1944429"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Soudah-Owyang 1991 — октреотид фаза III ММК тонкой кишки и СИБР при склеродермии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Прокинетики и терапия СИБР при взрослой CIPO, спаечной болезни и сенсорной нейропатии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-bockbrader-2010-pregabalin-vs-gabapentin-pharmacokinetics-card",
+      "card_path": "07 Научная база/Источники/Bockbrader 2010 — сравнение фармакокинетики и фармакодинамики прегабалина и габапентина — карточка источника.md",
+      "title": "Bockbrader et al. 2010 — сравнение фармакокинетики и фармакодинамики прегабалина и габапентина — карточка источника",
+      "authors": "Bockbrader Howard N; Wesche David; Miller Raymond; Chapel Sunny; Janiczek Nancy; Burger Paula",
+      "organization": "Pfizer Global Research & Development, Ann Arbor, Michigan, USA",
+      "year": "2010",
+      "language": "en",
+      "doi": "10.2165/11536200-000000000-00000",
+      "pmid": "20818832",
+      "pmcid": "PMC7265598",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20818832/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "85687ee5cb7b6ba527526aac34da206a030a9171dad81ab89b4c090b41b3587c",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Bockbrader 2010 — сравнение фармакокинетики и фармакодинамики прегабалина и габапентина — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-chincholkar-2020-gabapentinoids-lat1-pharmacokinetics-ataxia-safety-card",
+      "card_path": "07 Научная база/Источники/Chincholkar 2020 — фармакокинетика LAT1 фармакодинамика и нейротоксичность габапентиноидов — карточка источника.md",
+      "title": "Chincholkar 2020 — фармакокинетика (транспортёр LAT1 и лекарственные формы), фармакодинамика и вестибуло-атактическая токсичность габапентиноидов — карточка источника",
+      "authors": "Chincholkar Mahindra",
+      "organization": "Pain Centre, Salford Royal NHS Foundation Trust, Salford, UK",
+      "year": "2020",
+      "language": "en",
+      "doi": "10.1177/2049463720912496",
+      "pmid": "32537149",
+      "pmcid": "PMC7265598",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7265598/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "97e475f216f329bfff893f09d72ad7b394593bb37572eb922352e9771f39cfa5",
+      "original_size_bytes": 585251,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Chincholkar 2020 — фармакокинетика LAT1 фармакодинамика и нейротоксичность габапентиноидов — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-choung-talley-2009-opioid-bowel-dysfunction-narcotic-bowel-population-card",
+      "card_path": "07 Научная база/Источники/Choung-Talley 2009 — популяционное исследование опиоидной дисфункции кишечника и наркотического синдрома кишки — карточка источника.md",
+      "title": "Choung, Locke, Zinsmeister, Schleck & Talley 2009 — популяционное исследование опиоидной дисфункции кишечника и наркотического синдрома кишки (Olmsted County, Mayo Clinic) — карточка источника",
+      "authors": "Choung Rok Seon; Locke G Richard 3rd; Zinsmeister Alan R; Schleck Cathy D; Talley Nicholas J",
+      "organization": "Division of Gastroenterology and Hepatology and Division of Biostatistics, Mayo Clinic College of Medicine, Rochester, Minnesota, USA",
+      "year": "2009",
+      "language": "en",
+      "doi": "10.1038/ajg.2009.71",
+      "pmid": "19367263",
+      "pmcid": "PMC3209714",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3209714/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "7c3fcb6fc42f15d891aa157f2b7db06d2b2f7f7c8242cd4cbdd8366e25eb2bde",
+      "original_size_bytes": 72069,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Choung-Talley 2009 — популяционное исследование опиоидной дисфункции кишечника и наркотического синдрома кишки — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-drossman-tack-2018-rome-central-neuromodulators-gut-brain-card",
+      "card_path": "07 Научная база/Источники/Drossman-Tack 2018 — консенсус Римского фонда по центральным нейромодуляторам оси кишечник-мозг — карточка источника.md",
+      "title": "Drossman, Tack et al. 2018 — доклад и консенсус рабочей группы Римского фонда по центральным нейромодуляторам оси «кишечник — мозг» (Gastroenterology) — карточка источника",
+      "authors": "Drossman Douglas A; Tack Jan; Ford Alexander C; Szigethy Eva; Törnblom Hans; Van Oudenhove Lukas",
+      "organization": "Rome Foundation Working Team on Neuromodulators; Center for Functional GI and Motility Disorders, UNC Chapel Hill; TARGID, KU Leuven; University of Leeds; University of Pittsburgh; University of Gothenburg",
+      "year": "2018",
+      "language": "en",
+      "doi": "10.1053/j.gastro.2017.11.279",
+      "pmid": "29274869",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://theromefoundation.org/wp-content/uploads/Neuromodulators-for-Functional-Gastrointestinal-Disorders-Disorders-of-GutLBrain-Interaction-A-Rome-Foundation-Working-Team-Report-.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "79bdcd364394a17f19369b58b0252c91ec8dad2fc6944c3f834febb2c058896c",
+      "original_size_bytes": 3061337,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Drossman-Tack 2018 — консенсус Римского фонда по центральным нейромодуляторам оси кишечник-мозг — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-finnerup-2015-neupsig-neuropathic-pain-pharmacotherapy-card",
+      "card_path": "07 Научная база/Источники/Finnerup 2015 — метаанализ и рекомендации NeuPSIG IASP по фармакотерапии нейропатической боли — карточка источника.md",
+      "title": "Finnerup et al. 2015 — систематический обзор, метаанализ и рекомендации NeuPSIG IASP по фармакотерапии нейропатической боли у взрослых — карточка источника",
+      "authors": "Finnerup Nanna B; Attal Nadine; Haroutounian Simon; McNicol Ewan; Baron Ralf; Dworkin Robert H; Gilron Ian; Haanpaa Maija; Hansson Per; Jensen Troels S; Kamerman Peter R; Lund Karen; Moore Andrew; Raja Srinivasa N; Rice Andrew SC; Rowbotham Michael; Sena Emily; Siddall Philip; Smith Blair H; Wallace Mark",
+      "organization": "Neuropathic Pain Special Interest Group (NeuPSIG) of the International Association for the Study of Pain (IASP); Danish Pain Research Center, Aarhus University; INSERM U-987, Hôpital Ambroise Paré, Boulogne-Billancourt; Washington University School of Medicine, St Louis",
+      "year": "2015",
+      "language": "en",
+      "doi": "10.1016/S1474-4422(14)70251-0",
+      "pmid": "25575710",
+      "pmcid": "PMC4493167",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493167/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "135901b658b89506c5887cacb1a0104af2de0462bf6773ed8c73897dd8044369",
+      "original_size_bytes": 139363,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Lancet Neurol. 2015 Feb;14(2):129-30. doi: 10.1016/S1474-4422(14)70329-1.",
+          "pmid": "25575709"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Lancet Neurol. 2015 Jul;14(7):684-5. doi: 10.1016/S1474-4422(15)00059-9.",
+          "pmid": "26067117"
+        },
+        {
+          "ref_type": "CommentIn",
+          "ref_source": "Lancet Neurol. 2015 Jul;14(7):685-6. doi: 10.1016/S1474-4422(15)00060-5.",
+          "pmid": "26067119"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Finnerup 2015 — метаанализ и рекомендации NeuPSIG IASP по фармакотерапии нейропатической боли — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-grunkemeier-drossman-2007-narcotic-bowel-syndrome-pathophysiology-detox-card",
+      "card_path": "07 Научная база/Источники/Grunkemeier-Drossman 2007 — наркотический синдром кишки патофизиология псевдообструкции и протокол детоксикации — карточка источника.md",
+      "title": "Grunkemeier, Cassara, Dalton & Drossman 2007 — наркотический синдром кишки (NBS): клинические критерии, имитация кишечной псевдообструкции, спинальная микроглиальная гипералгезия и протокол детоксикации — карточка источника",
+      "authors": "Grunkemeier David M S; Cassara Joseph E; Dalton Christine B; Drossman Douglas A",
+      "organization": "UNC Center for Functional Gastrointestinal and Motility Disorders, Division of Gastroenterology and Hepatology, University of North Carolina at Chapel Hill, NC, USA",
+      "year": "2007",
+      "language": "en",
+      "doi": "10.1016/j.cgh.2007.06.013",
+      "pmid": "17916540",
+      "pmcid": "PMC2074872",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2074872/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "8414a0196ec5b1168f2ee60f06be81e0832dbc052655f9dd0629eba4c8f407a5",
+      "original_size_bytes": 1925588,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Grunkemeier-Drossman 2007 — наркотический синдром кишки патофизиология псевдообструкции и протокол детоксикации — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-moisset-bouhassira-attal-2021-french-neuropathic-pain-guidelines-update-card",
+      "card_path": "07 Научная база/Источники/Moisset-Bouhassira-Attal 2021 — французские рекомендации по лечению нейропатической боли и приоритет топических средств — карточка источника.md",
+      "title": "Moisset, Bouhassira & Attal 2021 — французские рекомендации по лечению нейропатической боли (обновление и комментарий) и приоритет локальных топических средств — карточка источника",
+      "authors": "Moisset Xavier; Bouhassira Didier; Attal Nadine",
+      "organization": "Université Clermont Auvergne, CHU de Clermont-Ferrand, INSERM Neuro-Dol; INSERM U987, APHP, CHU Ambroise Paré, Paris-Saclay University (SFETD / SFN French Neuropathic Pain Guidelines Panel)",
+      "year": "2021",
+      "language": "en",
+      "doi": "10.1016/j.neurol.2021.07.004",
+      "pmid": "34332778",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://hal.science/hal-03401768v1",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "fd707ba95e9ed98f8020e18305e77ae52ee0097f615ce12c31d1fd2c78612af3",
+      "original_size_bytes": 254776,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Moisset-Bouhassira-Attal 2021 — французские рекомендации по лечению нейропатической боли и приоритет топических средств — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-riemann-espie-2023-european-insomnia-guideline-cbti-hypnotics-falls-card",
+      "card_path": "07 Научная база/Источники/Riemann-Espie 2023 — европейское руководство по диагностике и лечению хронической инсомнии — карточка источника.md",
+      "title": "Riemann, Espie et al. 2023 — Европейское клиническое руководство ESRS / EIN по диагностике и лечению хронической инсомнии у взрослых (обновление 2023) — карточка источника",
+      "authors": "Riemann Dieter; Espie Colin A; Altena Ellemarije; Arnardottir Erna Sif; Baglioni Chiara; Bassetti Claudio L A; Bastien Celyne; Berzina Natalija; Bjorvatn Bjørn; Dikeos Dimitris; Dolenc Groselj Leja; Ellis Jason G; Garcia-Borreguero Diego; Geoffroy Pierre A; Gjerstad Michaela; Gonçalves Marta; Hertenstein Elisabeth; Hoedlmoser Kerstin; Hion Tuuliki; Holzinger Brigitte; Janku Karolina; Jansson-Fröjmark Markus; Järnefelt Heli; Jernelöv Susanna; Jennum Poul Jørgen; Khachatryan Samson; Krone Lukas; Kyle Simon D; Lancee Jaap; Leger Damien; Lupusor Adrian; Marques Daniel Ruivo; Nissen Christoph; Palagini Laura; Paunio Tiina; Perogamvros Lampros; Pevernagie Dirk; Schabus Manuel; Shochat Tamar; Szentkiralyi Andras; Van Someren Eus; van Straten Annemieke; Wichniak Adam; Verbraecken Johan; Spiegelhalder Kai",
+      "organization": "European Sleep Research Society (ESRS) and European Insomnia Network (EIN); University of Freiburg; University of Oxford; University of Bern",
+      "year": "2023",
+      "language": "en",
+      "doi": "10.1111/jsr.14035",
+      "pmid": "38016484",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pure.amsterdamumc.nl/ws/files/137551526/The-european-insomnia-guideline.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "daa2c40aaf24aaf33aeac6ab643bd6ad4f22d253c1843ea216f25804190a65af",
+      "original_size_bytes": 2478685,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Riemann-Espie 2023 — европейское руководство по диагностике и лечению хронической инсомнии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-soliman-moisset-finnerup-2025-neupsig-pharmacotherapy-neuromodulation-card",
+      "card_path": "07 Научная база/Источники/Soliman-Moisset-Finnerup 2025 — обновлённый метаанализ и рекомендации NeuPSIG по фармакотерапии и нейромодуляции нейропатической боли — карточка источника.md",
+      "title": "Soliman, Moisset, Finnerup et al. 2025 — обновлённый систематический обзор, метаанализ и рекомендации NeuPSIG по фармакотерапии и неинвазивной нейромодуляции нейропатической боли — карточка источника",
+      "authors": "Soliman Nadia; Moisset Xavier; Ferraro Michael C; Ciampi de Andrade Daniel; Baron Ralf; Belton Joletta; Bennett David L H; Calvo Margarita; Dougherty Patrick; Gilron Ian; Hietaharju Aki J; Hosomi Koichi; Kamerman Peter R; Kemp Harriet; Enax-Krumova Elena K; McNicol Ewan; Price Theodore J; Raja Srinivasa N; Rice Andrew S C; Smith Blair H; Talkington Fiona; Truini Andrea; Vollert Jan; Attal Nadine; Finnerup Nanna B; Haroutounian Simon",
+      "organization": "NeuPSIG Review Update Study Group (IASP); Imperial College London; Université Clermont Auvergne, INSERM Neuro-Dol, Clermont-Ferrand; INSERM U987, Hôpital Ambroise Paré; Danish Pain Research Center, Aarhus University; Washington University School of Medicine",
+      "year": "2025",
+      "language": "en",
+      "doi": "10.1016/S1474-4422(25)00068-7",
+      "pmid": "40252663",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://hal.science/hal-05059767v1",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "5461b297325b5a6a04a948230f237ecf18a69ab0a6f8a65c551bb58c3f13153b",
+      "original_size_bytes": 3016979,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [
+        {
+          "ref_type": "ErratumIn",
+          "ref_source": "Lancet Neurol. 2026 Jan;25(1):e1. doi: 10.1016/S1474-4422(25)00172-3.",
+          "pmid": "41389834"
+        }
+      ],
+      "derived_paths": [
+        "07 Научная база/Производные/Soliman-Moisset-Finnerup 2025 — обновлённый метаанализ и рекомендации NeuPSIG по фармакотерапии и нейромодуляции нейропатической боли — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s3-tack-2012-buspirone-5ht1a-gastric-accommodation-rct-card",
+      "card_path": "07 Научная база/Источники/Tack 2012 — РКИ буспирона 5-HT1A-агониста и фундальной аккомодации желудка — карточка источника.md",
+      "title": "Tack et al. 2012 — рандомизированное двойное слепое плацебо-контролируемое исследование буспирона (агониста 5-HT1A-рецепторов) по фундальной аккомодации и симптомам постпрандиального дистресса — карточка источника",
+      "authors": "Tack Jan; Janssen Pieter; Masaoka Tatsuhiro; Farré Ricard; Van Oudenhove Lukas",
+      "organization": "Translational Research Center for Gastrointestinal Disorders (TARGID), University of Leuven (KU Leuven), Leuven, Belgium",
+      "year": "2012",
+      "language": "en",
+      "doi": "10.1016/j.cgh.2012.06.036",
+      "pmid": "22813445",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://lirias.kuleuven.be/retrieve/c35c2a3c-9187-42f9-9260-6a81d0a7d278",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_pdf",
+      "original_sha256": "7c71ddc6d3507db27860aa103d9b8c33bda5a9a89208f98beed49c4161c0f35c",
+      "original_size_bytes": 1238185,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Tack 2012 — РКИ буспирона 5-HT1A-агониста и фундальной аккомодации желудка — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Терапия нейропатической боли, тревоги и нарушений сна без угнетения моторики ЖКТ и усиления атаксии.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-antoniou-2025-parastomal-hernia-prevention-guidelines-limitations-card",
+      "card_path": "07 Научная база/Источники/Antoniou 2025 — клинические рекомендации по профилактике парастомальных грыж методология и ограничения — карточка источника.md",
+      "title": "Antoniou 2025 — клинические рекомендации EHS/ESCP/EAES по профилактике парастомальных грыж: методология, реальная частота грыжеобразования и ограничения доказательной базы — карточка источника",
+      "authors": "Antoniou Stavros A",
+      "organization": "Department of Surgery, Papageorgiou General Hospital, Thessaloniki, Greece (European Hernia Society / ESCP / EAES Parastomal Hernia Guideline Panel Lead)",
+      "year": "2025",
+      "language": "en",
+      "doi": "10.3389/jaws.2025.15202",
+      "pmid": "40874055",
+      "pmcid": "PMC12378975",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12378975/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "789a61a3cf8602de4a236795d87523a05ecdc32c05dd459b745782f61f37d8f2",
+      "original_size_bytes": 46025,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Antoniou 2025 — клинические рекомендации по профилактике парастомальных грыж методология и ограничения — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-corben-milne-2022-friedreich-ataxia-guidelines-card",
+      "card_path": "07 Научная база/Источники/Corben-Milne 2022 — клинические рекомендации по ведению и реабилитации атаксии Фридрейха — карточка источника.md",
+      "title": "Corben, Collins & Milne 2022 — международные клинические рекомендации GRADE по ведению и реабилитации атаксии Фридрейха — карточка источника",
+      "authors": "Corben Louise A; Collins Veronica; Milne Sarah; Farmer Jennifer; Musheno Ann; Lynch David; Subramony Sub; Pandolfo Massimo; Schulz Jörg B; Lin Kimberly; Delatycki Martin B",
+      "organization": "Murdoch Children's Research Institute and Monash University, Melbourne; Friedreich's Ataxia Research Alliance (FARA); Children's Hospital of Philadelphia; Université Libre de Bruxelles; RWTH Aachen University (Clinical Management Guidelines Writing Group)",
+      "year": "2022",
+      "language": "en",
+      "doi": "10.1186/s13023-022-02568-3",
+      "pmid": "36371255",
+      "pmcid": "PMC9652828",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652828/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "92927230dcd1b10fbaf03218dc8c5b0bf1e5e1acdc66bd63e5630f4e52111b99",
+      "original_size_bytes": 215820,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Corben-Milne 2022 — клинические рекомендации по ведению и реабилитации атаксии Фридрейха — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-kneis-2019-balance-endurance-training-cipn-rct-card",
+      "card_path": "07 Научная база/Источники/Kneis 2019 — РКИ тренировки баланса и выносливости при сенсорной полинейропатии — карточка источника.md",
+      "title": "Kneis et al. 2019 — РКИ тренировки баланса и выносливости при стойкой сенсорной полинейропатии — карточка источника",
+      "authors": "Kneis Sarah; Wehrle Anja; Müller Jana; Maurer Christoph; Ihorst Gabriele; Gollhofer Albert; Bertz Hartmut",
+      "organization": "Department of Medicine I and Department of Neurology, Medical Center — University of Freiburg; Department of Sport and Sport Science, University of Freiburg, Germany",
+      "year": "2019",
+      "language": "en",
+      "doi": "10.1186/s12885-019-5522-7",
+      "pmid": "31046719",
+      "pmcid": "PMC6498676",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6498676/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "28d733151fa67cc21bfd948b52e428158ac2368875ea34c4cb05891b937adb79",
+      "original_size_bytes": 115497,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Kneis 2019 — РКИ тренировки баланса и выносливости при сенсорной полинейропатии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-koseoglu-feyzioglu-2026-neuropathy-hand-pinch-dexterity-card",
+      "card_path": "07 Научная база/Источники/Koseoglu-Feyzioglu 2026 — сила щипкового хвата и мелкая моторика кистей при платиновой сенсорной нейропатии — карточка источника.md",
+      "title": "Köseoğlu & Feyzioğlu 2026 — сила трёх видов щипкового хвата и тонкая моторика кистей в зависимости от тяжести платиновой сенсорной нейропатии — карточка источника",
+      "authors": "Köseoğlu Özge; Dinçer Selvi; Gürdal Necla; Çelik Emir; Feyzioğlu Özlem",
+      "organization": "Department of Physiotherapy and Rehabilitation, Acıbadem Mehmet Ali Aydınlar University; Clinic of Radiation Oncology and Clinic of Medical Oncology, Prof. Dr. Cemil Taşcıoğlu City Hospital, Istanbul, Türkiye",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.1186/s12885-026-16621-y",
+      "pmid": "42958115",
+      "pmcid": "PMC13718093",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13718093/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "f0651b6e15c0aaa50f6d414fefeb33929f249a9c79ff69b7e9fda0df1557a609",
+      "original_size_bytes": 131039,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Koseoglu-Feyzioglu 2026 — сила щипкового хвата и мелкая моторика кистей при платиновой сенсорной нейропатии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-lacorte-2021-mobile-gaming-technologies-ataxia-rehab-card",
+      "card_path": "07 Научная база/Источники/Lacorte 2021 — мобильные и игровые технологии оценки и реабилитации атаксий — карточка источника.md",
+      "title": "Lacorte et al. 2021 — систематический обзор мобильных и игровых технологий оценки и реабилитации атаксий — карточка источника",
+      "authors": "Lacorte Eleonora; Bellomo Guido; Nuovo Sara; Corbo Massimo; Vanacore Nicola; Piscopo Paola",
+      "organization": "National Centre for Disease Prevention and Health Promotion and Department of Neuroscience, Italian National Institute of Health (Istituto Superiore di Sanità), Rome; Department of Neurorehabilitation Sciences, Casa Cura Policlinico, Milan, Italy",
+      "year": "2021",
+      "language": "en",
+      "doi": "10.1007/s12311-020-01210-x",
+      "pmid": "33190189",
+      "pmcid": "PMC8213672",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8213672/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "c1f9a61c0184e60095105c406097526bbe66047981ce3fdd563b24db2f6ebe82",
+      "original_size_bytes": 88421,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Lacorte 2021 — мобильные и игровые технологии оценки и реабилитации атаксий — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-larsen-krogsgaard-2025-parastomal-hernia-bulge-exercise-garments-review-card",
+      "card_path": "07 Научная база/Источники/Larsen-Krogsgaard 2025 — консервативное ведение парастомальной грыжи упражнения мышц кора бандажи и уход за стомой — карточка источника.md",
+      "title": "Larsen & Krogsgaard 2025 — систематизированный scoping-обзор консервативного ведения стомы и парастомального выпячивания/грыжи: безопасные упражнения мышц кора, эластичные бандажи, герметизация калоприёмника с зеркалом и красные флаги ущемления — карточка источника",
+      "authors": "Larsen Cecilie; Borglit Trine Bolette; Leinum Lisbeth Roesen; Dreyer Pia; Krogsgaard Marianne",
+      "organization": "Department of Surgery, Center for Surgical Science, Zealand University Hospital, Koege; Department of Public Health, Aarhus University; University of Southern Denmark, Odense, Denmark",
+      "year": "2025",
+      "language": "en",
+      "doi": "10.1111/jocn.17671",
+      "pmid": "39952787",
+      "pmcid": "PMC12181155",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12181155/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "6cf7c2a146059a770a91ab557cde6925d9140c251f519abf92f1c1de8c95b7c2",
+      "original_size_bytes": 368271,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Larsen-Krogsgaard 2025 — консервативное ведение парастомальной грыжи упражнения мышц кора бандажи и уход за стомой — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-miall-cole-sarlegna-2019-deafferented-hand-grasp-posture-card",
+      "card_path": "07 Научная база/Источники/Miall-Cole-Sarlegna 2019 — контроль позы кисти и захвата предметов при хронической сенсорной деафферентации — карточка источника.md",
+      "title": "Miall, Cole & Sarlegna 2019 — контроль позы кисти, щипкового захвата и удержания предметов при хронической сенсорной нейронопатии (деафферентации) — карточка источника",
+      "authors": "Miall R Chris; Rosenthal Orna; Ørstavik Kristin; Cole Jonathan D; Sarlegna Fabrice R",
+      "organization": "School of Psychology, University of Birmingham, UK; Department of Neurology, Oslo University Hospital, Norway; University Hospitals Dorset & Bournemouth University, Poole, UK; Institut des Sciences du Mouvement, CNRS & Aix-Marseille Université, Marseille, France",
+      "year": "2019",
+      "language": "en",
+      "doi": "10.1007/s00221-019-05583-2",
+      "pmid": "31209510",
+      "pmcid": "PMC6675781",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6675781/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "999b3c39d93b29a6e8fc2e1ba9088dd3c9d369696a760fcc3d52a7bf7d4aee35",
+      "original_size_bytes": 144913,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Miall-Cole-Sarlegna 2019 — контроль позы кисти и захвата предметов при хронической сенсорной деафферентации — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-oddsson-2022-walk2wellness-sensory-prosthesis-neuropathy-falls-card",
+      "card_path": "07 Научная база/Источники/Oddsson 2022 — носимый плантарно-вибротактильный нейропротез Walkasins при сенсорной полинейропатии — карточка источника.md",
+      "title": "Oddsson et al. 2022 — носимый плантарно-вибротактильный нейропротез Walkasins при сенсорной полинейропатии и высоком риске падений (испытание walk2Wellness, 26 недель) — карточка источника",
+      "authors": "Oddsson Lars I E; Bisson Teresa; Cohen Helen S; Iloputaife Ikechukwu; Jacobs Laura; Kung Doris; Lipsitz Lewis A; Manor Brad; McCracken Patricia; Rumsey Yvonne; Wrisley Diane M; Koehler-McNicholas Sara R",
+      "organization": "Division of Rehabilitation Science, University of Minnesota & Minneapolis VA Health Care System; Baylor College of Medicine, Houston; Marcus Institute for Aging Research, Hebrew SeniorLife & Harvard Medical School, Boston; RxFunction Inc., Eden Prairie, MN, USA",
+      "year": "2022",
+      "language": "en",
+      "doi": "10.3389/fnagi.2022.931048",
+      "pmid": "36204554",
+      "pmcid": "PMC9531134",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9531134/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "df5983ef97a97eb68239e08d847f9d6db4f6aac893a62a387a836a2b7f8823ed",
+      "original_size_bytes": 230551,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Oddsson 2022 — носимый плантарно-вибротактильный нейропротез Walkasins при сенсорной полинейропатии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-psenicnik-sluga-kozinc-2024-sensorimotor-proprioceptive-balance-meta-card",
+      "card_path": "07 Научная база/Источники/Psenicnik-Sluga-Kozinc 2024 — метаанализ сенсомоторных и проприоцептивных программ тренировки баланса — карточка источника.md",
+      "title": "Pšeničnik Sluga & Kozinc 2024 — систематический обзор и метаанализ сенсомоторных и проприоцептивных программ тренировки баланса — карточка источника",
+      "authors": "Pšeničnik Sluga Silvo; Kozinc Žiga",
+      "organization": "Faculty of Health Sciences, University of Primorska, Izola, Slovenia",
+      "year": "2024",
+      "language": "en",
+      "doi": "10.4081/ejtm.2024.12010",
+      "pmid": "38213185",
+      "pmcid": "PMC11017176",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017176/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "c79d357a1efbc5600e0453e936d1dd94f6888f79f5f07ddaedb5ce82378b8b23",
+      "original_size_bytes": 101418,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Psenicnik-Sluga-Kozinc 2024 — метаанализ сенсомоторных и проприоцептивных программ тренировки баланса — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
+      ]
+    },
+    {
+      "id": "source-w4-s4-synofzik-ilg-2014-intensive-motor-training-ataxia-card",
+      "card_path": "07 Научная база/Источники/Synofzik-Ilg 2014 — интенсивная координаторная физиотерапия и экзергеймы при дегенеративных и афферентных атаксиях — карточка источника.md",
+      "title": "Synofzik & Ilg 2014 — интенсивная координаторная физиотерапия и экзергеймы при дегенеративных и афферентных атаксиях — карточка источника",
+      "authors": "Synofzik Matthis; Ilg Winfried",
+      "organization": "Department of Neurodegenerative Diseases and Section Computational Sensomotorics, Hertie-Institute for Clinical Brain Research, University of Tübingen; German Research Center for Neurodegenerative Diseases (DZNE), Tübingen, Germany",
+      "year": "2014",
+      "language": "en",
+      "doi": "10.1155/2014/583507",
+      "pmid": "24877117",
+      "pmcid": "PMC4022207",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4022207/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pmc_jats_xml",
+      "original_sha256": "06138c12f713e1acbe0c6aff2dc2d27856285113808580425a57aeb38b4d0cdb",
+      "original_size_bytes": 113076,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Synofzik-Ilg 2014 — интенсивная координаторная физиотерапия и экзергеймы при дегенеративных и афферентных атаксиях — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Доказательная нейрореабилитация сенситивной атаксии и моторики кистей с учётом илеостомы.md"
       ]
     },
     {
