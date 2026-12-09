@@ -2,17 +2,42 @@
   "schema_version": 2,
   "repository": "AndrewVerhoturov1/SafeAndrew",
   "stats": {
-    "total_vault_markdown_files": 482,
-    "source_cards": 119,
-    "derived_reviews": 118,
+    "total_vault_markdown_files": 495,
+    "source_cards": 125,
+    "derived_reviews": 125,
     "topic_syntheses": 34,
-    "reading_depth_full_or_sections": 76,
-    "reading_depth_abstract_or_snippets": 42,
-    "local_full_originals_verified_sha256": 62,
-    "abstract_cards_now_upgrade_ready": 14,
+    "reading_depth_full_or_sections": 91,
+    "reading_depth_abstract_or_snippets": 33,
+    "local_full_originals_verified_sha256": 71,
+    "abstract_cards_now_upgrade_ready": 4,
     "cards_with_pubmed_errata_or_comments": 11
   },
   "sources": [
+    {
+      "id": "source-aan-acr-idsa-2020-lyme-disease-guideline-card",
+      "card_path": "07 Научная база/Источники/AAN-ACR-IDSA 2020 — диагностика и лечение болезни Лайма — карточка источника.md",
+      "title": "AAN-ACR-IDSA 2020 — диагностика и лечение болезни Лайма — карточка источника",
+      "authors": "Lantos PM; Rumbaugh J; Bockenstedt LK; Falck-Ytter YT; Aguero-Rosenfeld ME; Auwaerter PG; Baldwin K; Bannuru RR; Belani KK; Bowie WR; Branda JA; Clifford DB; DiMario FJ Jr; Halperin JJ; Krause PJ; Lavergne V; Liang MH; Meissner HC; Nigrovic LE; Nocton JJ; Osani MC; Pruitt AA; Rips J; Rosenfeld LE; Savoy ML; Sood SK; Steere AC; Strle F; Sundel R; Tsao J; Vaysbrot EE; Wormser GP; Zemel LS",
+      "organization": "Infectious Diseases Society of America (IDSA); American Academy of Neurology (AAN); American College of Rheumatology (ACR)",
+      "year": "2020",
+      "language": "en",
+      "doi": "10.1212/WNL.0000000000011151",
+      "pmid": "33257476",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.idsociety.org/practice-guideline/lyme-disease/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_html",
+      "original_sha256": "d4e0939b5a8122f69cb4ca8c6d3b532837f8675c4ecdf5a84d8ff03f69641744",
+      "original_size_bytes": 321384,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/AAN-ACR-IDSA 2020 — диагностика и лечение болезни Лайма — русский разбор.md"
+      ],
+      "topic_paths": []
+    },
     {
       "id": "source-aanem-proper-performance-2025-card",
       "card_path": "07 Научная база/Источники/AANEM 2025 — правильное выполнение и интерпретация ЭНМГ — карточка источника.md",
@@ -103,28 +128,29 @@
     {
       "id": "source-abeyratne-2025-stomal-fc-card",
       "card_path": "07 Научная база/Источники/Abeyratne 2025 — кальпротектин стомы при болезни Крона — карточка источника.md",
-      "title": "Abeyratne 2025 — кальпротектин стомы при болезни Крона — карточка источника",
-      "authors": "Abeyratne K et al.",
-      "organization": "",
+      "title": "Abeyratne 2025 — кальпротектин стомы при болезни Крона — карточка источника этапа 1",
+      "authors": "K. Abeyratne; M. Harb; K. Bensted; S. Ghaly; S. J. Connor; J. M. Andrews; K. D. Lynch",
+      "organization": "Internal Medicine Journal / Royal Australasian College of Physicians",
       "year": "2025",
       "language": "en",
       "doi": "10.1111/imj.16648",
       "pmid": "40055952",
       "pmcid": "PMC11900847",
       "nbk_id": "",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40055952/",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11900847/",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "817a7ba7c962bb310349638d1c9cb5bcfd497426f7147d7f52c92ffe6b6ee342",
       "original_size_bytes": 52166,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Abeyratne 2025 — кальпротектин стомы — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Железодефицит при воспалении — ограничения анализов и кишечных маркеров.md"
+        "07 Научная база/Темы/Железодефицит при воспалении — ограничения анализов и кишечных маркеров.md",
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md"
       ]
     },
     {
@@ -294,8 +320,8 @@
     {
       "id": "source-bao-2013-snn-spinal-mri-card",
       "card_path": "07 Научная база/Источники/Bao 2013 — сенсорная нейронопатия и спинной мозг — карточка источника.md",
-      "title": "Sensory neuronopathy involves the spinal cord and brachial plexus — карточка источника этапа 1",
-      "authors": "Bao Y-F et al.",
+      "title": "Sensory neuronopathy involves the spinal cord and brachial plexus: a quantitative study employing multiple-echo data image combination (MEDIC) and turbo inversion recovery magnitude (TIRM) — карточка источника этапа 1",
+      "authors": "Y. F. Bao; W. J. Tang; D. Q. Zhu; Y. X. Li; C. S. Zee; X. J. Chen; D. Y. Geng",
       "organization": "",
       "year": "2013",
       "language": "en",
@@ -307,7 +333,7 @@
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "48b4c5d41001d8679771e06f3a251ab528083086f43574cd6fc057540b9f34ec",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -334,7 +360,7 @@
       "card_reading_depth": "full_or_sections",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "87b29de19d77b3f6887c43e8600a1b5f752a2dabd3964a842cfb6415f779d873",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [
@@ -385,8 +411,8 @@
     {
       "id": "source-bernetti-2025-subacute-mri-differential",
       "card_path": "07 Научная база/Источники/Bernetti 2025 — МРТ фуникулярного миелоза и другие причины — карточка источника.md",
-      "title": "A Comprehensive Overview of Subacute Combined Degeneration: MRI Diagnostic Challenges and Treatment Pathways — карточка источника",
-      "authors": "C. Bernetti; L. Cea; A. Buoso; F. Greco; M. Rossi; et al.",
+      "title": "A Comprehensive Overview of Subacute Combined Degeneration: MRI Diagnostic Challenges and Treatment Pathways — карточка источника этапа 1",
+      "authors": "C. Bernetti; L. Cea; A. Buoso; F. Greco; M. Rossi; F. Pilato; R. Calandrelli; G. Di Gennaro; V. Di Lazzaro; B. B. Zobel; C. A. Mallio",
       "organization": "",
       "year": "2025",
       "language": "en",
@@ -395,12 +421,12 @@
       "pmcid": "PMC12468238",
       "nbk_id": "",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12468238/",
-      "card_reading_depth": "abstract_or_snippets",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "33db2096b720af88f0c8f038cc41dbc5eed8c42fb4309be308a1381b2fb8884f",
       "original_size_bytes": 113949,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Bernetti 2025 — МРТ при фуникулярном миелозе — русский разбор.md"
@@ -634,6 +660,31 @@
       ]
     },
     {
+      "id": "source-cdc-2024-ebv-laboratory-testing-card",
+      "card_path": "07 Научная база/Источники/CDC 2024 — лабораторная диагностика вируса Эпштейна-Барр — карточка источника.md",
+      "title": "CDC 2024 — лабораторная диагностика вируса Эпштейна-Барр — карточка источника",
+      "authors": "CDC Division of Viral Diseases",
+      "organization": "Centers for Disease Control and Prevention (CDC), National Center for Immunization and Respiratory Diseases, Division of Viral Diseases",
+      "year": "2024",
+      "language": "en",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.cdc.gov/epstein-barr/php/laboratories/index.html",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "official_html",
+      "original_sha256": "5bd7e5edcd12067b91840ad5527ded135c10fb7d6b627191a74ece73c0fe07c0",
+      "original_size_bytes": 48246,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/CDC 2024 — лабораторная диагностика вируса Эпштейна-Барр — русский разбор.md"
+      ],
+      "topic_paths": []
+    },
+    {
       "id": "source-cella-2019-promis-adult-health-profiles",
       "card_path": "07 Научная база/Источники/Cella 2019 — функциональные области PROMIS — карточка источника.md",
       "title": "Cella 2019 — функциональные области PROMIS — карточка источника — библиографическая карточка этапа 1",
@@ -663,7 +714,7 @@
     {
       "id": "source-chen-2024-copper-myelopathy-systematic",
       "card_path": "07 Научная база/Источники/Chen 2024 — систематический обзор миелопатии при дефиците меди — карточка источника.md",
-      "title": "Copper deficiency myelopathy mimicking cervical spondylitic myelopathy: a systematic review of the literature with case report — карточка источника",
+      "title": "Copper deficiency myelopathy mimicking cervical spondylitic myelopathy: a systematic review of the literature with case report — карточка источника этапа 1",
       "authors": "J. W. Chen; T. Zeoli; N. C. Hughes; A. Lane; R. A. Berkman",
       "organization": "",
       "year": "2024",
@@ -676,7 +727,7 @@
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "a49c536b996e073c4c6b3d63be11c73cbf2804085830a8d892da6f480ff76697",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -684,7 +735,8 @@
         "07 Научная база/Производные/Chen 2024 — миелопатия при дефиците меди — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/B1 и B6 — дополнительные дефицитные и токсические факторы нейропатии.md"
+        "07 Научная база/Темы/B1 и B6 — дополнительные дефицитные и токсические факторы нейропатии.md",
+        "07 Научная база/Темы/Задние канатики при поражении чувствительных нервных клеток.md"
       ]
     },
     {
@@ -833,7 +885,9 @@
       "original_size_bytes": 181931,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
-      "derived_paths": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Shiboski 2016-2017 — критерии Шегрена — русский разбор.md"
+      ],
       "topic_paths": [
         "07 Научная база/Темы/Sjogren и paraneoplastic pathways при sensory-autonomic phenotype.md",
         "07 Научная база/Темы/Автономная нейропатия — объективное тестирование.md",
@@ -844,21 +898,21 @@
     {
       "id": "source-den-braber-ymker-2016-icc-scoring-card",
       "card_path": "07 Научная база/Источники/den Braber-Ymker 2016 — клетки Кахаля — карточка источника.md",
-      "title": "den Braber-Ymker 2016 — клетки Кахаля — карточка источника",
+      "title": "den Braber-Ymker 2016 — клетки Кахаля — карточка источника этапа 1",
       "authors": "den Braber-Ymker M; Heijker S; Lammens M; Nagtegaal ID",
-      "organization": "",
+      "organization": "Radboud University Medical Center (Nijmegen) & Antwerp University Hospital",
       "year": "2016",
       "language": "en",
       "doi": "10.1111/nmo.12831",
       "pmid": "27037543",
       "pmcid": "",
       "nbk_id": "",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27037543/",
-      "card_reading_depth": "abstract_or_snippets",
-      "local_original_available": false,
-      "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
-      "original_size_bytes": null,
+      "source_url": "https://hdl.handle.net/2066/171221",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "f6ef18a29d204d3ff1afc5145cd67c03fc684a44fa522e3e8e0b7dc07604ce0d",
+      "original_size_bytes": 506659,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
@@ -989,10 +1043,10 @@
       "pmcid": "",
       "nbk_id": "",
       "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ene.14959",
-      "card_reading_depth": "full_or_sections",
+      "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "7c552f0c429595c3b68fd22c82226e6b78cb5bcff584f0ad3e4038d1ab034c97",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [
@@ -1047,6 +1101,31 @@
       "topic_paths": [
         "07 Научная база/Темы/B1 и B6 — дополнительные дефицитные и токсические факторы нейропатии.md"
       ]
+    },
+    {
+      "id": "source-england-aan-2009-polyneuropathy-lab-genetic-card",
+      "card_path": "07 Научная база/Источники/England 2009 — AAN лабораторная и генетическая оценка полинейропатии — карточка источника.md",
+      "title": "England 2009 — AAN лабораторная и генетическая оценка полинейропатии — карточка источника",
+      "authors": "England JD; Gronseth GS; Franklin G; Carter GT; Kinsella LJ; Cohen JA; Asbury AK; Szigeti K; Lupski JR; Latov N; Lewis RA; Low PA; Fisher MA; Herrmann DN; Howard JF Jr; Lauria G; Miller RG; Polydefkis M; Sumner AJ",
+      "organization": "American Academy of Neurology (AAN); American Association of Neuromuscular and Electrodiagnostic Medicine (AANEM); American Academy of Physical Medicine and Rehabilitation (AAPM&R)",
+      "year": "2009",
+      "language": "en",
+      "doi": "10.1212/01.wnl.0000336370.51010.a1",
+      "pmid": "19056666",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.aan.com/Guidelines/home/GuidelineDetail/315",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": true,
+      "local_original_format": "official_html",
+      "original_sha256": "335ad36a5313646a4c3d67776b865d43522fa79ce061dff285af468618106801",
+      "original_size_bytes": 57096,
+      "upgrade_ready_from_local_vault": true,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/England 2009 — AAN лабораторная и генетическая оценка полинейропатии — русский разбор.md"
+      ],
+      "topic_paths": []
     },
     {
       "id": "source-esscd-2025-coeliac-diagnosis-part1",
@@ -1106,9 +1185,9 @@
     {
       "id": "source-fisher-2017-labial-gland-histopathology",
       "card_path": "07 Научная база/Источники/Fisher 2017 — гистология биопсии слюнных желёз — карточка источника.md",
-      "title": "Fisher 2017 — биопсия малых слюнных желёз — карточка этапа 1",
-      "authors": "Fisher BA; Jonsson R; Daniels T; et al.",
-      "organization": "",
+      "title": "Fisher 2017 — биопсия малых слюнных желёз — карточка источника этапа 1",
+      "authors": "Benjamin A. Fisher; Roland Jonsson; Troy Daniels; Michele Bombardieri; Rachel M. Brown; et al.",
+      "organization": "EULAR Sjögren's Syndrome Task Force / Annals of the Rheumatic Diseases",
       "year": "2017",
       "language": "en",
       "doi": "10.1136/annrheumdis-2016-210448",
@@ -1182,7 +1261,9 @@
       "original_size_bytes": 361407,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
-      "derived_paths": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Basilisco 2024 — adult CIPO — русский разбор.md"
+      ],
       "topic_paths": [
         "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md"
       ]
@@ -1190,27 +1271,28 @@
     {
       "id": "source-gable-2022-cidp-fatigue-longitudinal",
       "card_path": "07 Научная база/Источники/Gable 2022 — утомляемость при CIDP — карточка источника.md",
-      "title": "Gable 2022 — утомляемость при CIDP — карточка источника — библиографическая карточка этапа 1",
-      "authors": "Karissa L Gable; Stojan Peric; et al.",
-      "organization": "",
+      "title": "Gable 2022 — утомляемость при CIDP — карточка источника этапа 1",
+      "authors": "Karissa L. Gable; Stojan Peric; Jeffrey A. Allen; et al.",
+      "organization": "Brain and Behavior / Wiley",
       "year": "2022",
       "language": "en",
       "doi": "10.1002/brb3.2712",
       "pmid": "35862228",
       "pmcid": "PMC9392529",
       "nbk_id": "",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35862228/",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9392529/",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "d83fe0232ee77e452118e708be220c391d67792fff19e682fec153f6e61285d3",
       "original_size_bytes": 69442,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Gable 2022 — утомляемость и переносимость лечения — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
         "07 Научная база/Темы/Качество жизни при хронической нейрогастроэнтерологической болезни — функциональные вопросы.md"
       ]
     },
@@ -1245,16 +1327,16 @@
     {
       "id": "source-gan-2025-stoma-outlet-obstruction-meta",
       "card_path": "07 Научная база/Источники/Gan 2025 — обструкция на выходе илеостомы — карточка источника.md",
-      "title": "Gan 2025 — обструкция на выходе илеостомы — карточка этапа 1",
+      "title": "Gan 2025 — обструкция на выходе илеостомы — карточка источника этапа 1",
       "authors": "Gan JX; Liu HP; Chen K",
-      "organization": "International Journal of Colorectal Disease",
+      "organization": "International Journal of Colorectal Disease / Springer",
       "year": "2025",
       "language": "en",
       "doi": "10.1007/s00384-025-04862-5",
       "pmid": "40374916",
       "pmcid": "PMC12081477",
       "nbk_id": "",
-      "source_url": "https://link.springer.com/article/10.1007/s00384-025-04862-5",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12081477/",
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
@@ -1267,13 +1349,14 @@
       ],
       "topic_paths": [
         "07 Научная база/Темы/CIPO — enteric neuropathy против visceral myopathy — генетическая карта.md",
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
         "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md"
       ]
     },
     {
       "id": "source-garg-2016-myeloneuropathy",
       "card_path": "07 Научная база/Источники/Garg 2016 — подход к сочетанному поражению спинного мозга и нервов — карточка источника.md",
-      "title": "Approach to a case of myeloneuropathy — карточка источника",
+      "title": "Approach to a case of myeloneuropathy — карточка источника этапа 1",
       "authors": "R. K. Garg; H. S. Malhotra; N. Kumar",
       "organization": "",
       "year": "2016",
@@ -1283,12 +1366,12 @@
       "pmcid": "PMC4888679",
       "nbk_id": "",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4888679/",
-      "card_reading_depth": "abstract_or_snippets",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "a5345ec04181e19ea98da91ffb17809dc4962f0836959a5d53dc83a84f670ab6",
       "original_size_bytes": 52647,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Garg 2016 — сочетанное поражение спинного мозга и нервов — русский разбор.md"
@@ -1328,9 +1411,9 @@
     {
       "id": "source-graus-pns-care-2021-card",
       "card_path": "07 Научная база/Источники/Graus 2021 — PNS-Care criteria — карточка источника.md",
-      "title": "Graus et al. 2021 — updated PNS-Care criteria — карточка источника",
-      "authors": "Graus F et al.",
-      "organization": "",
+      "title": "Graus 2021 — критерии паранеопластических синдромов PNS-Care — карточка источника",
+      "authors": "Graus F; Vogrig A; Muñiz-Castrillo S; Antoine JCG; Desestret V; Dubey D; Giometto B; Irani SR; Joubert B; Leypoldt F; McKeon A; Prüss H; Psimaras D; Thomas L; Titulaer MJ; Vedeler CA; Verschuuren JJ; Dalmau J; Honnorat J",
+      "organization": "PNS-Care Panel",
       "year": "2021",
       "language": "en",
       "doi": "10.1212/NXI.0000000000001014",
@@ -1352,7 +1435,9 @@
           "note": ""
         }
       ],
-      "derived_paths": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Graus 2021 — критерии паранеопластических синдромов PNS-Care — русский разбор.md"
+      ],
       "topic_paths": [
         "07 Научная база/Темы/Sjogren и paraneoplastic pathways при sensory-autonomic phenotype.md",
         "07 Научная база/Темы/Нейрональные антитела при дисмотилитете — интерпретация без переоценки.md"
@@ -1502,7 +1587,7 @@
       "id": "source-hemmer-1998-subacute-combined-mri-card",
       "card_path": "07 Научная база/Источники/Hemmer 1998 — МРТ при подострой комбинированной дегенерации — карточка источника.md",
       "title": "Subacute combined degeneration: clinical, electrophysiological, and magnetic resonance imaging findings — карточка источника этапа 1",
-      "authors": "Hemmer B. et al.",
+      "authors": "B. Hemmer; F. X. Glocker; M. Schumacher; G. Deuschl; C. H. Lücking",
       "organization": "",
       "year": "1998",
       "language": "en",
@@ -1512,11 +1597,11 @@
       "nbk_id": "",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/9854956/",
       "card_reading_depth": "abstract_or_snippets",
-      "local_original_available": false,
-      "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
-      "original_size_bytes": null,
-      "upgrade_ready_from_local_vault": false,
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "4203a9350f3c3bc845bbc0b873656d2f7e66e894db3e2a87ca37d47580804043",
+      "original_size_bytes": 6886,
+      "upgrade_ready_from_local_vault": true,
       "errata_and_comments": [
         {
           "ref_type": "CommentIn",
@@ -1533,6 +1618,31 @@
         "07 Научная база/Темы/B12 — диагностика и интерпретация анализов.md",
         "07 Научная база/Темы/Задние канатики при поражении чувствительных нервных клеток.md"
       ]
+    },
+    {
+      "id": "source-jaiser-winston-2010-copper-deficiency-myelopathy-card",
+      "card_path": "07 Научная база/Источники/Jaiser-Winston 2010 — миелопатия при дефиците меди — карточка источника.md",
+      "title": "Jaiser-Winston 2010 — миелопатия при дефиците меди — карточка источника",
+      "authors": "Jaiser SR; Winston GP",
+      "organization": "",
+      "year": "2010",
+      "language": "en",
+      "doi": "10.1007/s00415-010-5511-x",
+      "pmid": "20232210",
+      "pmcid": "PMC3691478",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3691478/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "dc9aac0b58da07c4731256e3c49553576cd98e6a95bd94a2128c0256e53261e6",
+      "original_size_bytes": 140499,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Jaiser-Winston 2010 — миелопатия при дефиците меди — русский разбор.md"
+      ],
+      "topic_paths": []
     },
     {
       "id": "source-javorsky-2021-acth-cortisol-assays",
@@ -1564,9 +1674,9 @@
     {
       "id": "source-juscinska-2026-allgrove-206cases",
       "card_path": "07 Научная база/Источники/Juścińska 2026 — неврологические проявления синдрома Олгроува — карточка источника.md",
-      "title": "Neurological manifestations of Allgrove syndrome in patients carrying a potentially founder p.Ser263Pro variant in the AAAS gene — карточка источника",
+      "title": "Juścińska 2026 — неврологические проявления синдрома Олгроува — карточка источника этапа 1",
       "authors": "E. Juścińska; K. Gadzalska; P. Jakiel; M. Gorządek; et al.",
-      "organization": "",
+      "organization": "Medical University of Lodz / Neurogenetics (Springer)",
       "year": "2026",
       "language": "en",
       "doi": "10.1007/s10048-025-00870-3",
@@ -1574,12 +1684,12 @@
       "pmcid": "PMC12779696",
       "nbk_id": "",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12779696/",
-      "card_reading_depth": "abstract_or_snippets",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "05fa34cd5a3ee1d244b520b74643620facae836ea6728bbef6bfe8f728de538a",
       "original_size_bytes": 93354,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Juścińska 2026 — неврологические проявления синдрома Олгроува — русский разбор.md"
@@ -1619,22 +1729,22 @@
     {
       "id": "source-kim-2023-wgs-after-negative-wes-cmt",
       "card_path": "07 Научная база/Источники/Kim 2023 — геном после отрицательного экзома при CMT — карточка источника.md",
-      "title": "Kim 2023 — геном после отрицательного экзома при CMT — библиографическая карточка этапа 1",
-      "authors": "Young-gon Kim; Hyemi Kwon; Jong-ho Park; et al.",
-      "organization": "Brain Communications / Oxford University Press",
+      "title": "Kim 2023 — геном после отрицательного экзома при CMT — карточка источника этапа 1",
+      "authors": "Young-gon Kim; Hyemi Kwon; Jong-ho Park; Byung-Ok Choi; Ki-Wook Oh; et al.",
+      "organization": "Samsung Medical Center / Brain Communications (Oxford University Press)",
       "year": "2023",
       "language": "en",
       "doi": "10.1093/braincomms/fcad139",
       "pmid": "37180992",
       "pmcid": "PMC10174204",
       "nbk_id": "",
-      "source_url": "https://academic.oup.com/braincomms/article/5/3/fcad139/7146396",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10174204/",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "a407364b32929b0942a17b3b90b9a6b1866dc8ae975edf2b611fe6ed755182fd",
       "original_size_bytes": 77421,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Kim 2023 — результат генома после отрицательного экзома — русский разбор.md"
@@ -1646,9 +1756,9 @@
     {
       "id": "source-knowles-2009-ginmp-techniques-card",
       "card_path": "07 Научная база/Источники/Knowles 2009 — методы нейромышечной гистологии ЖКТ — карточка источника.md",
-      "title": "Knowles 2009 — методы нейромышечной гистологии ЖКТ — карточка источника",
-      "authors": "Knowles CH; De Giorgio R; Kapur RP et al.",
-      "organization": "",
+      "title": "Knowles 2009 — методы нейромышечной гистологии ЖКТ — карточка источника этапа 1",
+      "authors": "Knowles CH; De Giorgio R; Kapur RP; Bruder E; Farrugia G; Geboes K; Gershon MD; Hutson J; Lindberg G; Martin JE; Meier-Ruge WA; Milla PJ; Smith VV; Vandervinden JM; Veress B; Wedel T",
+      "organization": "Gastro 2009 International Working Group",
       "year": "2009",
       "language": "en",
       "doi": "10.1007/s00401-009-0527-y",
@@ -1656,15 +1766,16 @@
       "pmcid": "",
       "nbk_id": "",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/19360428/",
-      "card_reading_depth": "full_or_sections",
+      "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "1a3356501a6935a24ac1064afb0d3aa5d67a7908fce829be3c1af9f1f4052647",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
-        "07 Научная база/Производные/Knowles 2009 — методика нейромышечной гистологии — русский разбор.md"
+        "07 Научная база/Производные/Knowles 2009 — методика нейромышечной гистологии — русский разбор.md",
+        "07 Научная база/Производные/den Braber-Ymker 2016 — клетки Кахаля и воспроизводимость — русский разбор.md"
       ],
       "topic_paths": [
         "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md"
@@ -1673,9 +1784,9 @@
     {
       "id": "source-knowles-2011-enteric-neuron-controls-card",
       "card_path": "07 Научная база/Источники/Knowles 2011 — количественные нормы кишечных нейронов — карточка источника.md",
-      "title": "Knowles 2011 — количественные нормы кишечных нейронов — карточка источника",
-      "authors": "Knowles CH; Veress B; Kapur RP et al.",
-      "organization": "",
+      "title": "Knowles 2011 — количественные нормы кишечных нейронов — карточка источника этапа 1",
+      "authors": "Knowles CH; Veress B; Kapur RP; Wedel T; Farrugia G; Vanderwinden JM; Geboes K; Smith VV; Martin JE; Lindberg G; Milla PJ; De Giorgio R",
+      "organization": "Gastro 2009 International Working Group",
       "year": "2011",
       "language": "en",
       "doi": "10.1111/j.1365-2982.2010.01657.x",
@@ -1686,7 +1797,7 @@
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "06d2edd84019c584991d6c9a93b6e4dfef242d4d38efa20839faafa9ffe81a27",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -1755,7 +1866,7 @@
       "id": "source-kumar-2004-copper-deficiency-myelopathy-card",
       "card_path": "07 Научная база/Источники/Kumar 2004 — медь-дефицитная миелопатия — карточка источника.md",
       "title": "Copper deficiency myelopathy produces a clinical picture like subacute combined degeneration — карточка источника этапа 1",
-      "authors": "Kumar N. et al.",
+      "authors": "N. Kumar; J. B. Gross; J. E. Ahlskog",
       "organization": "",
       "year": "2004",
       "language": "en",
@@ -1767,7 +1878,7 @@
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "8d7e6e9f4a858699e1bb29e9e101a5e297cdc98e5736a0365377c31a878f0541",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -1836,7 +1947,7 @@
     {
       "id": "source-lauria-2000-sensory-ganglia-mri",
       "card_path": "07 Научная база/Источники/Lauria 2000 — задние канатики при сенсорной ганглионопатии — карточка источника.md",
-      "title": "Clinical and magnetic resonance imaging findings in chronic sensory ganglionopathies — карточка источника",
+      "title": "Clinical and magnetic resonance imaging findings in chronic sensory ganglionopathies — карточка источника этапа 1",
       "authors": "G. Lauria; D. Pareyson; M. Grisoli; A. Sghirlanzoni",
       "organization": "",
       "year": "2000",
@@ -1849,7 +1960,7 @@
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "6a4efeaf87ce2a2a64ce531a0452d154051d810647808c595ae851f6f8037569",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -1919,9 +2030,9 @@
     {
       "id": "source-london-classification-ginmp-2010-card",
       "card_path": "07 Научная база/Источники/London Classification 2010 — GI neuromuscular pathology — карточка источника.md",
-      "title": "London Classification 2010 — gastrointestinal neuromuscular pathology — карточка источника",
-      "authors": "Knowles CH et al.",
-      "organization": "",
+      "title": "London Classification 2010 — gastrointestinal neuromuscular pathology — карточка источника этапа 1",
+      "authors": "Knowles CH; De Giorgio R; Kapur RP; Bruder E; Farrugia G; Geboes K; Lindberg G; Martin JE; Meier-Ruge WA; Milla PJ; Smith VV; Vandervinden JM; Veress B; Wedel T",
+      "organization": "Gastro 2009 International Working Group",
       "year": "2010",
       "language": "en",
       "doi": "10.1136/gut.2009.200444",
@@ -1929,10 +2040,10 @@
       "pmcid": "",
       "nbk_id": "",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/20581236/",
-      "card_reading_depth": "full_or_sections",
+      "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "48f9ba0b63b044e1884c9882f21aa98fb14d3ae9bd55cfefb10e089ea83260db",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [
@@ -1953,9 +2064,9 @@
     {
       "id": "source-macdonald-2023-emergency-stoma-qol-review",
       "card_path": "07 Научная база/Источники/MacDonald 2023 — качество жизни после экстренной стомы — карточка источника.md",
-      "title": "MacDonald 2023 — качество жизни после экстренной стомы — карточка источника — библиографическая карточка этапа 1",
+      "title": "MacDonald 2023 — качество жизни после экстренной стомы — карточка источника этапа 1",
       "authors": "Scott MacDonald; Li-Siang Wong; Rachel John-Charles; Tracey McKee; Tara Quasim; Susan Moug",
-      "organization": "",
+      "organization": "Colorectal Disease / University of Glasgow Enlighten Repository",
       "year": "2023",
       "language": "en",
       "doi": "10.1111/codi.16603",
@@ -1963,26 +2074,27 @@
       "pmcid": "",
       "nbk_id": "",
       "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/codi.16603",
-      "card_reading_depth": "abstract_or_snippets",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "pdf_with_text",
       "original_sha256": "6ef931c918aab8ac0dc31e69d967bd17f4e65d277d37ed5b76d83b122fa5f8de",
       "original_size_bytes": 684111,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/MacDonald 2023 — жизнь со стомой и функциональные ограничения — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
         "07 Научная база/Темы/Качество жизни при хронической нейрогастроэнтерологической болезни — функциональные вопросы.md"
       ]
     },
     {
       "id": "source-malagelada-2018-manometry-fullthickness-card",
       "card_path": "07 Научная база/Источники/Malagelada 2018 — манометрия и полнослойная гистология — карточка источника.md",
-      "title": "Malagelada 2018 — манометрия и полнослойная гистология — карточка источника",
-      "authors": "Malagelada C; Karunaratne TB; Accarino A et al.",
-      "organization": "",
+      "title": "Malagelada 2018 — манометрия и полнослойная гистология — карточка источника этапа 1",
+      "authors": "Malagelada C; Karunaratne TB; Accarino A; Cogliandro RF; Landolfi S; Gori A; Boschetti E; Malagelada JR; Stanghellini V; Azpiroz F; De Giorgio R",
+      "organization": "Vall d'Hebron University Hospital (Barcelona) & University of Bologna / University of Ferrara",
       "year": "2018",
       "language": "en",
       "doi": "10.1111/nmo.13219",
@@ -1993,7 +2105,7 @@
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "ee793f86428ff121c0500eb2754a8fb0b0d3bd4bfefb45b73ac1b99e696f6780",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -2007,9 +2119,9 @@
     {
       "id": "source-malagelada-2026-neurological-cipo",
       "card_path": "07 Научная база/Источники/Malagelada 2026 — неврологические причины кишечной псевдообструкции — карточка источника.md",
-      "title": "Clinical presentation, diagnosis and management of chronic intestinal and colonic pseudo-obstruction in neurological diseases — карточка источника",
-      "authors": "C. Malagelada; M. Guarino; E. Bonora; L. Lungaro; G. Barbara; V. Stanghellini; R. De Giorgio",
-      "organization": "",
+      "title": "Malagelada 2026 — неврологические причины кишечной псевдообструкции — карточка источника этапа 1",
+      "authors": "Malagelada C; Guarino M; Bonora E; Lungaro L; Barbara G; Stanghellini V; De Giorgio R",
+      "organization": "Vall d'Hebron University Hospital (Barcelona), University of Ferrara & University of Bologna",
       "year": "2026",
       "language": "en",
       "doi": "10.1016/j.autneu.2026.103473",
@@ -2020,7 +2132,7 @@
       "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "eba3a654d9e332767cb7c754f46a2bfd5a20a5f293b9259d391d635020398e97",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -2028,7 +2140,8 @@
         "07 Научная база/Производные/Malagelada 2026 — неврологические причины кишечной псевдообструкции — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md"
+        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md",
+        "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md"
       ]
     },
     {
@@ -2159,13 +2272,14 @@
         "07 Научная база/Производные/Mondelli 2013 — русский разбор У1.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Задние канатики при поражении чувствительных нервных клеток.md",
         "07 Научная база/Темы/Сенсорная полинейропатия против sensory neuronopathy-ganglionopathy.md"
       ]
     },
     {
       "id": "source-mori-2001-sjogren-dorsal-mri",
       "card_path": "07 Научная база/Источники/Mori 2001 — МРТ задних канатиков при нейронопатии Шегрена — карточка источника.md",
-      "title": "Spinal cord magnetic resonance imaging demonstrates sensory neuronal involvement and clinical severity in neuronopathy associated with Sjögren's syndrome — карточка источника",
+      "title": "Spinal cord magnetic resonance imaging demonstrates sensory neuronal involvement and clinical severity in neuronopathy associated with Sjögren's syndrome — карточка источника этапа 1",
       "authors": "K. Mori; H. Koike; K. Misu; N. Hattori; M. Ichimura; G. Sobue",
       "organization": "",
       "year": "2001",
@@ -2176,11 +2290,11 @@
       "nbk_id": "",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1763541/",
       "card_reading_depth": "abstract_or_snippets",
-      "local_original_available": false,
-      "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
-      "original_size_bytes": null,
-      "upgrade_ready_from_local_vault": false,
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "c646c9ac4c77d6c3cdd5e3617baa8980c0be6f37f5b9420ffd757f0fa7117bc4",
+      "original_size_bytes": 7090,
+      "upgrade_ready_from_local_vault": true,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Mori 2001 — МРТ задних канатиков при нейронопатии Шегрена — русский разбор.md"
@@ -2377,8 +2491,8 @@
     {
       "id": "source-nice-ng239-evidence-c-2024-diagnostic-tests",
       "card_path": "07 Научная база/Источники/NICE NG239 Evidence review C 2024 — диагностические тесты B12 — карточка источника.md",
-      "title": "NICE NG239, Evidence review C — диагностические тесты B12 — карточка этапа 1",
-      "authors": "NICE guideline development group",
+      "title": "NICE NG239, Evidence review C — диагностические тесты B12 — карточка источника этапа 1",
+      "authors": "NICE guideline committee",
       "organization": "National Institute for Health and Care Excellence (NICE)",
       "year": "2024",
       "language": "en",
@@ -2386,13 +2500,13 @@
       "pmid": "38713794",
       "pmcid": "",
       "nbk_id": "NBK603364",
-      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK603364/",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://www.nice.org.uk/guidance/ng239/evidence/c-diagnostic-tests-pdf-13316000799",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "pdf_with_text",
       "original_sha256": "99c782e020c2be3bd23ad7eacc451c2ef493abfa053f9c1422a47f8088ca7d23",
       "original_size_bytes": 1846589,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/NICE NG239 Evidence review C 2024 — точность B12 и ММА — русский разбор.md"
@@ -2405,9 +2519,9 @@
     {
       "id": "source-nightingale-2020-small-intestine-dysmotility",
       "card_path": "07 Научная база/Источники/Nightingale 2020 — тяжёлая дисмоторика тонкой кишки — карточка источника.md",
-      "title": "Nightingale 2020 — тяжёлая дисмоторика тонкой кишки — карточка этапа 1",
+      "title": "Nightingale 2020 — тяжёлая дисмоторика тонкой кишки — карточка источника этапа 1",
       "authors": "Nightingale JMD; Paine P; McLaughlin J; Emmanuel A; Martin JE; Lal S",
-      "organization": "British Society of Gastroenterology",
+      "organization": "British Society of Gastroenterology (Small Bowel and Nutrition Committee; Neurogastroenterology and Motility Committee)",
       "year": "2020",
       "language": "en",
       "doi": "10.1136/gutjnl-2020-321631",
@@ -2415,12 +2529,12 @@
       "pmcid": "PMC7677490",
       "nbk_id": "",
       "source_url": "https://gut.bmj.com/content/69/12/2074",
-      "card_reading_depth": "abstract_or_snippets",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "cc4aab3d681f4ebb8de9f7f9f5e0a38a0c29fae65b736e407ffd4880a4724833",
       "original_size_bytes": 249537,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [
         {
           "ref_type": "CommentIn",
@@ -2432,7 +2546,9 @@
       "derived_paths": [
         "07 Научная база/Производные/Nightingale 2020 — тяжёлая дисмоторика тонкой кишки — русский разбор.md"
       ],
-      "topic_paths": []
+      "topic_paths": [
+        "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md"
+      ]
     },
     {
       "id": "source-nightingale-2022-high-output-stoma-safety",
@@ -2465,7 +2581,7 @@
       "id": "source-norcliffe-kaufmann-orthostatic-2018-u4",
       "card_path": "07 Научная база/Источники/Norcliffe-Kaufmann 2018 — реакция пульса при падении давления У4 — карточка источника.md",
       "title": "Orthostatic Heart Rate Changes in Patients with Autonomic Failure caused by Neurodegenerative Synucleinopathies — карточка источника У4",
-      "authors": "Norcliffe-Kaufmann L; Kaufmann H; Palma JA; et al.",
+      "authors": "Norcliffe-Kaufmann L; Kaufmann H; Palma JA; Shibao CA; Biaggioni I; Peltier AC; Singer W; Low PA; Goldstein DS; Gibbons CH; Freeman R; Robertson D",
       "organization": "",
       "year": "2018",
       "language": "en",
@@ -2473,7 +2589,7 @@
       "pmid": "29405350",
       "pmcid": "PMC5867255",
       "nbk_id": "",
-      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ana.25170",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867255/",
       "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
@@ -2581,28 +2697,29 @@
         "07 Научная база/Производные/Park 2025 — кальпротектин илеостомы — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Железодефицит при воспалении — ограничения анализов и кишечных маркеров.md"
+        "07 Научная база/Темы/Железодефицит при воспалении — ограничения анализов и кишечных маркеров.md",
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md"
       ]
     },
     {
       "id": "source-pedersen-2019-ileostomy-spot-urine-sodium",
       "card_path": "07 Научная база/Источники/Pedersen 2019 — натрий мочи после илеостомы — карточка источника.md",
-      "title": "Pedersen 2019 — натрий мочи после илеостомы — карточка источника — библиографическая карточка этапа 1",
+      "title": "Pedersen 2019 — натрий мочи после илеостомы — карточка источника этапа 1",
       "authors": "Anne Kathrine Nissen Pedersen; Charlotte Rud; Trine Levring Wilkens; Mette Borre; Jens Rikardt Andersen; Jens Frederik Dahlerup; Christian Lodberg Hvas",
-      "organization": "",
+      "organization": "Aarhus University Hospital / Journal of Parenteral and Enteral Nutrition",
       "year": "2019",
       "language": "en",
       "doi": "10.1002/jpen.1593",
       "pmid": "30985012",
       "pmcid": "PMC7065244",
       "nbk_id": "",
-      "source_url": "https://doi.org/10.1002/jpen.1593",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7065244/",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "ab2ab4dc52e37134a693dbfd0f8f5f74520d64cbe75b745f7e3916efe699edae",
       "original_size_bytes": 97409,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Pedersen 2019 — разовый натрий мочи и потери соли — русский разбор.md"
@@ -2614,22 +2731,22 @@
     {
       "id": "source-penny-bsg-2026-coeliac-guideline",
       "card_path": "07 Научная база/Источники/BSG Penny 2026 — диагностика целиакии взрослых — карточка источника.md",
-      "title": "Penny et al. BSG 2026 — целиакия у взрослых — карточка этапа 1",
-      "authors": "Penny HA; Shiha MG; Raju SA; Nandi N; Trott N; et al.",
-      "organization": "",
+      "title": "BSG Penny 2026 — диагностика целиакии взрослых — карточка источника этапа 1",
+      "authors": "Hugo A. Penny; Mohamed G. Shiha; Suneil A. Raju; Nicoletta Nandi; Nick Trott; David S. Sanders; et al.",
+      "organization": "British Society of Gastroenterology (BSG)",
       "year": "2026",
       "language": "en",
       "doi": "10.1136/gutjnl-2025-337747",
       "pmid": "42437688",
       "pmcid": "",
       "nbk_id": "",
-      "source_url": "https://gut.bmj.com/content/gutjnl/early/2026/07/09/gutjnl-2025-337747.full.pdf",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://gut.bmj.com/content/early/2026/07/09/gutjnl-2025-337747",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "official_html",
       "original_sha256": "1211c183cfa80c0f2f868289aa620f6b492ad4776916d2a7593945be825cce5b",
       "original_size_bytes": 116861,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/BSG Penny 2026 — диагностика целиакии — русский разбор.md"
@@ -2720,22 +2837,22 @@
     {
       "id": "source-record-2024-genome-cmt-specialist-cohort",
       "card_path": "07 Научная база/Источники/Record 2024 — результативность генома в клинике наследственной нейропатии — карточка источника.md",
-      "title": "Record 2024 — результативность генома в клинике наследственной нейропатии — библиографическая карточка этапа 1",
-      "authors": "Christopher J. Record; Menelaos Pipis; Mariola Skorupinska; et al.",
-      "organization": "Brain / Oxford University Press",
+      "title": "Record 2024 — результативность генома в клинике наследственной нейропатии — карточка источника этапа 1",
+      "authors": "Christopher J. Record; Menelaos Pipis; Mariola Skorupinska; Alexander M. Rossor; Mary M. Reilly; et al.",
+      "organization": "UCL Queen Square Institute of Neurology / Brain (Oxford University Press)",
       "year": "2024",
       "language": "en",
       "doi": "10.1093/brain/awae064",
       "pmid": "38481354",
       "pmcid": "PMC11370804",
       "nbk_id": "",
-      "source_url": "https://academic.oup.com/brain/article/147/9/3144/7628356",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370804/",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "949b49c26e93c1382314d334891543fcbdab66ccb11bf341c75565c6f7aa8dba",
       "original_size_bytes": 181153,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Record 2024 — дополнительная результативность генома — русский разбор.md"
@@ -2908,6 +3025,33 @@
       ]
     },
     {
+      "id": "source-snook-bsg-2021-ida-guideline-card",
+      "card_path": "07 Научная база/Источники/Snook 2021 — рекомендации BSG по железодефицитной анемии — карточка источника.md",
+      "title": "Snook 2021 — рекомендации BSG по железодефицитной анемии — карточка источника",
+      "authors": "Snook J; Bhala N; Beales ILP; Cannings D; Kightley C; Logan RPH; Pritchard DM; Sidhu R; Surgenor S; Thomas W; Verma AM; Goddard AF",
+      "organization": "British Society of Gastroenterology (BSG)",
+      "year": "2021",
+      "language": "en",
+      "doi": "10.1136/gutjnl-2021-325210",
+      "pmid": "34497146",
+      "pmcid": "PMC8515119",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "6e3d1d1c118ffe7a47bd1aa83cec4457b09c2ab4fb4a2ba2a66c1a14b540d22e",
+      "original_size_bytes": 322872,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Snook 2021 — рекомендации BSG по железодефицитной анемии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Железодефицит при воспалении — ограничения анализов и кишечных маркеров.md"
+      ]
+    },
+    {
       "id": "source-stewart-2022-b6-ciap-negative-cohort",
       "card_path": "07 Научная база/Источники/Stewart 2022 — B6 и тяжесть хронической аксональной нейропатии — карточка источника.md",
       "title": "Stewart et al. 2022 — отрицательные результаты по уровню B6 и тяжести нейропатии — карточка этапа 1",
@@ -2937,27 +3081,28 @@
     {
       "id": "source-takahashi-2026-cipo-qol-cohort",
       "card_path": "07 Научная база/Источники/Takahashi 2026 — качество жизни при CIPO — карточка источника.md",
-      "title": "Takahashi 2026 — качество жизни при CIPO — карточка источника — библиографическая карточка этапа 1",
+      "title": "Takahashi 2026 — качество жизни при CIPO — карточка источника этапа 1",
       "authors": "Kota Takahashi; Takaomi Kessoku; Hidenori Ohkubo; et al.",
-      "organization": "",
+      "organization": "Journal of Neurogastroenterology and Motility",
       "year": "2026",
       "language": "en",
       "doi": "10.5056/jnm25103",
       "pmid": "41952407",
       "pmcid": "PMC13071417",
       "nbk_id": "",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41952407/",
-      "card_reading_depth": "abstract_or_snippets",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13071417/",
+      "card_reading_depth": "full_or_sections",
       "local_original_available": true,
       "local_original_format": "jats_xml_full_body",
       "original_sha256": "95286f4bfaf6d41c01b6cd7fce43ce136a4f0b8d3a11d199ff475f29c077a2ec",
       "original_size_bytes": 103511,
-      "upgrade_ready_from_local_vault": true,
+      "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
       "derived_paths": [
         "07 Научная база/Производные/Takahashi 2026 — качество жизни при CIPO и ограничения наблюдения — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Илеостома — потери жидкости и измеримая безопасность.md",
         "07 Научная база/Темы/Качество жизни при хронической нейрогастроэнтерологической болезни — функциональные вопросы.md"
       ]
     },
@@ -3280,9 +3425,9 @@
     {
       "id": "source-verhagen-1999-antroduodenal-manometry-yield",
       "card_path": "07 Научная база/Источники/Verhagen 1999 — клиническая ценность антродуоденальной манометрии — карточка источника.md",
-      "title": "Verhagen 1999 — клиническая ценность антродуоденальной манометрии — карточка этапа 1",
+      "title": "Verhagen 1999 — клиническая ценность антродуоденальной манометрии — карточка источника этапа 1",
       "authors": "Verhagen MA; Samsom M; Jebbink RJ; Smout AJ",
-      "organization": "European Journal of Gastroenterology & Hepatology",
+      "organization": "University Hospital Utrecht, The Netherlands",
       "year": "1999",
       "language": "en",
       "doi": "10.1097/00042737-199905000-00010",
@@ -3290,10 +3435,10 @@
       "pmcid": "",
       "nbk_id": "",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/10755256/",
-      "card_reading_depth": "full_or_sections",
+      "card_reading_depth": "abstract_or_snippets",
       "local_original_available": false,
       "local_original_format": "pubmed_xml_only",
-      "original_sha256": "",
+      "original_sha256": "103204a449623b358a34a0609185be309df4abf790bad11fa0444fb46b492f53",
       "original_size_bytes": null,
       "upgrade_ready_from_local_vault": false,
       "errata_and_comments": [],
@@ -3301,8 +3446,34 @@
         "07 Научная база/Производные/Verhagen 1999 — манометрия и неспецифические результаты — русский разбор.md"
       ],
       "topic_paths": [
-        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md"
+        "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md",
+        "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md"
       ]
+    },
+    {
+      "id": "source-whitcomb-aga-2023-epi-clinical-practice-update-card",
+      "card_path": "07 Научная база/Источники/Whitcomb 2023 — AGA экзокринная недостаточность поджелудочной железы — карточка источника.md",
+      "title": "Whitcomb 2023 — AGA экзокринная недостаточность поджелудочной железы — карточка источника",
+      "authors": "Whitcomb DC; Buchner AM; Forsmark CE",
+      "organization": "American Gastroenterological Association (AGA) Institute Clinical Practice Updates Committee",
+      "year": "2023",
+      "language": "en",
+      "doi": "10.1053/j.gastro.2023.07.007",
+      "pmid": "37737818",
+      "pmcid": "PMC11190531",
+      "nbk_id": "",
+      "source_url": "https://doi.org/10.1053/j.gastro.2023.07.007",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "0e67b36eac075ee562ad46a89e7ff37f6898ff47149e7c0b825f4c0cfd60ba4b",
+      "original_size_bytes": 1603804,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Whitcomb 2023 — AGA экзокринная недостаточность поджелудочной железы — русский разбор.md"
+      ],
+      "topic_paths": []
     },
     {
       "id": "source-who-2020-ferritin-inflammation-card",
