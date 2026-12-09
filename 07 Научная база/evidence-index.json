@@ -2,14 +2,14 @@
   "schema_version": 2,
   "repository": "AndrewVerhoturov1/SafeAndrew",
   "stats": {
-    "total_vault_markdown_files": 495,
-    "source_cards": 125,
-    "derived_reviews": 125,
-    "topic_syntheses": 34,
-    "reading_depth_full_or_sections": 91,
-    "reading_depth_abstract_or_snippets": 33,
-    "local_full_originals_verified_sha256": 71,
-    "abstract_cards_now_upgrade_ready": 4,
+    "total_vault_markdown_files": 551,
+    "source_cards": 151,
+    "derived_reviews": 151,
+    "topic_syntheses": 38,
+    "reading_depth_full_or_sections": 108,
+    "reading_depth_abstract_or_snippets": 42,
+    "local_full_originals_verified_sha256": 90,
+    "abstract_cards_now_upgrade_ready": 6,
     "cards_with_pubmed_errata_or_comments": 11
   },
   "sources": [
@@ -36,7 +36,9 @@
       "derived_paths": [
         "07 Научная база/Производные/AAN-ACR-IDSA 2020 — диагностика и лечение болезни Лайма — русский разбор.md"
       ],
-      "topic_paths": []
+      "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+      ]
     },
     {
       "id": "source-aanem-proper-performance-2025-card",
@@ -628,6 +630,7 @@
         "07 Научная база/Темы/Sjogren и paraneoplastic pathways при sensory-autonomic phenotype.md",
         "07 Научная база/Темы/Задние канатики при поражении чувствительных нервных клеток.md",
         "07 Научная база/Темы/Сенсорная полинейропатия против sensory neuronopathy-ganglionopathy.md",
+        "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md",
         "07 Научная база/Темы/Чувствительная нейронопатия — от признаков к поиску причины.md",
         "07 Научная база/Темы/Шегрен — объективная диагностика при отрицательных антителах.md"
       ]
@@ -946,6 +949,7 @@
         "07 Научная база/Производные/DGVS-DGNM 2022 — полнослойная гистология — русский разбор.md"
       ],
       "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md",
         "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md"
       ]
     },
@@ -3448,6 +3452,708 @@
       "topic_paths": [
         "07 Научная база/Темы/Полинейропатия и кишечная псевдообструкция — общие причины.md",
         "07 Научная база/Темы/Полнослойная гистология кишечника — что должен оценить эксперт.md"
+      ]
+    },
+    {
+      "id": "source-w2-deit-antonucci-stanghellini-2008-bologna-cipo-card",
+      "card_path": "07 Научная база/Источники/Antonucci-Stanghellini 2008 — хроническая кишечная псевдообструкция Болонская школа — карточка источника.md",
+      "title": "Antonucci, De Giorgio & Stanghellini 2008 — хроническая кишечная псевдообструкция (Болонская школа) — карточка источника",
+      "authors": "Antonucci Antonio; Fronzoni Lucia; Cogliandro Laura; Cogliandro Rosanna F; Caputo Claudio; De Giorgio Roberto; Pallotti Francesco; Barbara Giovanni; Corinaldesi Roberto; Stanghellini Vincenzo",
+      "organization": "Department of Internal Medicine and Gastroenterology, University of Bologna (Policlinico S. Orsola-Malpighi), Bologna, Italy",
+      "year": "2008",
+      "language": "en",
+      "doi": "10.3748/wjg.14.2953",
+      "pmid": "18494042",
+      "pmcid": "PMC2712158",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18494042/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "64ab6b707106f7d1dee491ff91c00839daace14af66b6b2ebfc94327fa9b1a64",
+      "original_size_bytes": 8416,
+      "upgrade_ready_from_local_vault": true,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Antonucci-Stanghellini 2008 — хроническая кишечная псевдообструкция Болонская школа — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+      ]
+    },
+    {
+      "id": "source-w2-deit-degiorgio-stanghellini-2011-cipo-phenotypes-card",
+      "card_path": "07 Научная база/Источники/De Giorgio-Stanghellini 2011 — клиника диагностика и терапия взрослой CIPO — карточка источника.md",
+      "title": "De Giorgio & Stanghellini 2011 — клинические фенотипы, диагностика и терапия взрослой CIPO (Болонская школа) — карточка источника",
+      "authors": "De Giorgio Roberto; Cogliandro Rosanna F; Barbara Giovanni; Corinaldesi Roberto; Stanghellini Vincenzo",
+      "organization": "Department of Clinical Medicine, University of Bologna (St. Orsola-Malpighi Hospital), Bologna, Italy",
+      "year": "2011",
+      "language": "en",
+      "doi": "10.1016/j.gtc.2011.09.005",
+      "pmid": "22100118",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22100118/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "526e33d02e33809c69ac40945c51595ba230590219a5513d31308f64fa23f133",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/De Giorgio-Stanghellini 2011 — клиника диагностика и терапия взрослой CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+      ]
+    },
+    {
+      "id": "source-w2-deit-dgn-awmf-030-067-2024-polyneuropathien-card",
+      "card_path": "07 Научная база/Источники/DGN-AWMF 030-067 2024 — диагностика полинейропатий — карточка источника.md",
+      "title": "DGN-AWMF 030-067 2024 — диагностика полинейропатий (S1-Leitlinie, Version 6.1) — карточка источника",
+      "authors": "Heuß Dieter (federführend); Grimm Alexander; Klehmet Juliane; Kurth Ingo; Lehmann Helmar; Sommer Claudia; Gustafsson Thieme Andrea; Wilken Bernd; Fanciulli Alessandra; Löscher Wolfgang; Renaud Susanne",
+      "organization": "Deutsche Gesellschaft für Neurologie (DGN); Österreichische Gesellschaft für Neurologie (ÖGN); Schweizerische Neurologische Gesellschaft (SNG); AWMF",
+      "year": "2024",
+      "language": "de",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.dgn.org/cms-content/030067_LL_Polyneuropathien_2024_V6.1_1754925228082.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "3c9a572301c896dcd914e619af8b37eaf630855f01204a25f8fbc35b4829eb82",
+      "original_size_bytes": 1324629,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/DGN-AWMF 030-067 2024 — диагностика полинейропатий — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+      ]
+    },
+    {
+      "id": "source-w2-deit-dgn-awmf-030-130-2026-immunneuropathien-card",
+      "card_path": "07 Научная база/Источники/DGN-AWMF 030-130 2026 — терапия иммуноопосредованных нейропатий — карточка источника.md",
+      "title": "DGN-AWMF 030-130 2026 — терапия иммуноопосредованных нейропатий (S2e-Leitlinie) — карточка источника",
+      "authors": "Sommer Claudia (federführend); Pitarokoili Kalliopi (federführend); Baum Petra; Gießmann Lena; Grimm Alexander; Lehmann Helmar; Meyer zu Hörste Gerd; Schreiner Bettina; Stettner Mark; Zimprich Fritz; Faust-Becker Gabriele",
+      "organization": "Deutsche Gesellschaft für Neurologie (DGN); DGKN; DEGUM; ÖGN; SNG; AWMF",
+      "year": "2026",
+      "language": "de",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.dgn.org/cms-content/030130_Immunvermittelte_Neuropathien_2026_final_final_1770289963677.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "553187cd8b2ffc7adf8bb7e264281c303e0321e55a86ae9b3b4f9dfc625cb9d7",
+      "original_size_bytes": 1185097,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/DGN-AWMF 030-130 2026 — терапия иммуноопосредованных нейропатий — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+      ]
+    },
+    {
+      "id": "source-w2-deit-dinardo-stanghellini-degiorgio-2023-cipo-therapy-card",
+      "card_path": "07 Научная база/Источники/Di Nardo-Stanghellini-De Giorgio 2023 — фармакологическая и нутритивная терапия CIPO — карточка источника.md",
+      "title": "Di Nardo, Stanghellini & De Giorgio 2023 — фармакологическая и нутритивная терапия CIPO у детей и взрослых — карточка источника",
+      "authors": "Di Nardo Giovanni; Zenzeri Letizia; Guarino Michele; Molfino Alessio; Parisi Pasquale; Barbara Giovanni; Stanghellini Vincenzo; De Giorgio Roberto",
+      "organization": "Sapienza University of Rome; University of Bologna (Barbara G, Stanghellini V); University of Ferrara (De Giorgio R), Italy",
+      "year": "2023",
+      "language": "en",
+      "doi": "10.1080/17474124.2023.2193887",
+      "pmid": "36939480",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36939480/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "516215c262843556cb3886e4566989dac7c0a3840fecae706f6834463e3e2da4",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Di Nardo-Stanghellini-De Giorgio 2023 — фармакологическая и нутритивная терапия CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+      ]
+    },
+    {
+      "id": "source-w2-deit-vasina-degiorgio-2006-inflammatory-enteric-neuropathy-card",
+      "card_path": "07 Научная база/Источники/Vasina-Stanghellini-De Giorgio 2006 — воспалительная нейропластичность и энтеральные ганглиониты — карточка источника.md",
+      "title": "Vasina, Stanghellini & De Giorgio 2006 — воспалительная нейропластичность и энтеральные ганглиониты — карточка источника",
+      "authors": "Vasina Valentina; Barbara Giovanni; Talamonti Laura; Stanghellini Vincenzo; Corinaldesi Roberto; Tonini Marcello; De Ponti Fabrizio; De Giorgio Roberto",
+      "organization": "Department of Internal Medicine and Gastroenterology & Department of Pharmacology, University of Bologna, Bologna, Italy",
+      "year": "2006",
+      "language": "en",
+      "doi": "10.1016/j.autneu.2006.02.025",
+      "pmid": "16624634",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16624634/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "09e29c4c8075d2110b75004c8924f116da012fba48eb9d5850f200af9e755782",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Vasina-Stanghellini-De Giorgio 2006 — воспалительная нейропластичность и энтеральные ганглиониты — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Немецкие руководства AWMF-DGN и Болонская школа — диагностика полинейропатий и висцеральных нейромиопатий.md"
+      ]
+    },
+    {
+      "id": "source-w2-fr-camdessanche-antoine-2014-snn-strategy-card",
+      "card_path": "07 Научная база/Источники/Camdessanché-Antoine 2014 — диагностическая стратегия при сенсорной нейронопатии — карточка источника.md",
+      "title": "Camdessanché & Antoine 2014 — диагностическая стратегия при сенсорной нейронопатии — карточка источника",
+      "authors": "Camdessanché Jean-Philippe; Antoine Jean-Christophe",
+      "organization": "Service de neurologie, CHU de Saint-Étienne; Centre de référence des maladies neuromusculaires rares Rhône-Alpes (FILSLAN / FILNEMUS)",
+      "year": "2014",
+      "language": "fr",
+      "doi": "10.1016/j.lpm.2014.02.034",
+      "pmid": "25201592",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25201592/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "fc8e7992ad8b4630c8a5c5440a77344d3f89b01539ab64e0ef814e0bf22c2130",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Camdessanché-Antoine 2014 — диагностическая стратегия при сенсорной нейронопатии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
+      ]
+    },
+    {
+      "id": "source-w2-fr-has-pnds-2021-pidc-filslan-card",
+      "card_path": "07 Научная база/Источники/HAS PNDS 2021 — хроническая воспалительная демиелинизирующая полирадикулонейропатия PIDC — карточка источника.md",
+      "title": "HAS PNDS 2021 — хроническая воспалительная демиелинизирующая полирадикулонейропатия (PIDC) — карточка источника",
+      "authors": "Centre de Référence des Maladies Rares des Neuropathies périphériques rares (CHU Bicêtre)",
+      "organization": "Haute Autorité de Santé (HAS); Centre de Référence des Maladies Rares « Neuropathies périphériques rares » (CHU Bicêtre / réseau FILSLAN - FILNEMUS)",
+      "year": "2021",
+      "language": "fr",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.has-sante.fr/upload/docs/application/pdf/2021-04/polyradiculoneuropathie_inflammatoire_demyelinisante_chronique_-_pnds.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "5adafc40be711876c58a4b0d6424ddbe38ca16b0c9c6d08b3826ec78f1f0699e",
+      "original_size_bytes": 1034907,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/HAS PNDS 2021 — хроническая воспалительная демиелинизирующая полирадикулонейропатия PIDC — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
+      ]
+    },
+    {
+      "id": "source-w2-fr-has-pnds-2021-poic-mardi-card",
+      "card_path": "07 Научная база/Источники/HAS PNDS 2021 — хроническая кишечная псевдообструкция POIC MaRDi-FIMATHO — карточка источника.md",
+      "title": "HAS PNDS 2021 — хроническая кишечная псевдообструкция (POIC, MaRDi-FIMATHO) — карточка источника",
+      "authors": "Centre de Référence des maladies rares digestives MaRDi (Bellaïche Marc; Hugot Jean-Pierre; Goulet Olivier et groupe de travail FIMATHO-MaRDi)",
+      "organization": "Haute Autorité de Santé (HAS); Centre de Référence des maladies rares digestives (MaRDi); Filière FIMATHO",
+      "year": "2021",
+      "language": "fr",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.has-sante.fr/upload/docs/application/pdf/2021-11/2021_11_pnds_poic_enfant_nov_2021_vf.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "eb7c16358a5e965106f68d9374bc6c0387f666c83ea6964fe75e3bd87363808b",
+      "original_size_bytes": 1516998,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/HAS PNDS 2021 — хроническая кишечная псевдообструкция POIC MaRDi-FIMATHO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
+      ]
+    },
+    {
+      "id": "source-w2-fr-has-pnds-2022-sjogren-fai2r-card",
+      "card_path": "07 Научная база/Источники/HAS PNDS 2022 — болезнь и синдром Шегрена FAI2R — карточка источника.md",
+      "title": "HAS PNDS 2022 — болезнь и синдром Шегрена (FAI2R) — карточка источника",
+      "authors": "Devauchelle Valérie; Mariette Xavier; Benyoussef Anas-Alexis; Boisrame Sylvie; Cochener Béatrice; Cornec Divi; Nocturne Gaëtane; Gottenberg Jacques-Eric; Hachulla Eric; Labalette Pierre; Le Guern Véronique; Labeyrie Céline; Seror Raphaèle; Costedoat-Chalumeau Nathalie et al.",
+      "organization": "Haute Autorité de Santé (HAS); Centres de référence CeRAINO & Île-de-France; Filière FAI2R",
+      "year": "2022",
+      "language": "fr",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.has-sante.fr/upload/docs/application/pdf/2022-03/pnds_sjogren_mars_2022.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "89bd2674abf1987378140cebeab7a2c2fc46bb398867abf96f7e609eeb950b54",
+      "original_size_bytes": 3497082,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/HAS PNDS 2022 — болезнь и синдром Шегрена FAI2R — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
+      ]
+    },
+    {
+      "id": "source-w2-fr-sabbagh-amiot-joly-2013-cipo-surgery-card",
+      "card_path": "07 Научная база/Источники/Sabbagh-Amiot-Joly 2013 — хирургическая тактика без трансплантации у 63 взрослых с CIPO — карточка источника.md",
+      "title": "Sabbagh, Amiot & Joly 2013 — хирургическая тактика без трансплантации у 63 взрослых с CIPO — карточка источника",
+      "authors": "Sabbagh Charles; Amiot Aurélien; Maggiori Léon; Corcos Olivier; Joly Francisca; Panis Yves",
+      "organization": "Services de Chirurgie Colorectale et de Gastroentérologie / Assistance Nutritive, Hôpital Beaujon (AP-HP, Clichy), France",
+      "year": "2013",
+      "language": "en",
+      "doi": "10.1111/nmo.12191",
+      "pmid": "23895212",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23895212/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "6e1e970e627158fb6eb53e592588764d0a07cca72659a828c3b9502625f92ac8",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Sabbagh-Amiot-Joly 2013 — хирургическая тактика без трансплантации у 63 взрослых с CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
+      ]
+    },
+    {
+      "id": "source-w2-fr-ta-joly-2026-mardi-cipo-130-card",
+      "card_path": "07 Научная база/Источники/Ta-Joly 2026 — гистогенетическая классификация 130 взрослых с CIPO MaRDi — карточка источника.md",
+      "title": "Ta & Joly 2026 — гистогенетическая классификация 130 взрослых с CIPO (MaRDi, Hôpital Beaujon) — карточка источника",
+      "authors": "Ta Minh-Chau; Cazals-Hatem Dominique; Billiauws Lore; Amiot Aurélien; Bellaiche Marc; Berrebi Dominique; Coffin Benoit; Corcos Olivier; Ecochard-Dugelay Emmanuelle; Goulet Olivier; Lacaille Florence; Lambe Cécile; Nadjar Yann; Rendu John; Talbotec Cécile; Charbit-Henrion Fabienne; Joly Francisca",
+      "organization": "Hôpital Beaujon (AP-HP, Clichy); Centre de Référence des Maladies Rares Digestives (MaRDi / FIMATHO), France",
+      "year": "2026",
+      "language": "en",
+      "doi": "10.14309/ajg.0000000000003980",
+      "pmid": "41744400",
+      "pmcid": "PMC13629656",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13629656/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "2ed910c3b23feb39d4d2eccddb631a321d294fd7db116b9597cf5c30a117e810",
+      "original_size_bytes": 85146,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Ta-Joly 2026 — гистогенетическая классификация 130 взрослых с CIPO MaRDi — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Французская школа PNDS и MaRDi-FILSLAN — сенсорные нейронопатии и взрослая CIPO.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-iida-ohkubo-nakajima-2013-cipo-survey-card",
+      "card_path": "07 Научная база/Источники/Iida-Ohkubo-Nakajima 2013 — общенациональная эпидемиология и критерии взрослой CIPO в Японии — карточка источника.md",
+      "title": "Iida, Ohkubo & Nakajima 2013 — общенациональная эпидемиология и критерии взрослой CIPO в Японии — карточка источника",
+      "authors": "Iida Hiroshi; Ohkubo Hidenori; Inamori Masahiko; Nakajima Atsushi; Sato Hajime",
+      "organization": "Hepatology and Gastroenterology, Yokohama City University School of Medicine; MHLW Research Group on CIPO, Japan",
+      "year": "2013",
+      "language": "en",
+      "doi": "10.2188/jea.je20120173",
+      "pmid": "23831693",
+      "pmcid": "PMC3709546",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3709546/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "35383b3ab9af668302e866a7a3c793635ea8436a58989ca65da43f0fc5333c06",
+      "original_size_bytes": 75456,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Iida-Ohkubo-Nakajima 2013 — общенациональная эпидемиология и критерии взрослой CIPO в Японии — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-mhlw-nanbyo-99-2024-ciip-criteria-card",
+      "card_path": "07 Научная база/Источники/MHLW Nanbyo 99 2024 — официальные японские критерии и тяжесть идиопатической CIPO — карточка источника.md",
+      "title": "MHLW Nanbyo 99 2024 — официальные японские критерии и тяжесть хронической идиопатической кишечной псевдообструкции — карточка источника",
+      "authors": "厚生労働省 難治性疾患政策研究班 (Taguchi Tomoaki; Nakajima Atsushi et al.)",
+      "organization": "厚生労働省 (Ministry of Health, Labour and Welfare of Japan — MHLW Nanbyo); исследовательские группы проф. Т. Тагути (Университет Кюсю) и проф. А. Накадзимы (Yokohama City University)",
+      "year": "2024",
+      "language": "ja",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.nanbyou.or.jp/wp-content/uploads/upload_files/File/099-202404-kijyun.pdf",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "08295a214583227572236168e1f777649b016643b388522728ca3e741b8fa99d",
+      "original_size_bytes": 152045,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/MHLW Nanbyo 99 2024 — официальные японские критерии и тяжесть идиопатической CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-nagata-matsuura-2023-antigachr-fnsd-card",
+      "card_path": "07 Научная база/Источники/Nagata-Matsuura 2023 — антитела anti-gAChR при функциональных неврологических расстройствах — карточка источника.md",
+      "title": "Nagata & Matsuura 2023 — антитела anti-gAChR (LIPS) при функциональных неврологических расстройствах: границы специфичности — карточка источника",
+      "authors": "Nagata Ryusei; Matsuura Eiji; Nozuma Satoshi; Dozono Mika; Noguchi Yutaka; Ando Masahiro; Hiramatsu Yu; Kodama Daisuke; Tanaka Masakazu; Kubota Ryuji; Takashima Hiroshi",
+      "organization": "Department of Neurology and Geriatrics, Kagoshima University Graduate School of Medical and Dental Sciences; Nagasaki Kawatana Medical Center / Kumamoto University LIPS Network, Japan",
+      "year": "2023",
+      "language": "en",
+      "doi": "10.3389/fneur.2023.1137958",
+      "pmid": "36860574",
+      "pmcid": "PMC9968745",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968745/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "fb4f90fd349be3232efab9cf09a067ad5335058577e6116ee1f1f6c8a899b53c",
+      "original_size_bytes": 82329,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Nagata-Matsuura 2023 — антитела anti-gAChR при функциональных неврологических расстройствах — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-nakane-2019-jstage-aag-review-card",
+      "card_path": "07 Научная база/Источники/Nakane 2019 — клинический обзор аутоиммунной вегетативной ганглиопатии AAG на J-STAGE — карточка источника.md",
+      "title": "Nakane 2019 — клинический обзор японской школы аутоиммунной вегетативной ганглиопатии (AAG) на J-STAGE — карточка источника",
+      "authors": "中根 俊成 (Nakane Shunya)",
+      "organization": "熊本大学病院分子神経治療学寄附講座（脳神経内科） (Department of Molecular Neurology and Therapeutics, Kumamoto University Hospital, Japan)",
+      "year": "2019",
+      "language": "ja",
+      "doi": "10.5692/clinicalneurol.cn-001354",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://www.jstage.jst.go.jp/article/clinicalneurol/advpub/0/advpub_cn-001354/_pdf/-char/ja",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "pdf_with_text",
+      "original_sha256": "a977b09b12a4986376c28ae138d4f2133f1e30a5540797a6df5f4763fe1c459b",
+      "original_size_bytes": 1334493,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Nakane 2019 — клинический обзор аутоиммунной вегетативной ганглиопатии AAG на J-STAGE — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-ohkubo-2024-rifaximin-cipo-rct-card",
+      "card_path": "07 Научная база/Источники/Ohkubo-Nakajima 2024 — РКИ фазы IIa рифаксимина при взрослой CIPO — карточка источника.md",
+      "title": "Ohkubo & Nakajima 2024 — РКИ фазы IIa рифаксимина при взрослой CIPO — карточка источника",
+      "authors": "Ohkubo Hidenori; Kessoku Takaomi; Tanaka Kosuke; Takahashi Kota; Takatsu Tomohiro; Yoshihara Tsutomu; Misawa Noboru; Ashikari Keiichi; Fuyuki Akiko; Kato Shingo; Higurashi Takuma; Hosono Kunihiro; Yoneda Masato; Nakajima Atsushi",
+      "organization": "Department of Gastroenterology and Hepatology, Yokohama City University School of Medicine, Yokohama, Japan",
+      "year": "2024",
+      "language": "en",
+      "doi": "10.12938/bmfh.2023-080",
+      "pmid": "38562545",
+      "pmcid": "PMC10981945",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10981945/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "fe626c94c7f151862acad46de0777f31c7c15a520bc9199b4a862c974afd421f",
+      "original_size_bytes": 122085,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Ohkubo-Nakajima 2024 — РКИ фазы IIa рифаксимина при взрослой CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-ohkubo-nakajima-2013-cinemri-cipo-card",
+      "card_path": "07 Научная база/Источники/Ohkubo-Nakajima 2013 — количественная оценка моторики тонкой кишки методом cine-MRI при CIPO — карточка источника.md",
+      "title": "Ohkubo & Nakajima 2013 — количественная оценка моторики тонкой кишки методом cine-MRI при CIPO — карточка источника",
+      "authors": "Ohkubo Hidenori; Kessoku Takaomi; Fuyuki Akiko; Iida Hiroshi; Inamori Masahiko; Fujii Takashi; Kawamura Harunobu; Hata Yoshio; Manabe Noriaki; Chiba Toshimi; Kwee Thomas C; Haruma Ken; Matsuhashi Nobuyuki; Nakajima Atsushi; Takahara Taro",
+      "organization": "Gastroenterology Division, Yokohama City University School of Medicine, Yokohama, Japan",
+      "year": "2013",
+      "language": "en",
+      "doi": "10.1038/ajg.2013.57",
+      "pmid": "23511458",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23511458/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "51a00b53da7f1d131c0c061c5765ba2a8d17af6f88ab5cc065792503debc6aea",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Ohkubo-Nakajima 2013 — количественная оценка моторики тонкой кишки методом cine-MRI при CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-ohkubo-nakajima-2017-pegj-cipo-card",
+      "card_path": "07 Научная база/Источники/Ohkubo-Nakajima 2017 — декомпрессионная эндоскопическая терапия PEG-J при взрослой CIPO — карточка источника.md",
+      "title": "Ohkubo & Nakajima 2017 — декомпрессионная эндоскопическая терапия PEG-J при взрослой CIPO — карточка источника",
+      "authors": "Ohkubo Hidenori; Fuyuki Akiko; Arimoto Jun; Higurashi Takuma; Nonaka Takashi; Inoh Yusuke; Iida Hiroshi; Inamori Masahiko; Kaneda Takako; Nakajima Atsushi",
+      "organization": "Gastroenterology Division, Yokohama City University School of Medicine, Yokohama, Japan",
+      "year": "2017",
+      "language": "en",
+      "doi": "10.1111/nmo.13127",
+      "pmid": "28631871",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/28631871/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": false,
+      "local_original_format": "pubmed_xml_only",
+      "original_sha256": "7b80696aa8fb94642bd79793eccd7d4acab6be30ca8234b04d2b961aad4be0f9",
+      "original_size_bytes": null,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Ohkubo-Nakajima 2017 — декомпрессионная эндоскопическая терапия PEG-J при взрослой CIPO — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-ja-tanaka-ohkubo-2023-cipo-natural-history-card",
+      "card_path": "07 Научная база/Источники/Tanaka-Ohkubo-Nakajima 2023 — естественное течение взрослой CIPO и потребность в паллиативной помощи — карточка источника.md",
+      "title": "Tanaka, Ohkubo & Nakajima 2023 — естественное течение взрослой CIPO и потребность в паллиативной помощи — карточка источника",
+      "authors": "Tanaka Kosuke; Ohkubo Hidenori; Yamamoto Atsushi; Takahashi Kota; Kasai Yuki; Ozaki Anna; Iwaki Michihiro; Kobayashi Takashi; Yoshihara Tsutomu; Misawa Noboru; Ashikari Keiichi; Fuyuki Akiko; Higurashi Takuma; Hosono Kunihiro; Yoneda Masato; Usuda Haruki; Wada Koichiro; Nakajima Atsushi; Kessoku Takaomi",
+      "organization": "Department of Gastroenterology and Hepatology, Yokohama City University School of Medicine, Yokohama, Japan",
+      "year": "2023",
+      "language": "en",
+      "doi": "10.5056/jnm22152",
+      "pmid": "37417265",
+      "pmcid": "PMC10334206",
+      "nbk_id": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334206/",
+      "card_reading_depth": "abstract_or_snippets",
+      "local_original_available": true,
+      "local_original_format": "jats_xml_full_body",
+      "original_sha256": "5b6f1157c95dc2a57c968fdfd669ffcbc5a7f92a19ab2c1269718a5e3e0633b4",
+      "original_size_bytes": 110066,
+      "upgrade_ready_from_local_vault": true,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Tanaka-Ohkubo-Nakajima 2023 — естественное течение взрослой CIPO и потребность в паллиативной помощи — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Японская школа MHLW и JSNM — критерии взрослой CIPO, cine-MRI и аутоиммунная ганглиопатия AAG.md"
+      ]
+    },
+    {
+      "id": "source-w2-reg-clinicaltrials-2026-cipo-dysmotility-card",
+      "card_path": "07 Научная база/Источники/ClinicalTrials.gov 2026 — срез клинических испытаний при CIPO и тяжёлой дисмоторике — карточка источника.md",
+      "title": "ClinicalTrials.gov 2026 — срез клинических испытаний при CIPO и тяжёлой дисмоторике — карточка источника",
+      "authors": "ClinicalTrials.gov API v2 Registry Snapshot (12 NCT protocols on CIPO and severe intestinal dysmotility)",
+      "organization": "U.S. National Library of Medicine (NLM / NIH) — ClinicalTrials.gov Registry API v2",
+      "year": "2026",
+      "language": "en",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://clinicaltrials.gov/api/v2/studies",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "registry_json_snapshot",
+      "original_sha256": "be08db4aaf68ae689d2054eaa9acfb34175e56e2c4c63a42459f50f957107c48",
+      "original_size_bytes": 176451,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/ClinicalTrials.gov 2026 — срез клинических испытаний при CIPO и тяжёлой дисмоторике — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Мировые реестры Orphanet и ClinicalTrials — карта исследовательских центров, биомаркеров и изучаемых терапий.md"
+      ]
+    },
+    {
+      "id": "source-w2-reg-clinicaltrials-2026-mngie-mitochondrial-card",
+      "card_path": "07 Научная база/Источники/ClinicalTrials.gov 2026 — срез клинических испытаний при MNGIE и митохондриальных синдромах — карточка источника.md",
+      "title": "ClinicalTrials.gov 2026 — срез клинических испытаний при MNGIE и митохондриальных синдромах — карточка источника",
+      "authors": "ClinicalTrials.gov API v2 Registry Snapshot (16 NCT protocols from MNGIE / mitochondrial GI search)",
+      "organization": "U.S. National Library of Medicine (NLM / NIH) — ClinicalTrials.gov Registry API v2",
+      "year": "2026",
+      "language": "en",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://clinicaltrials.gov/api/v2/studies",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "registry_json_snapshot",
+      "original_sha256": "e0bed3a5aca35b7c9c60894f90e5e889b71832923d306e69477342738083eb6a",
+      "original_size_bytes": 368939,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/ClinicalTrials.gov 2026 — срез клинических испытаний при MNGIE и митохондриальных синдромах — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Мировые реестры Orphanet и ClinicalTrials — карта исследовательских центров, биомаркеров и изучаемых терапий.md"
+      ]
+    },
+    {
+      "id": "source-w2-reg-clinicaltrials-2026-rfc1-canvas-card",
+      "card_path": "07 Научная база/Источники/ClinicalTrials.gov 2026 — срез клинических испытаний спектра RFC1 и CANVAS — карточка источника.md",
+      "title": "ClinicalTrials.gov 2026 — срез клинических испытаний спектра RFC1 и CANVAS — карточка источника",
+      "authors": "ClinicalTrials.gov API v2 Registry Snapshot (8 NCT protocols from RFC1 / CANVAS search)",
+      "organization": "U.S. National Library of Medicine (NLM / NIH) — ClinicalTrials.gov Registry API v2",
+      "year": "2026",
+      "language": "en",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://clinicaltrials.gov/api/v2/studies",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "registry_json_snapshot",
+      "original_sha256": "58db14a12a85267d0b56b9d1d67023e27103703fb40b2a8eaf39f2a7ee0917a7",
+      "original_size_bytes": 131890,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/ClinicalTrials.gov 2026 — срез клинических испытаний спектра RFC1 и CANVAS — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Мировые реестры Orphanet и ClinicalTrials — карта исследовательских центров, биомаркеров и изучаемых терапий.md"
+      ]
+    },
+    {
+      "id": "source-w2-reg-clinicaltrials-2026-snn-aag-agid-card",
+      "card_path": "07 Научная база/Источники/ClinicalTrials.gov 2026 — срез клинических испытаний при сенсорных нейронопатиях и AAG-AGID — карточка источника.md",
+      "title": "ClinicalTrials.gov 2026 — срез клинических испытаний при сенсорных нейронопатиях и AAG-AGID — карточка источника",
+      "authors": "ClinicalTrials.gov API v2 Registry Snapshots (7 Sensory Neuronopathy protocols + 4 AAG/AGID Autonomic Dysmotility protocols)",
+      "organization": "U.S. National Library of Medicine (NLM / NIH) — ClinicalTrials.gov Registry API v2",
+      "year": "2026",
+      "language": "en",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://clinicaltrials.gov/api/v2/studies",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "registry_json_snapshot",
+      "original_sha256": "c652a755b98c21c87a79ef2a44db7bc7dfa6687a03b60873c6db0e98df91b3c2",
+      "original_size_bytes": 68632,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/ClinicalTrials.gov 2026 — срез клинических испытаний при сенсорных нейронопатиях и AAG-AGID — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Мировые реестры Orphanet и ClinicalTrials — карта исследовательских центров, биомаркеров и изучаемых терапий.md"
+      ]
+    },
+    {
+      "id": "source-w2-reg-orphanet-2026-cipo-mngie-allgrove-card",
+      "card_path": "07 Научная база/Источники/Orphanet-Orphadata 2026 — номенклатурные паспорта CIPO MNGIE и синдрома Олгроува — карточка источника.md",
+      "title": "Orphanet-Orphadata 2026 — номенклатурные паспорта CIPO (ORPHA:2978), MNGIE (ORPHA:298) и синдрома Олгроува (ORPHA:869) — карточка источника",
+      "authors": "Orphanet / Orphadata Curated Nomenclature, Genes, Epidemiology, Natural History & HPO Phenotypes",
+      "organization": "INSERM US14 — Orphanet / Orphadata Science (ELIXIR Core Data Resource)",
+      "year": "2026",
+      "language": "en",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://api.orphadata.com/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "registry_json_snapshot",
+      "original_sha256": "b8d1cec5028a5215888ad03f4886691c11882f2c75ea10a90dab77e1b128968b",
+      "original_size_bytes": 11230,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Orphanet-Orphadata 2026 — номенклатурные паспорта CIPO MNGIE и синдрома Олгроува — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Мировые реестры Orphanet и ClinicalTrials — карта исследовательских центров, биомаркеров и изучаемых терапий.md"
+      ]
+    },
+    {
+      "id": "source-w2-reg-orphanet-2026-snn-canvas-rfc1-card",
+      "card_path": "07 Научная база/Источники/Orphanet-Orphadata 2026 — номенклатурные паспорта сенсорных ганглионопатий и спектра CANVAS-RFC1 — карточка источника.md",
+      "title": "Orphanet-Orphadata 2026 — номенклатурные паспорта сенсорных ганглионопатий (ORPHA:208984/208989/208999) и спектра CANVAS-RFC1 (ORPHA:504476) с верификацией кодов — карточка источника",
+      "authors": "Orphanet / Orphadata Curated Nomenclature, Genes & HPO Phenotypes (CANVAS ORPHA:504476 & Acquired Sensory Ganglionopathies ORPHA:208984 / 208989 / 208999 + Audit of ORPHA:97355 & ORPHA:567548)",
+      "organization": "INSERM US14 — Orphanet / Orphadata Science (ELIXIR Core Data Resource)",
+      "year": "2026",
+      "language": "en",
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "nbk_id": "",
+      "source_url": "https://api.orphadata.com/",
+      "card_reading_depth": "full_or_sections",
+      "local_original_available": true,
+      "local_original_format": "registry_json_snapshot",
+      "original_sha256": "ef4f4872549045a12b03ff7b17b062bca95d069b9d33bdd4683d903bcc1259f8",
+      "original_size_bytes": 15275,
+      "upgrade_ready_from_local_vault": false,
+      "errata_and_comments": [],
+      "derived_paths": [
+        "07 Научная база/Производные/Orphanet-Orphadata 2026 — номенклатурные паспорта сенсорных ганглионопатий и спектра CANVAS-RFC1 — русский разбор.md"
+      ],
+      "topic_paths": [
+        "07 Научная база/Темы/Мировые реестры Orphanet и ClinicalTrials — карта исследовательских центров, биомаркеров и изучаемых терапий.md"
       ]
     },
     {
