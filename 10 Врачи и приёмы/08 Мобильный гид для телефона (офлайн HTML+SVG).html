@@ -1,0 +1,2229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0284c7" />
+  <title>SafeAndrew 2.0 — Мобильный офлайн-гид простыми словами (HTML+SVG)</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --line-soft: #e2e8f0;
+      --brand: #0284c7;
+      --brand-dark: #0369a1;
+      --brand-bg: #e0f2fe;
+      --ok: #059669;
+      --ok-bg: #ecfdf5;
+      --ok-line: #6ee7b7;
+      --warn: #d97706;
+      --warn-bg: #fffbeb;
+      --warn-line: #fcd34d;
+      --bad: #e11d48;
+      --bad-bg: #fff1f2;
+      --bad-line: #fda4af;
+      --violet: #7c3aed;
+      --violet-bg: #f5f3ff;
+      --violet-line: #c4b5fd;
+      --base-size: 16px;
+    }
+
+    html.large-font {
+      --base-size: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-size: var(--base-size);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .app-shell {
+      max-width: 540px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: var(--bg);
+      padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Top Sticky App Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line-soft);
+      padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 10px 14px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--brand-bg);
+      color: #075985;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.01em;
+    }
+
+    .offline-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--ok);
+      display: inline-block;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-font {
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 7px 10px;
+      border-radius: 10px;
+      min-height: 36px;
+    }
+
+    .btn-font.active {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      background: #e2e8f0;
+      padding: 3px;
+      border-radius: 12px;
+      margin-top: 8px;
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: #334155;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 7px 8px;
+      border-radius: 9px;
+      min-height: 36px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .mode-btn.active {
+      background: var(--surface);
+      color: var(--brand-dark);
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.12);
+    }
+
+    .mode-btn.active-doc {
+      background: #0f172a;
+      color: #ffffff;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.2);
+    }
+
+    /* Content Layout */
+    .content-wrap {
+      padding: 12px 12px 16px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-strip {
+      background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 55%, #ecfdf5 100%);
+      border: 1px solid #bae6fd;
+      border-radius: 18px;
+      padding: 13px 14px;
+    }
+
+    .hero-kicker {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--brand-dark);
+      margin-bottom: 4px;
+    }
+
+    .hero-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin: 0 0 6px 0;
+      line-height: 1.3;
+    }
+
+    .hero-sub {
+      font-size: 0.86rem;
+      color: #1e293b;
+      margin: 0;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line-soft);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .sec-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin: 0 0 5px 0;
+      line-height: 1.3;
+    }
+
+    .sec-lead {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0 0 12px 0;
+    }
+
+    /* Thumb-friendly Button Grids */
+    .chip-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    .chip-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    .chip-btn {
+      border: 1.5px solid var(--line);
+      background: var(--surface-soft);
+      color: #1e293b;
+      border-radius: 13px;
+      padding: 10px 11px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      min-height: 44px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .chip-btn:active {
+      transform: scale(0.985);
+    }
+
+    .chip-btn.center {
+      text-align: center;
+      justify-content: center;
+    }
+
+    .chip-btn.active-blue {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    }
+
+    .chip-btn.active-green {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.24);
+    }
+
+    .chip-btn.active-amber {
+      background: var(--warn);
+      border-color: var(--warn);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.24);
+    }
+
+    .chip-btn.active-red {
+      background: var(--bad);
+      border-color: var(--bad);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.24);
+    }
+
+    .chip-btn.active-violet {
+      background: var(--violet);
+      border-color: var(--violet);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);
+    }
+
+    /* SVG Stage */
+    .svg-stage {
+      background: var(--surface-soft);
+      border: 1px solid var(--line-soft);
+      border-radius: 16px;
+      padding: 8px;
+      margin-bottom: 12px;
+    }
+
+    .svg-stage.dark {
+      background: #0f172a;
+      border-color: #334155;
+      color: #f8fafc;
+    }
+
+    .svg-stage svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      user-select: none;
+    }
+
+    @keyframes dashMove {
+      to { stroke-dashoffset: -28; }
+    }
+
+    .anim-flow {
+      stroke-dasharray: 8 6;
+      animation: dashMove 1.1s linear infinite;
+    }
+
+    .svg-tap {
+      cursor: pointer;
+    }
+
+    /* Dynamic Explanation Cards */
+    .explain-box {
+      border-radius: 16px;
+      padding: 13px 14px;
+      border: 1.5px solid #bae6fd;
+      background: #f0f9ff;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .explain-box.tone-amber {
+      background: var(--warn-bg);
+      border-color: var(--warn-line);
+    }
+
+    .explain-box.tone-green {
+      background: var(--ok-bg);
+      border-color: var(--ok-line);
+    }
+
+    .explain-box.tone-red {
+      background: var(--bad-bg);
+      border-color: var(--bad-line);
+    }
+
+    .explain-box.tone-violet {
+      background: var(--violet-bg);
+      border-color: var(--violet-line);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: var(--brand);
+      color: #ffffff;
+      margin-bottom: 7px;
+    }
+
+    .badge.green { background: var(--ok); }
+    .badge.amber { background: var(--warn); }
+    .badge.red { background: var(--bad); }
+    .badge.violet { background: var(--violet); }
+
+    .explain-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+    }
+
+    .explain-text {
+      font-size: 0.88rem;
+      color: #1e293b;
+      margin: 0 0 10px 0;
+    }
+
+    .analogy-card {
+      background: var(--surface);
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: #1e293b;
+    }
+
+    .analogy-card strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--ink);
+    }
+
+    .doctor-box {
+      margin-top: 10px;
+      background: #0f172a;
+      color: #f1f5f9;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.78rem;
+      line-height: 1.45;
+    }
+
+    .doctor-box .doc-head {
+      color: #7dd3fc;
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Recipe & Action Cards */
+    .recipe-card {
+      margin-top: 12px;
+      background: var(--ok-bg);
+      border: 1.5px solid var(--ok-line);
+      border-radius: 16px;
+      padding: 13px;
+    }
+
+    .recipe-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .recipe-list {
+      margin: 0 0 8px 0;
+      padding-left: 18px;
+      font-size: 0.86rem;
+      color: #064e3b;
+    }
+
+    .recipe-list li {
+      margin-bottom: 4px;
+    }
+
+    .action-btn {
+      border: none;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.83rem;
+      font-weight: 800;
+      min-height: 44px;
+      background: var(--brand);
+      color: #ffffff;
+      width: 100%;
+    }
+
+    .action-btn.green { background: var(--ok); }
+    .action-btn.violet { background: var(--violet); }
+    .action-btn.dark { background: #1e293b; }
+
+    /* Traffic Light List */
+    .tl-filter-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .tl-item {
+      border-radius: 14px;
+      padding: 11px 12px;
+      border: 1.5px solid var(--line-soft);
+      margin-bottom: 8px;
+    }
+
+    .tl-item.green { background: #ecfdf5; border-color: #a7f3d0; }
+    .tl-item.yellow { background: #fffbeb; border-color: #fde68a; }
+    .tl-item.red { background: #fff1f2; border-color: #fecdd3; }
+
+    .tl-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .tl-tag {
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #ffffff;
+    }
+
+    .tl-tag.green { background: var(--ok); }
+    .tl-tag.yellow { background: var(--warn); }
+    .tl-tag.red { background: var(--bad); }
+
+    /* Step Checklist */
+    .step-card {
+      border: 1.5px solid var(--line-soft);
+      background: var(--surface-soft);
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 9px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      cursor: pointer;
+    }
+
+    .step-card.done {
+      background: #ecfdf5;
+      border-color: #6ee7b7;
+    }
+
+    .step-chk {
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
+      accent-color: var(--ok);
+      flex-shrink: 0;
+    }
+
+    /* Emergency Pocket Card */
+    .er-card {
+      background: #fff1f2;
+      border: 2px solid #fb7185;
+      border-radius: 18px;
+      padding: 13px;
+      margin-top: 12px;
+    }
+
+    .er-list {
+      margin: 8px 0 0 0;
+      padding-left: 18px;
+      font-size: 0.85rem;
+      color: #881337;
+    }
+
+    .er-list li {
+      margin-bottom: 6px;
+    }
+
+    /* Prev / Next Chapter Pager */
+    .pager-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .pager-btn {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 14px;
+      padding: 11px 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      min-height: 46px;
+    }
+
+    .pager-btn.primary {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
+    }
+
+    .footer-note {
+      font-size: 0.76rem;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--line-soft);
+      border-radius: 16px;
+      padding: 12px;
+      line-height: 1.45;
+    }
+
+    /* Fixed Bottom Smartphone Tab Bar */
+    .bottom-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.98);
+      border-top: 1px solid var(--line);
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+      padding: 5px 6px calc(6px + env(safe-area-inset-bottom, 0px)) 6px;
+    }
+
+    .bottom-nav-inner {
+      max-width: 540px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 3px;
+    }
+
+    .bnav-btn {
+      border: none;
+      background: transparent;
+      color: #64748b;
+      border-radius: 11px;
+      padding: 5px 2px;
+      min-height: 50px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-size: 0.66rem;
+      font-weight: 700;
+    }
+
+    .bnav-btn svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .bnav-btn.active {
+      background: var(--brand-bg);
+      color: var(--brand-dark);
+      font-weight: 800;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%) translateY(14px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.3);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 60;
+      width: max-content;
+      max-width: 90vw;
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div id="toastBox" class="toast">Скопировано!</div>
+
+  <div class="app-shell">
+    <!-- Sticky Top Mobile Header -->
+    <header class="top-bar">
+      <div class="top-row">
+        <span class="brand-pill">
+          <span class="offline-dot"></span>
+          SafeAndrew 2.0 · Офлайн-гид (221 источник)
+        </span>
+        <div class="top-actions">
+          <button id="fontToggleBtn" type="button" class="btn-font" aria-label="Увеличить шрифт">
+            Шрифт А+
+          </button>
+        </div>
+      </div>
+
+      <div class="mode-switch" role="group" aria-label="Режим объяснения">
+        <button id="btnPlainMode" type="button" class="mode-btn active">
+          Простыми словами
+        </button>
+        <button id="btnDocMode" type="button" class="mode-btn">
+          + Подсказки врачу
+        </button>
+      </div>
+    </header>
+
+    <main class="content-wrap">
+      <!-- Compact Hero Summary -->
+      <div class="hero-strip">
+        <div class="hero-kicker">Суть всех находок на экране телефона</div>
+        <h1 class="hero-title">Три Ваши проблемы — звенья одной цепи, а главный материал для проверки уже в архиве</h1>
+        <p class="hero-sub">
+          Потеря чувствительности стоп, пищевод и вялая тонкая кишка (стома) связаны общими нервными станциями. Нажимайте на крупные схемы ниже — работает <strong>полностью без интернета</strong>.
+        </p>
+      </div>
+
+      <!-- ==================== SCREEN 1: BODY & ARCHIVE ==================== -->
+      <section id="screen-body" class="app-screen card">
+        <h2 class="sec-title">1. Как связаны нервы у позвоночника, спинной мозг и кишка</h2>
+        <p class="sec-lead">Нажмите на любой из 4 режимов или прямо на цветные блоки вертикальной схемы:</p>
+
+        <div class="chip-grid-2">
+          <button type="button" data-bmode="piezo" class="chip-btn bmode-btn active-blue">
+            <span>1. Датчик кишки PIEZO2</span>
+          </button>
+          <button type="button" data-bmode="immune" class="chip-btn bmode-btn">
+            <span>2. Узлы без «забора»</span>
+          </button>
+          <button type="button" data-bmode="archive" class="chip-btn bmode-btn">
+            <span>3. Архив кишки (82%)</span>
+          </button>
+          <button type="button" data-bmode="normal" class="chip-btn bmode-btn">
+            <span>4. Как в здоровом теле</span>
+          </button>
+        </div>
+
+        <!-- Portrait Mobile-Native SVG (360px wide -> 1:1 crisp font on phone!) -->
+        <div class="svg-stage">
+          <svg viewBox="0 0 360 540" role="img" aria-label="Вертикальная схема связи нервных узлов и кишечника для телефона">
+            <defs>
+              <linearGradient id="mCordGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e0f2fe" />
+                <stop offset="100%" stop-color="#bae6fd" />
+              </linearGradient>
+              <linearGradient id="mGutGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fef3c7" />
+                <stop offset="100%" stop-color="#fde68a" />
+              </linearGradient>
+            </defs>
+
+            <!-- Top Zone: Nervous System -->
+            <rect x="8" y="8" width="344" height="242" rx="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" />
+            <text x="180" y="29" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">1. НЕРВНАЯ СИСТЕМА (ПРОВОДА И ДАТЧИКИ)</text>
+
+            <!-- Brain -->
+            <rect x="22" y="42" width="142" height="44" rx="22" fill="#e2e8f0" stroke="#64748b" stroke-width="2" />
+            <text x="93" y="62" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">Головной мозг</text>
+            <text x="93" y="77" text-anchor="middle" font-size="11" fill="#475569">за барьером (чисто)</text>
+
+            <!-- Spinal Cord (Tappable) -->
+            <g class="svg-tap" data-spot="cord">
+              <rect x="22" y="98" width="142" height="78" rx="14" fill="url(#mCordGrad)" stroke="#0284c7" stroke-width="2.5" />
+              <rect id="mDorsalBar" x="32" y="108" width="12" height="58" rx="6" fill="#f59e0b" />
+              <text x="98" y="125" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0c4a6e">Спинной мозг</text>
+              <text x="98" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">полоска МРТ шеи</text>
+              <text x="98" y="159" text-anchor="middle" font-size="10.5" fill="#92400e">(от 04.02.2026)</text>
+            </g>
+
+            <!-- Hands & Feet (Tappable) -->
+            <g class="svg-tap" data-spot="limbs">
+              <rect x="22" y="188" width="142" height="50" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2" />
+              <text x="93" y="210" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">Стопы и Кисти</text>
+              <text x="93" y="227" text-anchor="middle" font-size="11" fill="#475569">пол в темноте, щипок</text>
+            </g>
+
+            <!-- DRG Hub on Right of Top Zone (Tappable) -->
+            <g class="svg-tap" data-spot="drg">
+              <circle cx="264" cy="142" r="64" fill="#bae6fd" opacity="0.55" />
+              <circle cx="264" cy="142" r="54" fill="#0284c7" stroke="#0c4a6e" stroke-width="3" />
+              <text x="264" y="132" text-anchor="middle" font-size="13.5" font-weight="800" fill="#ffffff">Узлы DRG</text>
+              <text x="264" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#e0f2fe">главные станции</text>
+              <text x="264" y="165" text-anchor="middle" font-size="10" fill="#bae6fd">(нажмите сюда)</text>
+            </g>
+
+            <!-- Wires inside Nervous System -->
+            <path d="M 210 132 L 165 132" fill="none" stroke="#f59e0b" stroke-width="4" class="anim-flow" />
+            <path id="mWireLimbs" d="M 164 212 C 208 212, 242 204, 255 186" fill="none" stroke="#ef4444" stroke-width="3.5" stroke-dasharray="6 5" />
+
+            <!-- Vertical Bridge Between DRG and Gut -->
+            <path id="mBridgeWire" d="M 268 188 L 268 294" fill="none" stroke="#e11d48" stroke-width="5" class="anim-flow" />
+            <rect id="mBridgePill" x="92" y="255" width="196" height="32" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="2" />
+            <text id="mBridgeLabel" x="190" y="276" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9f1239">Мостик: датчик PIEZO2 сбит</text>
+
+            <!-- Bottom Zone: GI Tract & Archive -->
+            <rect x="8" y="294" width="344" height="238" rx="16" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5" />
+            <text x="180" y="315" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e">2. ПИЩЕВОД, ТОНКАЯ КИШКА И АРХИВ</text>
+
+            <!-- Esophagus + Small Bowel row -->
+            <g class="svg-tap" data-spot="esoph">
+              <rect x="20" y="326" width="152" height="96" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2.5" />
+              <text x="96" y="350" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e">Пищевод</text>
+              <text x="96" y="369" text-anchor="middle" font-size="11.5" fill="#b45309">ахалазия с 2018 г.</text>
+              <text x="96" y="388" text-anchor="middle" font-size="11" font-weight="800" fill="#0284c7">44% старта болезни</text>
+              <text x="96" y="404" text-anchor="middle" font-size="10.5" fill="#0369a1">во французской базе!</text>
+            </g>
+
+            <g class="svg-tap" data-spot="gut">
+              <rect x="184" y="326" width="156" height="96" rx="14" fill="url(#mGutGrad)" stroke="#d97706" stroke-width="2.5" />
+              <text x="262" y="349" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">Тонкая кишка</text>
+              <text x="262" y="367" text-anchor="middle" font-size="11.5" fill="#92400e">вялая волна (CIPO)</text>
+              <rect x="198" y="382" width="128" height="28" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.5" />
+              <text x="262" y="400" text-anchor="middle" font-size="11.5" font-weight="800" fill="#92400e">Выход: Илеостома</text>
+            </g>
+
+            <!-- Archived Block Full-Width Banner (Tappable) -->
+            <g class="svg-tap" data-spot="archive">
+              <rect id="mArchiveRect" x="20" y="436" width="320" height="84" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="3" />
+              <text x="180" y="461" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">Архивный блок кишки (2022–2024)</text>
+              <text x="180" y="481" text-anchor="middle" font-size="11.5" fill="#047857">Уже лежит в больнице! Обычный осмотр</text>
+              <text x="180" y="499" text-anchor="middle" font-size="11.5" font-weight="800" fill="#065f46">слеп у 82% — нужны 5 спец-красок без операции</text>
+            </g>
+          </svg>
+        </div>
+
+        <div id="mBodyExplainCard" class="explain-box">
+          <span id="mBodyBadge" class="badge">Открытие нобелевской группы (Cell, 2023)</span>
+          <h3 id="mBodyTitle" class="explain-title">Почему потеря чувствительности стоп и вялая кишка связаны напрямую</h3>
+          <p id="mBodyText" class="explain-text"></p>
+          <div class="analogy-card">
+            <strong>Простыми словами на пальцах:</strong>
+            <span id="mBodyAnalogy"></span>
+          </div>
+          <div class="doctor-box doc-only hidden">
+            <div class="doc-head">Подсказка и источник для врача:</div>
+            <div id="mBodyDoc"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SCREEN 2: WATER & SALT (Na 146) ==================== -->
+      <section id="screen-water" class="app-screen card hidden">
+        <h2 class="sec-title">2. Загадка высокого натрия (146,9 и 146,3): почему простая вода сушит</h2>
+        <p class="sec-lead">Выберите напиток и посмотрите на вертикальной схеме, куда пойдёт соль и вода:</p>
+
+        <div class="chip-stack">
+          <button type="button" data-drink="water" class="chip-btn drink-btn active-red">
+            <span>1. Обычная чистая вода или чай</span>
+            <span>Сушит ↑</span>
+          </button>
+          <button type="button" data-drink="sweet" class="chip-btn drink-btn">
+            <span>2. Сладкий сок / сироп с сорбитолом</span>
+            <span>Потоп ↑↑</span>
+          </button>
+          <button type="button" data-drink="ors" class="chip-btn drink-btn">
+            <span>3. Раствор госпиталя St Mark's</span>
+            <span>Лечит ✓</span>
+          </button>
+        </div>
+
+        <div class="svg-stage">
+          <svg viewBox="0 0 360 490" role="img" aria-label="Вертикальный симулятор воды, соли и почек при илеостоме">
+            <!-- Step 1: Gut & Stoma Bag -->
+            <rect x="10" y="10" width="340" height="142" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+            <text x="180" y="32" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">ШАГ 1. ТОНКАЯ КИШКА И СТОМНЫЙ МЕШОК</text>
+
+            <rect id="mwGlass" x="22" y="46" width="142" height="92" rx="14" fill="#bae6fd" stroke="#0284c7" stroke-width="2" />
+            <text id="mwGlassTitle" x="93" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#0c4a6e">Пресная вода</text>
+            <text id="mwGlassSub1" x="93" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="#e11d48">Вытягивает соль</text>
+            <text id="mwGlassSub2" x="93" y="112" text-anchor="middle" font-size="11.5" font-weight="700" fill="#e11d48">из крови в кишку!</text>
+
+            <rect id="mwBagBox" x="184" y="46" width="152" height="92" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="2.5" />
+            <rect id="mwBagLevel" x="188" y="84" width="144" height="50" rx="11" fill="#fda4af" />
+            <text x="260" y="68" text-anchor="middle" font-size="12.5" font-weight="800" fill="#881337">Стомный мешок</text>
+            <text id="mwBagStatus" x="260" y="106" text-anchor="middle" font-size="12.5" font-weight="800" fill="#881337">СБРОС РАСТЁТ ↑</text>
+            <text id="mwBagSub" x="260" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#881337">уходит ~100 ммоль/л соли</text>
+
+            <!-- Animated Flow Arrow between Gut & Blood -->
+            <path id="mwFlowLine" d="M 180 188 L 180 154" fill="none" stroke="#e11d48" stroke-width="5" class="anim-flow" />
+            <rect id="mwFlowPill" x="72" y="158" width="216" height="26" rx="8" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5" />
+            <text id="mwFlowText" x="180" y="175" text-anchor="middle" font-size="12" font-weight="800" fill="#be123c">↑ Соль и вода уходят из крови в мешок</text>
+
+            <!-- Step 2: Bloodstream -->
+            <rect id="mwBloodBox" x="10" y="190" width="340" height="114" rx="16" fill="#fff1f2" stroke="#fda4af" stroke-width="2.5" />
+            <text x="180" y="213" text-anchor="middle" font-size="13" font-weight="800" fill="#881337" id="mwBloodHead">ШАГ 2. КРОВЬ В ВЕНЕ: ГУСТЕЕТ КАК СУП</text>
+            <text id="mwBloodBig" x="180" y="242" text-anchor="middle" font-size="15" font-weight="800" fill="#be123c">Ваш Na⁺: 146,94* и 146,35*</text>
+            <text id="mwBloodDesc1" x="180" y="264" text-anchor="middle" font-size="12" font-weight="700" fill="#9f1239">Кажется, будто «много соли», но на самом деле</text>
+            <text id="mwBloodDesc2" x="180" y="283" text-anchor="middle" font-size="12" font-weight="700" fill="#9f1239">в сосудах мало воды (альбумин тоже 50,1*!)</text>
+
+            <!-- Step 3: Kidney & Magnesium Valve -->
+            <rect x="10" y="318" width="340" height="162" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+            <text x="180" y="340" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">ШАГ 3. ПОЧКА И КРАН КАЛИЯ (K⁺ 4,93 → 3,68)</text>
+
+            <rect id="mwKidneyCard" x="22" y="352" width="154" height="114" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+            <text id="mwAldo" x="99" y="375" text-anchor="middle" font-size="12" font-weight="800" fill="#92400e">Альдостерон ↑↑</text>
+            <text id="mwUrine1" x="99" y="397" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">В моче Na &lt; 20</text>
+            <text id="mwUrine2" x="99" y="416" text-anchor="middle" font-size="11.5" font-weight="800" fill="#e11d48">Сброс калия в мочу!</text>
+            <text id="mwUrine3" x="99" y="436" text-anchor="middle" font-size="10.5" fill="#78350f">(точность теста мочи 85%)</text>
+
+            <g id="mwMgTap" class="svg-tap">
+              <rect id="mwMgCard" x="186" y="352" width="152" height="114" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2" />
+              <text x="262" y="374" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">Кран калия ROMK</text>
+              <rect id="mwValvePill" x="210" y="384" width="104" height="28" rx="14" fill="#e11d48" />
+              <text id="mwValveLbl" x="262" y="403" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">ОТКРЫТ</text>
+              <text id="mwMgSub1" x="262" y="432" text-anchor="middle" font-size="11" font-weight="700" fill="#9f1239">Мало магния →</text>
+              <text id="mwMgSub2" x="262" y="449" text-anchor="middle" font-size="11" font-weight="700" fill="#9f1239">калий утекает!</text>
+            </g>
+          </svg>
+        </div>
+
+        <button id="mToggleMgBtn" type="button" class="action-btn green" style="margin-bottom: 12px;">
+          Нажмите: добавить Магний и закрыть утечку калия
+        </button>
+
+        <div id="mWaterExplainBox" class="explain-box tone-red">
+          <span id="mWaterBadge" class="badge red">Ловушка простой воды при илеостоме</span>
+          <h3 id="mWaterTitle" class="explain-title"></h3>
+          <p id="mWaterBody" class="explain-text"></p>
+          <div class="analogy-card">
+            <strong>Как проверить за один день:</strong>
+            Сдать <span>утреннюю разовую мочу на Натрий и Калий</span>. Если натрия меньше 20, а калия больше, чем натрия — организм скрыто обезвожен.
+          </div>
+          <div class="doctor-box doc-only hidden">
+            <div class="doc-head">Для врача (Foerster 2026, 618 визитов; Hoeg 2026; Papagiannidou 2026):</div>
+            U-Na &lt; 20 ммоль/л + U-Na/K &lt; 1 дают 85% чувствительности (NPV 93%) к вторичному гиперальдостеронизму. Дефицит Mg²⁺ открывает каналы ROMK (потеря K⁺); оксид магния усиливает сброс по стоме — нужны органические IR-соли.
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-head">
+            <strong style="font-size:0.86rem; color:#065f46;">Рецепт раствора St Mark's (на 1 литр воды)</strong>
+          </div>
+          <ul class="recipe-list">
+            <li>Чистая кипячёная вода — <strong>1 литр</strong></li>
+            <li>Порошок глюкозы (декстрозы, не сахар!) — <strong>20 г</strong> (6 ч. ложек без горки)</li>
+            <li>Поваренная соль — <strong>3,5 г</strong> (1 полная ч. ложка без горки)</li>
+            <li>Пищевая сода — <strong>2,5 г</strong> (половина ч. ложки)</li>
+          </ul>
+          <button id="mCopyOrsBtn" type="button" class="action-btn green">
+            Скопировать рецепт St Mark's в телефон
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== SCREEN 3: BLIND SPOTS X-RAY ==================== -->
+      <section id="screen-blindspots" class="app-screen card hidden">
+        <h2 class="sec-title">3. «Рентген анализов»: почему 4 чистых бланка пропустили ответ</h2>
+        <p class="sec-lead">Выберите анализ и переключайте рентген, чтобы увидеть слепую зону на крупной схеме:</p>
+
+        <div class="chip-grid-2">
+          <button type="button" data-blind="dna" class="chip-btn blind-btn active-violet">
+            <span>1. Книга ДНК (RFC1 и LIG3)</span>
+          </button>
+          <button type="button" data-blind="polg" class="chip-btn blind-btn">
+            <span>2. Лактат 9,85 vs GDF15</span>
+          </button>
+          <button type="button" data-blind="amyloid" class="chip-btn blind-btn">
+            <span>3. Сито крови (AL и AA)</span>
+          </button>
+          <button type="button" data-blind="ago1" class="chip-btn blind-btn">
+            <span>4. 3D-замок anti-AGO1</span>
+          </button>
+        </div>
+
+        <button id="mXrayToggleBtn" type="button" class="action-btn violet" style="margin-bottom: 10px;">
+          Рентген ВКЛЮЧЁН: видно, что скрыто за бланком
+        </button>
+
+        <div id="mBlindSvgStage" class="svg-stage dark"></div>
+
+        <div class="explain-box tone-violet">
+          <span id="mBlindBadge" class="badge violet"></span>
+          <h3 id="mBlindTitle" class="explain-title"></h3>
+          <p id="mBlindText" class="explain-text"></p>
+          <div class="analogy-card">
+            <strong>Какой точный тест закрывает эту слепую зону:</strong>
+            <span id="mBlindFix"></span>
+          </div>
+          <div class="doctor-box doc-only hidden">
+            <div class="doc-head">Для врача:</div>
+            <div id="mBlindDoc"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SCREEN 4: PILLS, B1 & TRAFFIC LIGHT ==================== -->
+      <section id="screen-meds" class="app-screen card hidden">
+        <h2 class="sec-title">4. Таблетки при илеостоме, ловушка витамина B1 и светофор боли</h2>
+        <p class="sec-lead">Запустите по короткой кишке любой из 4 вариантов:</p>
+
+        <div class="chip-grid-2">
+          <button type="button" data-pill="xr" class="chip-btn pill-btn active-red">
+            <span>1. Таблетка XR / Ретард</span>
+          </button>
+          <button type="button" data-pill="syrup" class="chip-btn pill-btn">
+            <span>2. Сладкий сироп</span>
+          </button>
+          <button type="button" data-pill="ir" class="chip-btn pill-btn">
+            <span>3. Быстрая IR / Пластырь</span>
+          </button>
+          <button type="button" data-pill="b1" class="chip-btn pill-btn">
+            <span>4. Вит. B1 и СИБР</span>
+          </button>
+        </div>
+
+        <div id="mPillSvgStage" class="svg-stage"></div>
+
+        <div id="mPillExplainBox" class="explain-box tone-red" style="margin-bottom: 14px;">
+          <span id="mPillBadge" class="badge red"></span>
+          <h3 id="mPillTitle" class="explain-title"></h3>
+          <p id="mPillDesc" class="explain-text" style="margin-bottom:0;"></p>
+          <div class="doctor-box doc-only hidden">
+            <div class="doc-head">Для врача:</div>
+            <div id="mPillDoc"></div>
+          </div>
+        </div>
+
+        <h3 class="sec-title" style="font-size:0.98rem;">Светофор лекарств (боль, тревога, сон и моторика — 313 РКИ NeuPSIG 2025)</h3>
+        <p class="sec-lead">Нажмите фильтр, чтобы оставить только безопасные средства:</p>
+
+        <div class="tl-filter-bar">
+          <button type="button" data-tl="all" class="chip-btn center tl-btn active-blue">Все средства (9)</button>
+          <button type="button" data-tl="green" class="chip-btn center tl-btn">Зелёные (можно)</button>
+          <button type="button" data-tl="yellow" class="chip-btn center tl-btn">Жёлтые (осторожно)</button>
+          <button type="button" data-tl="red" class="chip-btn center tl-btn">Красные (стоп-лист!)</button>
+        </div>
+
+        <div id="mTrafficList"></div>
+      </section>
+
+      <!-- ==================== SCREEN 5: BALANCE, HANDS & HERNIA ==================== -->
+      <section id="screen-rehab" class="app-screen card hidden">
+        <h2 class="sec-title">5. Равновесие в темноте, захват пластины стомы и защита от грыжи</h2>
+        <p class="sec-lead">Включайте и выключайте свет, тренировки и вибро-пояс на симуляторе устойчивости:</p>
+
+        <div class="chip-stack">
+          <button id="mLightBtn" type="button" class="chip-btn active-amber">
+            <span>Свет ВКЛЮЧЁН (глаза открыты)</span>
+            <span>Нажмите для темноты</span>
+          </button>
+          <div class="chip-grid-2" style="margin-bottom:0;">
+            <button id="mTrainBtn" type="button" class="chip-btn center">
+              + Тренировки 3 р/нед
+            </button>
+            <button id="mVibroBtn" type="button" class="chip-btn center">
+              + Вибро-пояс (−43%)
+            </button>
+          </div>
+        </div>
+
+        <div id="mBalanceSvgStage" class="svg-stage"></div>
+
+        <div id="mBalanceText" class="analogy-card" style="margin-bottom: 14px;"></div>
+
+        <h3 class="sec-title" style="font-size:0.98rem;">Пальцы рук и защита живота со стомой</h3>
+        <div class="chip-grid-2">
+          <button id="mSubHands" type="button" class="chip-btn center active-blue">Пальцы и стома</button>
+          <button id="mSubHernia" type="button" class="chip-btn center">Живот без грыжи</button>
+        </div>
+
+        <div id="mErgoSvgStage" class="svg-stage"></div>
+        <div id="mErgoText" class="analogy-card"></div>
+      </section>
+
+      <!-- ==================== SCREEN 6: 5 STEPS & OFFLINE ER CARD ==================== -->
+      <section id="screen-plan" class="app-screen card hidden">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px;">
+          <h2 class="sec-title" style="margin:0;">6. План: 5 шагов без операций</h2>
+          <span id="mPlanCounter" class="brand-pill" style="font-size:0.76rem;">0 из 5</span>
+        </div>
+        <p class="sec-lead">Нажимайте на карточки, чтобы отмечать выполненные шаги (сохраняются в памяти телефона):</p>
+
+        <div id="mPlanList"></div>
+
+        <button id="mCopyPlanBtn" type="button" class="action-btn" style="margin-top:4px;">
+          Скопировать шпаргалку 5 шагов для врача
+        </button>
+
+        <!-- Offline Pocket Emergency Card -->
+        <div class="er-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div>
+              <div style="font-size:0.7rem; font-weight:800; text-transform:uppercase; color:#be123c;">Карманная офлайн-памятка стационара</div>
+              <div style="font-size:0.95rem; font-weight:800; color:#881337;">Экстренные правила безопасности</div>
+            </div>
+            <button id="mToggleErBtn" type="button" class="btn-font" style="background:#ffffff; border-color:#fb7185; color:#9f1239;">
+              Развернуть
+            </button>
+          </div>
+          <div id="mErBody" class="hidden">
+            <ul class="er-list">
+              <li><strong>Анатомия и кровь:</strong> мужчина, 1990 г.р., группа <strong>B (III), Rh−</strong>; одноствольная концевая илеостома (13.02.2024), CIPO, спаечная болезнь, тяжёлая сенситивная атаксия (<strong>риск падений Romberg+!</strong>).</li>
+              <li><strong>Острая боль в животе / стоп-стома:</strong> сначала <strong>КТ брюшной полости</strong> для исключения спаечной непроходимости. <strong>Любые прокинетики до КТ строго запрещены!</strong></li>
+              <li><strong>Перед любой капельницей с глюкозой:</strong> сначала ввести <strong>тиамин (витамин B1) 200–500 мг в/в</strong> (защита от острой энцефалопатии Вернике и ЖКТ-бери-бери).</li>
+              <li><strong>Стоп-лист препаратов:</strong> опиоиды/трамадол, М-холиноблокаторы/трициклики, таблетки XR/SR/EC, сиропы с сорбитолом/ПЭГ, вальпроаты, фторхинолоны.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prev / Next Screen Pager -->
+      <div class="pager-row">
+        <button id="prevScreenBtn" type="button" class="pager-btn">← Предыдущий</button>
+        <button id="nextScreenBtn" type="button" class="pager-btn primary">Следующий экран →</button>
+      </div>
+
+      <!-- Safety Note -->
+      <footer class="footer-note">
+        <strong>Важно:</strong> этот автономный мобильный файл основан на проверенных документах и 221 научном источнике базы <code>SafeAndrew 2.0</code>, работает на телефоне без интернета и создан для понятной подготовки к приёму врача, а не для самолечения.
+      </footer>
+    </main>
+  </div>
+
+  <!-- Fixed Bottom Smartphone Navigation Bar -->
+  <nav class="bottom-nav" aria-label="Нижнее меню разделов">
+    <div class="bottom-nav-inner">
+      <button type="button" data-nav="body" class="bnav-btn active">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M12 8v8m-5 4l5-4 5 4M6 12h12"/></svg>
+        <span>1. Нервы</span>
+      </button>
+      <button type="button" data-nav="water" class="bnav-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+        <span>2. Вода</span>
+      </button>
+      <button type="button" data-nav="blindspots" class="bnav-btn">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>3. Анализы</span>
+      </button>
+      <button type="button" data-nav="meds" class="bnav-btn">
+        <svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-35 12 12)"/><line x1="9.5" y1="9.5" x2="14.5" y2="14.5"/></svg>
+        <span>4. Таблетки</span>
+      </button>
+      <button type="button" data-nav="rehab" class="bnav-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-3 7 3M4 14h4M16 14h4"/></svg>
+        <span>5. Баланс</span>
+      </button>
+      <button type="button" data-nav="plan" class="bnav-btn">
+        <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>6. План</span>
+      </button>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      var tabOrder = ['body', 'water', 'blindspots', 'meds', 'rehab', 'plan'];
+
+      var state = {
+        doctorMode: false,
+        largeFont: false,
+        activeTab: 'body',
+        bodyMode: 'piezo',
+        drinkMode: 'water',
+        mgFixed: false,
+        blindKey: 'dna',
+        xrayOn: true,
+        pillMode: 'xr',
+        trafficFilter: 'all',
+        lightOn: true,
+        trained: false,
+        vibro: false,
+        ergoSub: 'hands',
+        erOpen: false,
+        checkedSteps: {}
+      };
+
+      try {
+        var stSteps = localStorage.getItem('safeandrew_v2_steps');
+        if (stSteps) state.checkedSteps = JSON.parse(stSteps) || {};
+        var stFont = localStorage.getItem('safeandrew_v2_large_font');
+        if (stFont === '1') {
+          state.largeFont = true;
+          document.documentElement.classList.add('large-font');
+        }
+      } catch (e) {}
+
+      function showToast(msg) {
+        var box = document.getElementById('toastBox');
+        if (!box) return;
+        box.textContent = msg;
+        box.classList.add('show');
+        if (window._mToastTimer) clearTimeout(window._mToastTimer);
+        window._mToastTimer = setTimeout(function () {
+          box.classList.remove('show');
+        }, 2400);
+      }
+
+      function copySafe(text, msg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(msg);
+          }).catch(function () {
+            legacyCopy(text, msg);
+          });
+        } else {
+          legacyCopy(text, msg);
+        }
+      }
+
+      function legacyCopy(text, msg) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(msg);
+        } catch (e) {
+          showToast('Не удалось скопировать');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function syncGlobalToggles() {
+        var fBtn = document.getElementById('fontToggleBtn');
+        if (state.largeFont) {
+          document.documentElement.classList.add('large-font');
+          fBtn.classList.add('active');
+          fBtn.textContent = 'Шрифт А✓';
+        } else {
+          document.documentElement.classList.remove('large-font');
+          fBtn.classList.remove('active');
+          fBtn.textContent = 'Шрифт А+';
+        }
+
+        var bPlain = document.getElementById('btnPlainMode');
+        var bDoc = document.getElementById('btnDocMode');
+        if (state.doctorMode) {
+          bPlain.className = 'mode-btn';
+          bDoc.className = 'mode-btn active-doc';
+        } else {
+          bPlain.className = 'mode-btn active';
+          bDoc.className = 'mode-btn';
+        }
+
+        var docs = document.querySelectorAll('.doc-only');
+        for (var i = 0; i < docs.length; i++) {
+          if (state.doctorMode) docs[i].classList.remove('hidden');
+          else docs[i].classList.add('hidden');
+        }
+      }
+
+      // ==================== SCREEN 1: BODY & ARCHIVE ====================
+      var bodyModes = {
+        piezo: {
+          tone: '',
+          badgeClass: 'badge',
+          badge: 'Открытие нобелевской группы (Cell, 2023)',
+          title: 'Почему онемение стоп и вялая кишка идут из одного места',
+          text: 'У позвоночника сидят нервные «узлы-станции» (DRG). От каждой станции один провод идёт к стопам и кистям рук, второй поднимается вверх по спинному мозгу (эта полоска и засветилась на МРТ шеи в феврале 2026 г.!), а третий провод с датчиком растяжения PIEZO2 идёт прямо к кишечнику. Когда станции страдают, кишка теряет датчик растяжения и двигает пищу вяло.',
+          analogy: 'Как один электрощиток на площадке: перегорел один модуль — и разом погасли лампочка на лестнице (полоска МРТ), домофон (чувствительность стоп в темноте) и датчик трубы (моторика кишки).',
+          doc: 'Servin-Vences & Patapoutian (Cell, 2023, PMC10501318): PIEZO2+ нейроны DRG напрямую регулируют транзит ЖКТ. Вторичная дегенерация центральных аксонов DRG даёт T2-сигнал задних канатиков C1–Th2 (Lauria 2000; Bao 2013).',
+          wireColor: '#e11d48',
+          pillBg: '#ffe4e6',
+          pillTextCol: '#9f1239',
+          pillLabel: 'Мостик: датчик PIEZO2 сбит'
+        },
+        immune: {
+          tone: 'tone-violet',
+          badgeClass: 'badge violet',
+          badge: 'Французский центр MaRDi (130 взрослых с CIPO)',
+          title: 'У узлов спины и узлов кишки нет «защитного забора»',
+          text: 'Головной мозг закрыт от крови плотным барьером (поэтому МРТ головы чистая). А узлы у позвоночника и нервные сплетения в стенке пищевода и кишки открыты для антител из крови. Во Франции у 44% взрослых с таким иммунным воспалением нервов кишки болезнь начиналась именно с ахалазии пищевода — точь-в-точь как у Вас в январе 2018 года!',
+          analogy: 'Мозг стоит за крепостной стеной, а узлы спины и стенки кишки — в открытом поле, поэтому сбившийся иммунитет задевает именно их.',
+          doc: 'Ta & Joly 2026 (MaRDi, n=130): 44% воспалительных висцеральных нейропатий дебютируют с ахалазии/мегаэзофагуса; выход генетики у взрослых — 58% (65/112). Нужен anti-AGO1 CBA + биопсия малой слюнной железы губы.',
+          wireColor: '#7c3aed',
+          pillBg: '#f3e8ff',
+          pillTextCol: '#5b21b6',
+          pillLabel: 'Оба узла открыты антителам!'
+        },
+        archive: {
+          tone: 'tone-green',
+          badgeClass: 'badge green',
+          badge: 'Главный шанс без операций · Япония и Франция',
+          title: 'Кусочки тонкой кишки УЖЕ лежат в архиве больницы (2022–2024)',
+          text: 'После операций на илеостоме в 2022–2024 гг. удалённые края кишки залили в парафиновые блоки — больницы обязаны хранить их годами. Обычная окраска в 82% случаев CIPO пишет «норма» и ничего не замечает! Но 5 специальных окрасок этих готовых кубиков покажут без единого разреза: есть ли иммунная атака, целы ли клетки ритма Кахаля и нет ли амилоида в сосудах.',
+          analogy: 'Снимок уже сделан 2 года назад — нужно просто забрать плёнку из архива и проявить её правильным реактивом.',
+          doc: 'MHLW Nanbyo 99 (2024): рутинная H&E нормальна у 82% CIPO; cine-MRI оценивает сократимость неинвазивно (17,1% vs 73,0% в норме, Ohkubo 2013). ТЗ на FFPE: HuC/D, CD3/CD8, CD117/ANO1, α-SMA + Congo Red 8–10 мкм с submucosa (100% выявляемость в тонкой кишке, Niu & Ding 2025).',
+          wireColor: '#059669',
+          pillBg: '#ecfdf5',
+          pillTextCol: '#065f46',
+          pillLabel: 'Ответ уже ждёт в архиве!'
+        },
+        normal: {
+          tone: 'tone-green',
+          badgeClass: 'badge green',
+          badge: 'Как работает в норме',
+          title: 'Станции мгновенно держат равновесие и помогают волне кишки',
+          text: 'В здоровом теле узлы DRG каждую долю секунды сообщают мозгу положение стоп даже с закрытыми глазами в душе, точно дозируют усилие пальцев и помогают пищеводу и тонкой кишке плавно двигать пищу.',
+          analogy: 'Все провода целы: можно стоять в темноте не шатаясь, а кишка работает без вздутия и застоя.',
+          doc: 'Сохранны SNAP рук и ног, чистые задние канатики спинного мозга (как на МРТ от 11.03.2020 до появления полосы 04.02.2026) и сократимость петель тонкой кишки ~73% на cine-MRI.',
+          wireColor: '#059669',
+          pillBg: '#ecfdf5',
+          pillTextCol: '#065f46',
+          pillLabel: 'Все сигналы идут свободно ✓'
+        },
+        cord: {
+          tone: 'tone-amber',
+          badgeClass: 'badge amber',
+          badge: 'Полоска на МРТ шеи от 04.02.2026',
+          title: '«Фуникулярный миелоз» на МРТ — это далеко не только витамин B12!',
+          text: 'В 2020 году МРТ спинного мозга была чистой, а в феврале 2026-го появилась светлая полоска сзади. По привычке врачи думают только про витамин B12. Но точно такую же полоску дают само отмирание верхних веточек от больных узлов DRG и скрытая нехватка жирорастворимого витамина E при илеостоме — даже при идеальном B12 и меди!',
+          analogy: 'Если повредился корень дерева (узел у позвоночника), засыхает и верхняя ветка вдоль ствола (задний канатик на МРТ).',
+          doc: 'Lauria 2000; Bao 2013 (3D MEDIC видит очаги у 8/9 против 5/9 на обычном T2); Jung 2019 (PMC6738987 — миелопатия задних канатиков от дефицита витамина E при тонкокишечном стазе и нормальном B12/Cu).',
+          wireColor: '#d97706',
+          pillBg: '#fef3c7',
+          pillTextCol: '#92400e',
+          pillLabel: 'След от узлов DRG вверх к шее'
+        }
+      };
+
+      function renderBody(key) {
+        state.bodyMode = key;
+        var d = bodyModes[key] || bodyModes.piezo;
+        var card = document.getElementById('mBodyExplainCard');
+        card.className = 'explain-box ' + d.tone;
+        var bdg = document.getElementById('mBodyBadge');
+        bdg.className = d.badgeClass;
+        bdg.textContent = d.badge;
+        document.getElementById('mBodyTitle').textContent = d.title;
+        document.getElementById('mBodyText').textContent = d.text;
+        document.getElementById('mBodyAnalogy').textContent = d.analogy;
+        document.getElementById('mBodyDoc').textContent = d.doc;
+
+        document.getElementById('mBridgeWire').setAttribute('stroke', d.wireColor);
+        document.getElementById('mBridgePill').setAttribute('fill', d.pillBg);
+        document.getElementById('mBridgePill').setAttribute('stroke', d.wireColor);
+        var lbl = document.getElementById('mBridgeLabel');
+        lbl.setAttribute('fill', d.pillTextCol);
+        lbl.textContent = d.pillLabel;
+        document.getElementById('mWireLimbs').setAttribute('stroke', key === 'normal' ? '#059669' : '#ef4444');
+        document.getElementById('mDorsalBar').setAttribute('fill', key === 'normal' ? '#38bdf8' : '#f59e0b');
+        document.getElementById('mArchiveRect').setAttribute('stroke-width', key === 'archive' ? '4.5' : '2.5');
+
+        var btns = document.querySelectorAll('.bmode-btn');
+        for (var i = 0; i < btns.length; i++) {
+          var bk = btns[i].getAttribute('data-bmode');
+          btns[i].className = 'chip-btn bmode-btn' + (bk === key ? ' active-blue' : '');
+        }
+      }
+
+      // ==================== SCREEN 2: WATER & SALT ====================
+      function renderWater() {
+        var dm = state.drinkMode;
+        var glass = document.getElementById('mwGlass');
+        var gTitle = document.getElementById('mwGlassTitle');
+        var gS1 = document.getElementById('mwGlassSub1');
+        var gS2 = document.getElementById('mwGlassSub2');
+        var bagLvl = document.getElementById('mwBagLevel');
+        var bagSt = document.getElementById('mwBagStatus');
+        var bagSub = document.getElementById('mwBagSub');
+        var flowLn = document.getElementById('mwFlowLine');
+        var flowPl = document.getElementById('mwFlowPill');
+        var flowTx = document.getElementById('mwFlowText');
+        var bBox = document.getElementById('mwBloodBox');
+        var bHead = document.getElementById('mwBloodHead');
+        var bBig = document.getElementById('mwBloodBig');
+        var bD1 = document.getElementById('mwBloodDesc1');
+        var bD2 = document.getElementById('mwBloodDesc2');
+        var kCard = document.getElementById('mwKidneyCard');
+        var aldo = document.getElementById('mwAldo');
+        var u1 = document.getElementById('mwUrine1');
+        var u2 = document.getElementById('mwUrine2');
+
+        var expBox = document.getElementById('mWaterExplainBox');
+        var expBdg = document.getElementById('mWaterBadge');
+        var expTit = document.getElementById('mWaterTitle');
+        var expBod = document.getElementById('mWaterBody');
+
+        if (dm === 'water') {
+          glass.setAttribute('fill', '#bae6fd');
+          gTitle.textContent = 'Пресная вода / чай';
+          gS1.textContent = 'Вытягивает соль';
+          gS2.textContent = 'из крови в мешок!';
+          gS1.setAttribute('fill', '#e11d48');
+          gS2.setAttribute('fill', '#e11d48');
+          bagLvl.setAttribute('y', '84');
+          bagLvl.setAttribute('height', '50');
+          bagLvl.setAttribute('fill', '#fda4af');
+          bagSt.textContent = 'СБРОС РАСТЁТ ↑';
+          bagSub.textContent = 'соль вымывается наружу';
+          flowLn.setAttribute('d', 'M 180 188 L 180 154');
+          flowLn.setAttribute('stroke', '#e11d48');
+          flowPl.setAttribute('fill', '#ffe4e6');
+          flowPl.setAttribute('stroke', '#e11d48');
+          flowTx.setAttribute('fill', '#be123c');
+          flowTx.textContent = '↑ Соль уходит из крови в мешок';
+          bBox.setAttribute('fill', '#fff1f2');
+          bBox.setAttribute('stroke', '#fda4af');
+          bHead.setAttribute('fill', '#881337');
+          bHead.textContent = 'ШАГ 2. КРОВЬ ГУСТЕЕТ КАК ВЫКИПЕВШИЙ СУП';
+          bBig.setAttribute('fill', '#be123c');
+          bBig.textContent = 'Ваш Na⁺: 146,94* и 146,35*';
+          bD1.setAttribute('fill', '#9f1239');
+          bD2.setAttribute('fill', '#9f1239');
+          bD1.textContent = 'Это иллюзия «пересола» из-за нехватки воды';
+          bD2.textContent = 'в сосудах (альбумин тоже сгущён — 50,1*!)';
+          kCard.setAttribute('fill', '#fef3c7');
+          aldo.textContent = 'Альдостерон ↑↑';
+          u1.textContent = 'В моче Na < 20 (сухо!)';
+          u2.textContent = 'Калий летит в мочу ↓';
+          u2.setAttribute('fill', '#e11d48');
+
+          expBox.className = 'explain-box tone-red';
+          expBdg.className = 'badge red';
+          expBdg.textContent = 'Ловушка пресной воды при илеостоме';
+          expTit.textContent = 'Почему нельзя «заливать» высокий натрий 146 простой водой';
+          expBod.textContent = 'При отключённой толстой кишке стома теряет много соли. Кровь слегка густеет, поэтому натрий в анализе вены кажется высоким (146,94 и 146,35). Если пить много простой воды или чая без соли и глюкозы, вода в тонкой кишке работает как пылесос — тянет соль из крови в стомный мешок и сушит ещё сильнее!';
+        } else if (dm === 'sweet') {
+          glass.setAttribute('fill', '#fde68a');
+          gTitle.textContent = 'Сок / Сироп';
+          gS1.textContent = 'Сахар и сорбитол';
+          gS2.textContent = 'тянут поток воды!';
+          gS1.setAttribute('fill', '#b45309');
+          gS2.setAttribute('fill', '#b45309');
+          bagLvl.setAttribute('y', '72');
+          bagLvl.setAttribute('height', '62');
+          bagLvl.setAttribute('fill', '#fb7185');
+          bagSt.textContent = 'ПОТОП В МЕШОК ↑↑';
+          bagSub.textContent = 'резкая потеря жидкости';
+          flowLn.setAttribute('d', 'M 180 188 L 180 154');
+          flowLn.setAttribute('stroke', '#e11d48');
+          flowPl.setAttribute('fill', '#fef3c7');
+          flowPl.setAttribute('stroke', '#d97706');
+          flowTx.setAttribute('fill', '#92400e');
+          flowTx.textContent = '↑↑ Вода хлещет из сосудов в кишку';
+          bBox.setAttribute('fill', '#fff1f2');
+          bBox.setAttribute('stroke', '#fb7185');
+          bHead.setAttribute('fill', '#881337');
+          bHead.textContent = 'ШАГ 2. РЕЗКИЙ УДАР ПО ОБЪЁМУ КРОВИ';
+          bBig.setAttribute('fill', '#be123c');
+          bBig.textContent = 'Слабость, жажда и удар по почкам';
+          bD1.setAttribute('fill', '#9f1239');
+          bD2.setAttribute('fill', '#9f1239');
+          bD1.textContent = 'Сорбитол в аптечных сиропах и сладкие соки';
+          bD2.textContent = 'действуют при стоме как сильное слабительное';
+          kCard.setAttribute('fill', '#fee2e2');
+          aldo.textContent = 'Тревога почек ↑↑↑';
+          u1.textContent = 'Мочи мало, Na → 0';
+          u2.textContent = 'Теряются калий и магний!';
+          u2.setAttribute('fill', '#be123c');
+
+          expBox.className = 'explain-box tone-amber';
+          expBdg.className = 'badge amber';
+          expBdg.textContent = 'Опасность сладких соков и сиропов';
+          expTit.textContent = 'Почему сладкие напитки и жидкие сиропы мгновенно наполняют мешок';
+          expBod.textContent = 'Концентрированный сахар, соки и особенно аптечные жидкие лекарства с подсластителями (сорбитол, маннитол, ксилитол, ПЭГ) перетягивают воду из крови в просвет кишки, вызывая резкий водянистый сброс.';
+        } else {
+          glass.setAttribute('fill', '#a7f3d0');
+          gTitle.textContent = 'Раствор St Mark\'s';
+          gS1.textContent = 'Глюкоза + соль';
+          gS2.textContent = 'открывают вход!';
+          gS1.setAttribute('fill', '#065f46');
+          gS2.setAttribute('fill', '#065f46');
+          bagLvl.setAttribute('y', '108');
+          bagLvl.setAttribute('height', '26');
+          bagLvl.setAttribute('fill', '#6ee7b7');
+          bagSt.textContent = 'СБРОС ТИХИЙ ↓';
+          bagSub.textContent = 'вода ушла в кровь вовремя';
+          flowLn.setAttribute('d', 'M 180 154 L 180 188');
+          flowLn.setAttribute('stroke', '#059669');
+          flowPl.setAttribute('fill', '#d1fae5');
+          flowPl.setAttribute('stroke', '#059669');
+          flowTx.setAttribute('fill', '#065f46');
+          flowTx.textContent = '↓ Вода и соль всасываются В КРОВЬ';
+          bBox.setAttribute('fill', '#ecfdf5');
+          bBox.setAttribute('stroke', '#6ee7b7');
+          bHead.setAttribute('fill', '#065f46');
+          bHead.textContent = 'ШАГ 2. КРОВЬ НАПИЛАСЬ — СГУЩЕНИЕ УШЛО';
+          bBig.setAttribute('fill', '#047857');
+          bBig.textContent = 'Объём крови и давление в норме ✓';
+          bD1.setAttribute('fill', '#065f46');
+          bD2.setAttribute('fill', '#065f46');
+          bD1.textContent = 'Молекула глюкозы «за руку» заводит соль';
+          bD2.textContent = 'и воду в кровь в самом начале тонкой кишки';
+          kCard.setAttribute('fill', '#ecfdf5');
+          aldo.textContent = 'Почка спокойна ✓';
+          u1.textContent = 'В моче Na > 20 (норма)';
+          u2.textContent = 'Калий сохранён в крови!';
+          u2.setAttribute('fill', '#047857');
+
+          expBox.className = 'explain-box tone-green';
+          expBdg.className = 'badge green';
+          expBdg.textContent = 'Изотоническое питьё — золотой стандарт';
+          expTit.textContent = 'Как «двойной ключ» глюкозы и соли поит организм без разгона стомы';
+          expBod.textContent = 'В стенке начала тонкой кишки есть ворота SGLT1: они открываются только тогда, когда молекула глюкозы и молекула натрия подходят вместе — и сразу втягивают воду в сосуды, уменьшая объём в мешке и снимая слабость.';
+        }
+
+        var mgCard = document.getElementById('mwMgCard');
+        var vPill = document.getElementById('mwValvePill');
+        var vLbl = document.getElementById('mwValveLbl');
+        var mS1 = document.getElementById('mwMgSub1');
+        var mS2 = document.getElementById('mwMgSub2');
+        var mBtn = document.getElementById('mToggleMgBtn');
+
+        if (state.mgFixed) {
+          mgCard.setAttribute('fill', '#ecfdf5');
+          mgCard.setAttribute('stroke', '#059669');
+          vPill.setAttribute('fill', '#059669');
+          vLbl.textContent = 'ЗАКРЫТ ✓';
+          mS1.setAttribute('fill', '#065f46');
+          mS2.setAttribute('fill', '#065f46');
+          mS1.textContent = 'Магний в норме →';
+          mS2.textContent = 'калий держится!';
+          mBtn.className = 'action-btn dark';
+          mBtn.textContent = 'Показать, что бывает при нехватке Магния';
+        } else {
+          mgCard.setAttribute('fill', '#fff1f2');
+          mgCard.setAttribute('stroke', '#e11d48');
+          vPill.setAttribute('fill', '#e11d48');
+          vLbl.textContent = 'ОТКРЫТ!';
+          mS1.setAttribute('fill', '#9f1239');
+          mS2.setAttribute('fill', '#9f1239');
+          mS1.textContent = 'Мало магния →';
+          mS2.textContent = 'калий утекает!';
+          mBtn.className = 'action-btn green';
+          mBtn.textContent = 'Нажмите: добавить Магний и закрыть утечку калия';
+        }
+
+        var dBtns = document.querySelectorAll('.drink-btn');
+        for (var i = 0; i < dBtns.length; i++) {
+          var k = dBtns[i].getAttribute('data-drink');
+          var cls = 'chip-btn drink-btn';
+          if (k === dm) {
+            cls += (k === 'ors') ? ' active-green' : (k === 'sweet' ? ' active-amber' : ' active-red');
+          }
+          dBtns[i].className = cls;
+        }
+      }
+
+      // ==================== SCREEN 3: BLIND SPOTS X-RAY (PORTRAIT 360px SVGs) ====================
+      var blindMeta = {
+        dna: {
+          badge: 'Слепая зона №1 · «Серые страницы» книги ДНК',
+          title: 'Почему тест гена TTR (2018) и даже обычный экзом пропускают RFC1 и LIG3',
+          text: 'Представьте книгу из 100 страниц. Обычный дорогой генетический анализ («экзом») читает только 2 белые страницы, а 98 серых страниц между ними пролистывает! А именно на серых страницах нашли две главные поломки взрослых: повтор гена RFC1 (причина 34% всех хронических сенсорных атаксий!) и скрытую вставку гена LIG3 (точная копия митохондриальной болезни кишки и нервов при нормальном тимидине крови).',
+          fix: 'Прицельный тест крови RP-PCR на повтор гена RFC1 + чтение всей книги ДНК целиком — полный геном (WGS + митохондриальная ДНК).',
+          doc: 'Currò 2021 / Tang 2026: интронная экспансия (AAGGG)exp в RFC1 = 34% идиопатических SNN (0% на WES). Bonora / Invernizzi 2021 (PMC8536928): глубокий интронный вариант LIG3 c.1611+209G>A при нормальном тимидине.'
+        },
+        polg: {
+          badge: 'Слепая зона №2 · Нормальный лактат 9,85 (31.10.2026)',
+          title: 'Почему идеальная молочная кислота НЕ исключила митохондриальный ген POLG',
+          text: 'В Вашем октябрьском анализе СИТИЛАБ №715142700 все 28 органических кислот и лактат (9,85) в норме. Но исследование 2026 года показало: у 15 из 20 (75%!) взрослых больных с доказанной поломкой гена POLG (шаткость + проблемы с глотанием и кишкой около 28 лет) лактат в покое совершенно нормален! Зато новый белок-сигнал крови GDF15 видит болезнь у 87,5%.',
+          fix: 'Сдать кровь на митохондриальный маркер GDF15 и проверить ген POLG (вместе с RRM2B и TYMP) в полном геноме WGS.',
+          doc: 'Bermejo-Guerrero 2026 (PMC12978145): при взрослом POLG (дебют 28,4 г.) лактат покоя нормален у 75,0% (15/20), тогда как чувствительность плазменного GDF15 = 87,5%.'
+        },
+        amyloid: {
+          badge: 'Слепая зона №3 · Иммунофиксация крови (17.09.2026)',
+          title: 'Одиночная иммунофиксация — это крупное сито, сквозь которое проходят AL и 100% AA',
+          text: 'Амилоидоз — это белковая «накипь» в мелких сосудах нервов и кишки. Сентябрьская иммунофиксация сыворотки (SIFE) проверила только крупные комки. По стандарту гематологов 2026 года без анализа на «свободные лёгкие цепи» (sFLC) и суточной мочи мимо сита проходят 25% AL-амилоидоза и 100% воспалительного AA-амилоидоза (при многолетнем повышенном СРБ 10–24, как у Вас!).',
+          fix: 'Досдать кровь на свободные лёгкие цепи (sFLC) + белок SAA и суточную мочу, плюс покрасить Конго красным архивный блок тонкой кишки и малую слюнную железу губы.',
+          doc: 'Kukreti & Mustafa (ASH 2026, PMC13425172): триада SIFE + sFLC (шкала iStopMM) + 24-ч UIFE. Niu & Ding 2025 (191 биоптат): в тонкой кишке 100% выявляемость амилоида при захвате сосудов submucosa (Congo Red 8–10 мкм).'
+        },
+        ago1: {
+          badge: 'Слепая зона №4 · Живой 3D-тест антител',
+          title: 'Объёмный замок anti-AGO1 против 38,7% ложных тревог одиночного anti-FGFR3',
+          text: 'Новое антитело anti-AGO1 объясняет часть «загадочных» поражений узлов DRG (особенно с онемением на лице, как у Вас справа в 2026 г.) и даёт в 3,4 раза лучший ответ на лечение иммуноглобулином! Но на плоской тест-полоске белок расплющен и у 65% больных невидим — нужен живой клеточный тест (CBA). А популярный коммерческий anti-FGFR3 без пустой контрольной лунки врёт в 38,7% случаев.',
+          fix: 'Искать клеточный тест (CBA) на anti-AGO1 + референсный anti-Hu, и не назначать тяжёлый иммуноглобулин по одиночному коммерческому FGFR3.',
+          doc: 'Do 2021; Moritz 2023 (PMC10112859, N=823): anti-AGO1 (12,9% SNN, 64,7% конформационные -> 0% на блоте, ответ на IVIg 54% vs 16%). Appeltshauser 2025: 38,7% ложноположительных в одиночном anti-FGFR3 ELISA; РКИ Gibbons 2023: IVIg = плацебо.'
+        }
+      };
+
+      function renderBlind() {
+        var k = state.blindKey;
+        var xr = state.xrayOn;
+        var m = blindMeta[k];
+
+        document.getElementById('mBlindBadge').textContent = m.badge;
+        document.getElementById('mBlindTitle').textContent = m.title;
+        document.getElementById('mBlindText').textContent = m.text;
+        document.getElementById('mBlindFix').textContent = m.fix;
+        document.getElementById('mBlindDoc').textContent = m.doc;
+
+        var xBtn = document.getElementById('mXrayToggleBtn');
+        if (xr) {
+          xBtn.className = 'action-btn violet';
+          xBtn.textContent = 'Рентген ВКЛЮЧЁН: видно слепую зону (нажмите сравнить)';
+        } else {
+          xBtn.className = 'action-btn dark';
+          xBtn.textContent = 'Рентген ВЫКЛЮЧЕН: как выглядит обычный бланк';
+        }
+
+        var bBtns = document.querySelectorAll('.blind-btn');
+        for (var i = 0; i < bBtns.length; i++) {
+          var bk = bBtns[i].getAttribute('data-blind');
+          bBtns[i].className = 'chip-btn blind-btn' + (bk === k ? ' active-violet' : '');
+        }
+
+        var svg = '';
+        if (k === 'dna') {
+          svg = '<svg viewBox="0 0 360 320">' +
+            '<text x="180" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="#e2e8f0">' +
+              (xr ? 'РЕНТГЕН КНИГИ ДНК (98% серых страниц)' : 'ОБЫЧНЫЙ ЭКЗОМ: читает лишь 2% книги') +
+            '</text>' +
+            '<rect x="18" y="40" width="324" height="48" rx="12" fill="#f8fafc" stroke="#38bdf8" stroke-width="2.5"/>' +
+            '<text x="180" y="69" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">Белая страница 1 (Экзон): ЧИСТО ✓</text>' +
+            '<rect x="18" y="98" width="324" height="152" rx="14" fill="' + (xr ? '#3b0764' : '#1e293b') + '" stroke="' + (xr ? '#c084fc' : '#475569') + '" stroke-width="2.5" stroke-dasharray="7 5"/>' +
+            (xr
+              ? '<text x="180" y="122" text-anchor="middle" font-size="12" font-weight="800" fill="#e9d5ff">СКРЫТАЯ ЗОНА ИНТРОНОВ (НЕВИДИМА ЭКЗОМУ):</text>' +
+                '<rect x="32" y="132" width="296" height="50" rx="10" fill="#581c87" stroke="#f0abfc" stroke-width="1.8"/>' +
+                '<text x="180" y="154" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">Повтор RFC1 (34% всех атаксий!)</text>' +
+                '<text x="180" y="172" text-anchor="middle" font-size="11" fill="#f5d0fe">Ловится только тестом RP-PCR</text>' +
+                '<rect x="32" y="190" width="296" height="50" rx="10" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.8"/>' +
+                '<text x="180" y="212" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">Глубокая вставка гена LIG3</text>' +
+                '<text x="180" y="230" text-anchor="middle" font-size="11" fill="#ddd6fe">Тимидин в норме! Видна только на WGS</text>'
+              : '<text x="180" y="168" text-anchor="middle" font-size="14" font-weight="800" fill="#94a3b8">98 серых страниц перелистнули</text>' +
+                '<text x="180" y="192" text-anchor="middle" font-size="12" fill="#64748b">не глядя («патологии не найдено»)</text>') +
+            '<rect x="18" y="260" width="324" height="48" rx="12" fill="#f8fafc" stroke="#38bdf8" stroke-width="2.5"/>' +
+            '<text x="180" y="289" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">Белая страница 2 (Экзон): ЧИСТО ✓</text>' +
+          '</svg>';
+        } else if (k === 'polg') {
+          var dots = '';
+          for (var p = 0; p < 20; p++) {
+            var col = p % 5;
+            var row = Math.floor(p / 5);
+            var cx = 44 + col * 68;
+            var cy = 78 + row * 54;
+            var cFill = !xr ? (p < 15 ? '#22c55e' : '#f59e0b') : (p < 17 ? '#f43f5e' : '#64748b');
+            dots += '<circle cx="' + cx + '" cy="' + cy + '" r="19" fill="' + cFill + '"/>' +
+              '<text x="' + cx + '" y="' + (cy + 5) + '" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">' + (p + 1) + '</text>';
+          }
+          svg = '<svg viewBox="0 0 360 335">' +
+            '<text x="180" y="22" text-anchor="middle" font-size="13" font-weight="800" fill="#f8fafc">' +
+              (xr ? 'БЕЛОК GDF15: видит 17–18 из 20 (87,5%)' : 'ЛАКТАТ ПОКОЯ: 15 из 20 больных ЗЕЛЁНЫЕ!') +
+            '</text>' +
+            '<text x="180" y="42" text-anchor="middle" font-size="11.5" fill="#94a3b8">20 взрослых с доказанной болезнью гена POLG:</text>' +
+            dots +
+            '<rect x="16" y="276" width="328" height="48" rx="12" fill="#1e293b" stroke="#475569"/>' +
+            '<text x="180" y="297" text-anchor="middle" font-size="12" font-weight="800" fill="#fbbf24">' +
+              (xr ? 'Красные = пойманы анализом крови на GDF15!' : 'Зелёные (75%) = лактат в норме, как Ваши 9,85!') +
+            '</text>' +
+            '<text x="180" y="315" text-anchor="middle" font-size="11" fill="#cbd5e1">Вывод: нормальный лактат НЕ исключает POLG</text>' +
+          '</svg>';
+        } else if (k === 'amyloid') {
+          svg = '<svg viewBox="0 0 360 320">' +
+            '<text x="180" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="#f8fafc">' +
+              (xr ? 'РЕНТГЕН: что проскочило сквозь сито SIFE' : 'БЛАНК ОТ 17.09.2026: над ситом чисто') +
+            '</text>' +
+            '<text x="180" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#38bdf8">Крупное сито SIFE (крупных М-комков нет ✓)</text>' +
+            '<rect x="24" y="76" width="312" height="22" rx="8" fill="#334155" stroke="#94a3b8" stroke-width="2"/>' +
+            '<line x1="86" y1="76" x2="86" y2="98" stroke="#e2e8f0" stroke-width="3"/>' +
+            '<line x1="148" y1="76" x2="148" y2="98" stroke="#e2e8f0" stroke-width="3"/>' +
+            '<line x1="210" y1="76" x2="210" y2="98" stroke="#e2e8f0" stroke-width="3"/>' +
+            '<line x1="272" y1="76" x2="272" y2="98" stroke="#e2e8f0" stroke-width="3"/>' +
+            (xr
+              ? '<rect x="24" y="116" width="148" height="118" rx="12" fill="#4c0519" stroke="#fb7185" stroke-width="2"/>' +
+                '<circle cx="76" cy="148" r="12" fill="#fb7185"/><circle cx="116" cy="154" r="9" fill="#fb7185"/>' +
+                '<text x="98" y="186" text-anchor="middle" font-size="12" font-weight="800" fill="#fecdd3">25% AL-амилоида</text>' +
+                '<text x="98" y="205" text-anchor="middle" font-size="11" fill="#fda4af">нужны sFLC крови</text>' +
+                '<text x="98" y="221" text-anchor="middle" font-size="11" fill="#fda4af">+ суточная моча</text>' +
+
+                '<rect x="188" y="116" width="148" height="118" rx="12" fill="#451a03" stroke="#fbbf24" stroke-width="2"/>' +
+                '<path d="M 235 135 Q 252 155 235 172 M 268 135 Q 285 155 268 172" stroke="#fbbf24" stroke-width="4" fill="none"/>' +
+                '<text x="262" y="186" text-anchor="middle" font-size="12" font-weight="800" fill="#fde68a">100% AA-амилоида</text>' +
+                '<text x="262" y="205" text-anchor="middle" font-size="11" fill="#fcd34d">от долгого СРБ 10–24</text>' +
+                '<text x="262" y="221" text-anchor="middle" font-size="11" fill="#fcd34d">(SIFE его не видит!)</text>' +
+
+                '<rect x="24" y="248" width="312" height="56" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="2"/>' +
+                '<text x="180" y="272" text-anchor="middle" font-size="12" font-weight="800" fill="#ecfdf5">+ Конго красный на архив тонкой кишки</text>' +
+                '<text x="180" y="291" text-anchor="middle" font-size="11" fill="#a7f3d0">(в сосудах подслизистой кишки точность 100%!)</text>'
+              : '<text x="180" y="180" text-anchor="middle" font-size="14" font-weight="800" fill="#4ade80">Кажется, что под ситом пусто</text>' +
+                '<text x="180" y="204" text-anchor="middle" font-size="12" fill="#94a3b8">(на самом деле мелкие нити не проверялись)</text>') +
+          '</svg>';
+        } else {
+          svg = '<svg viewBox="0 0 360 330">' +
+            '<rect x="16" y="14" width="328" height="142" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>' +
+            '<text x="180" y="38" text-anchor="middle" font-size="13" font-weight="800" fill="#7dd3fc">1. Полезная мишень: anti-AGO1</text>' +
+            (xr
+              ? '<rect x="52" y="50" width="256" height="46" rx="12" fill="#0284c7"/>' +
+                '<text x="180" y="71" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">Живая 3D-клетка (метод CBA)</text>' +
+                '<text x="180" y="88" text-anchor="middle" font-size="11" fill="#e0f2fe">видит все 100% объёмного замка!</text>' +
+                '<text x="180" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#4ade80">Успех иммуноглобулина 54% (в 3,4 раза выше!)</text>' +
+                '<text x="180" y="140" text-anchor="middle" font-size="11" fill="#cbd5e1">На плоской полоске 64,7% больных пропускаются</text>'
+              : '<line x1="60" y1="82" x2="300" y2="82" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>' +
+                '<text x="180" y="114" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f87171">На обычной тест-полоске белок расплющен:</text>' +
+                '<text x="180" y="134" text-anchor="middle" font-size="11.5" fill="#94a3b8">даёт ложный «минус» у большинства больных</text>') +
+
+            '<rect x="16" y="172" width="328" height="142" rx="14" fill="#1e293b" stroke="#fb7185" stroke-width="2"/>' +
+            '<text x="180" y="196" text-anchor="middle" font-size="13" font-weight="800" fill="#fda4af">2. Ловушка: коммерческий anti-FGFR3</text>' +
+            '<rect x="38" y="210" width="284" height="28" rx="8" fill="#334155"/>' +
+            '<rect x="38" y="210" width="' + (xr ? '112' : '32') + '" height="28" rx="8" fill="#f43f5e"/>' +
+            '<text x="180" y="262" text-anchor="middle" font-size="13" font-weight="800" fill="#fecdd3">' +
+              (xr ? '38,7% ЛОЖНЫХ СРАБАТЫВАНИЙ!' : 'На бланке горит «положительно»') +
+            '</text>' +
+            '<text x="180" y="283" text-anchor="middle" font-size="11.5" fill="#cbd5e1">' +
+              (xr ? 'В строгом испытании 2023 г. капельницы' : 'Без пустой контрольной лунки липнет') +
+            '</text>' +
+            '<text x="180" y="300" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fbbf24">' +
+              (xr ? 'иммуноглобулина по нему = пустышка-плацебо!' : 'обычный воспалительный фон сыворотки') +
+            '</text>' +
+          '</svg>';
+        }
+
+        document.getElementById('mBlindSvgStage').innerHTML = svg;
+      }
+
+      // ==================== SCREEN 4: PILLS, B1 & TRAFFIC LIGHT ====================
+      var pillMeta = {
+        xr: {
+          tone: 'tone-red',
+          bClass: 'badge red',
+          badge: '86,9% ошибок приходятся на илеостому',
+          title: 'Панцирь таблеток «Ретард / XR / SR / EC» не успевает раствориться',
+          desc: 'Такие таблетки рассчитаны на 12–24 часа пути вместе с толстой кишкой. При илеостоме трасса короткая: 32% пациентов находят их прямо в стомном мешке целыми! Лекарство не лечит и уходит впустую.',
+          doc: 'Remane & Bertsche 2025 (PMC12065682); Berger & Langebrake 2024: исключить монолитные XR/SR/ER и EC-таблетки; у габапентина насыщение проксимального окна LAT1 роняет всасывание с 60% до 33%.'
+        },
+        syrup: {
+          tone: 'tone-amber',
+          bClass: 'badge amber',
+          badge: 'Ловушка детских сиропов',
+          title: 'Аптечные сиропы с сорбитолом вызывают водяной срыв по стоме',
+          desc: 'В жидкие лекарства почти всегда кладут подсластители сорбитол, маннитол, ксилитол или макрогол (ПЭГ). В тонкой кишке они тянут на себя воду из сосудов и резко переполняют мешок.',
+          doc: 'Berger & Langebrake 2024; Harbaugh 2026: обязательная проверка эксципиентов жидких форм на сахарные спирты и ПЭГ.'
+        },
+        ir: {
+          tone: 'tone-green',
+          bClass: 'badge green',
+          badge: 'Правильная форма при илеостоме',
+          title: 'Быстрые таблетки (IR) и пластыри на кожу попадают точно в цель',
+          desc: 'Обычные таблетки немедленного действия (IR) и рассыпающиеся микрогранулы всасываются в самом начале тонкой кишки до выхода в стому. А обезболивающие пластыри на кожу (лидокаин 5%, капсаицин 8%) вообще обходят кишку стороной — 0% вреда ЖКТ и 0% шаткости!',
+          doc: 'Soliman et al. NeuPSIG 2025 (313 РКИ): пластырь лидокаина 5% (NNH=178), капсаицин 8% (NNH=1129), внутрикожный ботулотоксин А (NNT=2,7), M1-rTMS (NNT=4,2).'
+        },
+        b1: {
+          tone: '',
+          bClass: 'badge',
+          badge: 'Открытие 2025 года · Витамин B1 и СИБР',
+          title: 'Метронидазол + бактерии СИБР портят витамин B1, а рифаксимин любит еду',
+          desc: 'Запаса витамина B1 хватает всего на 2–3 недели, а без него нервы кишки не делают топливо движения — ацетилхолин («ЖКТ-бери-бери»). Бактерии СИБР склеивают метронидазол с B1 в токсичную обманку для чувствительных нервов! Зато рифаксимин в кровь не идёт, а вместе с едой и желчью работает в 70–120 раз сильнее.',
+          doc: 'Overton & Bunik 2025 (PMC12014454); Daneman 2021; Darkoh 2010 (PMC2934964 — растворимость рифаксимина в желчных кислотах выше в 70–120 раз; проверять цельнокровный ThDP по ESPEN).'
+        }
+      };
+
+      function renderPills() {
+        var m = state.pillMode;
+        var inf = pillMeta[m];
+
+        document.getElementById('mPillExplainBox').className = 'explain-box ' + inf.tone;
+        var b = document.getElementById('mPillBadge');
+        b.className = inf.bClass;
+        b.textContent = inf.badge;
+        document.getElementById('mPillTitle').textContent = inf.title;
+        document.getElementById('mPillDesc').textContent = inf.desc;
+        document.getElementById('mPillDoc').textContent = inf.doc;
+
+        var pBtns = document.querySelectorAll('.pill-btn');
+        for (var i = 0; i < pBtns.length; i++) {
+          var pk = pBtns[i].getAttribute('data-pill');
+          var cls = 'chip-btn pill-btn';
+          if (pk === m) {
+            cls += (pk === 'ir') ? ' active-green' : (pk === 'b1' ? ' active-blue' : (pk === 'syrup' ? ' active-amber' : ' active-red'));
+          }
+          pBtns[i].className = cls;
+        }
+
+        var svg = '';
+        if (m === 'xr') {
+          svg = '<svg viewBox="0 0 360 250">' +
+            '<text x="180" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="#881337">ТАБЛЕТКА XR / EC ПРОЛЕТАЕТ ТРАССУ ЦЕЛОЙ</text>' +
+            '<rect x="16" y="44" width="328" height="66" rx="33" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>' +
+            '<path d="M 38 77 L 322 77" stroke="#e11d48" stroke-width="4" class="anim-flow"/>' +
+            '<rect x="130" y="59" width="96" height="36" rx="18" fill="#e11d48" stroke="#881337" stroke-width="2"/>' +
+            '<text x="178" y="82" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">XR / Ретард</text>' +
+            '<rect x="34" y="132" width="292" height="102" rx="16" fill="#fff1f2" stroke="#e11d48" stroke-width="2.5"/>' +
+            '<text x="180" y="158" text-anchor="middle" font-size="13" font-weight="800" fill="#881337">Выпала в стомный мешок целой!</text>' +
+            '<text x="180" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#be123c">32% пациентов находят капсулу в мешке:</text>' +
+            '<text x="180" y="202" text-anchor="middle" font-size="12" fill="#9f1239">в кровь лекарство почти не попало</text>' +
+          '</svg>';
+        } else if (m === 'syrup') {
+          svg = '<svg viewBox="0 0 360 250">' +
+            '<text x="180" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e">СИРОП С СОРБИТОЛОМ / ПЭГ = МАГНИТ ВОДЫ</text>' +
+            '<rect x="16" y="44" width="328" height="66" rx="33" fill="#fde68a" stroke="#d97706" stroke-width="2.5"/>' +
+            '<text x="180" y="82" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">Сорбитол вытягивает воду в кишку ↑↑</text>' +
+            '<rect x="34" y="132" width="292" height="102" rx="16" fill="#ffe4e6" stroke="#e11d48" stroke-width="2.5"/>' +
+            '<rect x="40" y="166" width="280" height="62" rx="12" fill="#fb7185"/>' +
+            '<text x="180" y="156" text-anchor="middle" font-size="13" font-weight="800" fill="#881337">Мешок мгновенно переполнен!</text>' +
+            '<text x="180" y="202" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">Потеря воды, соли и самого лекарства</text>' +
+          '</svg>';
+        } else if (m === 'ir') {
+          svg = '<svg viewBox="0 0 360 250">' +
+            '<text x="180" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">БЫСТРАЯ ТАБЛЕТКА (IR) И ПЛАСТЫРЬ НА КОЖУ</text>' +
+            '<rect x="16" y="42" width="328" height="62" rx="31" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>' +
+            '<circle cx="72" cy="73" r="15" fill="#10b981"/><circle cx="108" cy="65" r="7" fill="#10b981"/><circle cx="116" cy="82" r="6" fill="#10b981"/>' +
+            '<text x="228" y="78" text-anchor="middle" font-size="12.5" font-weight="800" fill="#065f46">Распалась за минуты ✓</text>' +
+            '<rect x="16" y="122" width="158" height="112" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2"/>' +
+            '<text x="95" y="156" text-anchor="middle" font-size="12.5" font-weight="800" fill="#065f46">100% в кровь</text>' +
+            '<text x="95" y="178" text-anchor="middle" font-size="11.5" fill="#047857">в самом начале</text>' +
+            '<text x="95" y="196" text-anchor="middle" font-size="11.5" fill="#047857">тонкой кишки!</text>' +
+            '<rect x="186" y="122" width="158" height="112" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+            '<text x="265" y="156" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0c4a6e">Пластырь 5% / 8%</text>' +
+            '<text x="265" y="178" text-anchor="middle" font-size="11.5" fill="#0369a1">идёт через кожу:</text>' +
+            '<text x="265" y="196" text-anchor="middle" font-size="11.5" font-weight="800" fill="#075985">0% удара по кишке!</text>' +
+          '</svg>';
+        } else {
+          svg = '<svg viewBox="0 0 360 264">' +
+            '<rect x="14" y="12" width="332" height="112" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>' +
+            '<text x="180" y="35" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9f1239">ОПАСНО: Метронидазол + бактерии СИБР</text>' +
+            '<text x="180" y="64" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">[Витамин B1] + [Метронидазол] = Яд-обманка</text>' +
+            '<text x="180" y="88" text-anchor="middle" font-size="11.5" fill="#881337">Бактерии склеивают их: кишка остаётся</text>' +
+            '<text x="180" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#881337">без ацетилхолина + страдают нервы стоп!</text>' +
+
+            '<rect x="14" y="138" width="332" height="114" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>' +
+            '<text x="180" y="162" text-anchor="middle" font-size="12.5" font-weight="800" fill="#065f46">БЕЗОПАСНО НЕРВАМ: Рифаксимин + Еда (желчь)</text>' +
+            '<text x="180" y="191" text-anchor="middle" font-size="13.5" font-weight="800" fill="#047857">В желчи работает в 70–120 раз активнее!</text>' +
+            '<text x="180" y="214" text-anchor="middle" font-size="11.5" fill="#065f46">Не всасывается в кровь, не портит B1</text>' +
+            '<text x="180" y="232" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">и не бьёт по чувствительным узлам</text>' +
+          '</svg>';
+        }
+        document.getElementById('mPillSvgStage').innerHTML = svg;
+      }
+
+      var trafficData = [
+        { z: 'green', badge: 'ЗЕЛЁНЫЙ', area: 'Боль в стопах/кистях', name: 'Пластыри Лидокаин 5% и Капсаицин 8%', txt: 'Работают через кожу: 0% торможения кишки, 0% шаткости, не зависят от длины кишки.' },
+        { z: 'green', badge: 'ЗЕЛЁНЫЙ', area: 'Боль на 3 месяца', name: 'Ботулотоксин А (в кожу) и стимуляция M1-rTMS', txt: 'Лидеры мирового обзора 2025 г. вообще без ежедневного глотания таблеток.' },
+        { z: 'green', badge: 'ЗЕЛЁНЫЙ', area: 'Тревога + желудок', name: 'Буспирон (таблетки IR) и КПТ-И для сна', txt: 'Не шатает ночью и на +62% помогает желудку принимать пищу без тошноты.' },
+        { z: 'green', badge: 'ЗЕЛЁНЫЙ', area: 'Движение кишки', name: 'Прукалоприд / Пиридостигмин (строго после КТ!)', txt: 'Запускают волну тонкой кишки, но только когда исключена механическая спайка.' },
+        { z: 'yellow', badge: 'ЖЁЛТЫЙ', area: 'Боль + тревога', name: 'Дулоксетин (пеллеты) / Венлафаксин IR', txt: 'Не тормозят кишку как старые препараты, но нельзя брать формы XR и надо смотреть за мешком.' },
+        { z: 'yellow', badge: 'ЖЁЛТЫЙ', area: 'Нервная боль', name: 'Прегабалин лучше Габапентина, но шатает (14%)', txt: 'Габапентин плохо успевает всосаться до стомы; прегабалин усваивается на 90%, но требует осторожности с балансом.' },
+        { z: 'red', badge: 'КРАСНЫЙ', area: 'Строгий запрет!', name: 'Опиоиды и Трамадол', txt: 'Останавливают тонкую кишку вплоть до картины непроходимости.' },
+        { z: 'red', badge: 'КРАСНЫЙ', area: 'Строгий запрет!', name: 'Амитриптилин и холинолитики', txt: 'Выключают моторику кишки, сушат рот и резко роняют давление стоя.' },
+        { z: 'red', badge: 'КРАСНЫЙ', area: 'Падения и удар по нервам!', name: 'Ночные снотворные, Фторхинолоны, долгий Метронидазол', txt: 'Снотворные ведут к падениям ночью по пути к стоме, а фторхинолоны токсичны для нервов.' }
+      ];
+
+      function renderTraffic() {
+        var f = state.trafficFilter;
+        var html = '';
+        for (var i = 0; i < trafficData.length; i++) {
+          var t = trafficData[i];
+          if (f !== 'all' && t.z !== f) continue;
+          html += '<div class="tl-item ' + t.z + '">' +
+            '<div class="tl-top">' +
+              '<span class="tl-tag ' + t.z + '">' + t.badge + '</span>' +
+              '<span style="font-size:0.74rem; font-weight:700; color:#475569;">' + t.area + '</span>' +
+            '</div>' +
+            '<div style="font-size:0.9rem; font-weight:800; margin-bottom:3px;">' + t.name + '</div>' +
+            '<div style="font-size:0.82rem; color:#1e293b;">' + t.txt + '</div>' +
+          '</div>';
+        }
+        document.getElementById('mTrafficList').innerHTML = html;
+
+        var btns = document.querySelectorAll('.tl-btn');
+        for (var j = 0; j < btns.length; j++) {
+          var tk = btns[j].getAttribute('data-tl');
+          var cls = 'chip-btn center tl-btn';
+          if (tk === f) {
+            cls += (tk === 'green') ? ' active-green' : (tk === 'yellow' ? ' active-amber' : (tk === 'red' ? ' active-red' : ' active-blue'));
+          }
+          btns[j].className = cls;
+        }
+      }
+
+      // ==================== SCREEN 5: BALANCE, HANDS & HERNIA (PORTRAIT SVGs) ====================
+      function renderBalance() {
+        var score = 15;
+        var col = '#e11d48';
+        var head = 'ОПАСНОСТЬ ПАДЕНИЯ В ТЕМНОТЕ!';
+        var sec = 'Ромберг+ (опора потеряна)';
+        var msg = '';
+
+        if (state.lightOn) {
+          score = 42;
+          col = '#d97706';
+          head = 'СТОИТЕ ЗА СЧЁТ ГЛАЗ';
+          sec = '10 сек на сложной опоре';
+          msg = 'Со светом глаза заменяют отключённые датчики стоп. ';
+          if (state.trained) {
+            score += 38;
+            col = '#059669';
+            head = 'УВЕРЕННЫЙ БАЛАНС СО СВЕТОМ ✓';
+            sec = '30 сек стойки (рост в 3 раза!)';
+            msg += '<strong>Тренировки 3 раза в неделю утраивают устойчивость</strong> с открытыми глазами (с 10 до 30 сек в РКИ Kneis 2019)! ';
+          } else {
+            msg += 'Включите «+ Тренировки 3 р/нед», чтобы увидеть, как мозг утраивает опору на зрение. ';
+          }
+          if (state.vibro) {
+            score = Math.min(96, score + 14);
+            col = '#059669';
+            msg += 'Вибро-пояс снижает риск падений ещё на <strong>43%</strong>.';
+          }
+        } else {
+          score = state.vibro ? 45 : 14;
+          col = state.vibro ? '#d97706' : '#e11d48';
+          head = state.vibro ? 'ВИБРАЦИЯ СТРАХУЕТ, НО НУЖЕН СВЕТ' : 'ТЕМНОТА / ДУШ: РИСК ПАДЕНИЯ!';
+          sec = state.vibro ? 'Частичная вибро-подсказка' : 'Зрение выключено (2–3 сек)';
+          msg = state.trained
+            ? '<strong>Главный секрет:</strong> даже после лучших тренировок в темноте или с закрытыми глазами в душе баланс НЕ возвращается (p = 0,717), потому что мозг учится опираться именно на глаза! Стул для душа и ночник с датчиком у пола обязательны.'
+            : 'В темноте выключается главная живая опора — глаза. Мыться в душе сидя и поставить авто-ночник по пути к стоме — железное правило защиты.';
+        }
+
+        var lBtn = document.getElementById('mLightBtn');
+        if (state.lightOn) {
+          lBtn.className = 'chip-btn active-amber';
+          lBtn.innerHTML = '<span>Свет ВКЛЮЧЁН (глаза видят)</span><span>Выключить →</span>';
+        } else {
+          lBtn.className = 'chip-btn active-violet';
+          lBtn.innerHTML = '<span>ТЕМНОТА / Глаза закрыты в душе</span><span>Включить свет →</span>';
+        }
+        document.getElementById('mTrainBtn').className = 'chip-btn center' + (state.trained ? ' active-green' : '');
+        document.getElementById('mVibroBtn').className = 'chip-btn center' + (state.vibro ? ' active-blue' : '');
+
+        var tilt = state.lightOn ? (state.trained ? 0 : 6) : (state.vibro ? 9 : 19);
+        var bg = state.lightOn ? '#fefce8' : '#0f172a';
+        var ink = state.lightOn ? '#0f172a' : '#f8fafc';
+        var barW = Math.round(score * 3.0);
+
+        var svg = '<svg viewBox="0 0 360 250">' +
+          '<rect x="6" y="6" width="348" height="238" rx="16" fill="' + bg + '" stroke="#cbd5e1" stroke-width="2"/>' +
+          '<text x="180" y="30" text-anchor="middle" font-size="13" font-weight="800" fill="' + col + '">' + head + '</text>' +
+          '<line x1="40" y1="176" x2="185" y2="176" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>' +
+          '<g transform="rotate(' + tilt + ' 112 176)">' +
+            '<circle cx="112" cy="74" r="15" fill="' + col + '"/>' +
+            '<line x1="112" y1="89" x2="112" y2="138" stroke="' + col + '" stroke-width="6" stroke-linecap="round"/>' +
+            '<line x1="84" y1="110" x2="140" y2="110" stroke="' + col + '" stroke-width="5" stroke-linecap="round"/>' +
+            '<line x1="112" y1="138" x2="96" y2="175" stroke="' + col + '" stroke-width="5" stroke-linecap="round"/>' +
+            '<line x1="112" y1="138" x2="128" y2="175" stroke="' + col + '" stroke-width="5" stroke-linecap="round"/>' +
+            (state.vibro ? '<rect x="98" y="118" width="28" height="10" rx="5" fill="#0284c7"/>' : '') +
+          '</g>' +
+          '<text x="196" y="76" font-size="12" font-weight="700" fill="' + ink + '">1. Стопы: нет чутья</text>' +
+          '<text x="196" y="102" font-size="12" font-weight="800" fill="' + (state.lightOn ? '#16a34a' : '#ef4444') + '">2. Глаза: ' + (state.lightOn ? 'ДЕРЖАТ ✓' : 'ТЕМНО ✕') + '</text>' +
+          '<text x="196" y="128" font-size="12" font-weight="800" fill="' + (state.trained ? '#16a34a' : '#64748b') + '">3. Тренировка: ' + (state.trained ? '×3 РАЗА' : 'нет') + '</text>' +
+          '<text x="196" y="154" font-size="12" font-weight="800" fill="' + (state.vibro ? '#0284c7' : '#64748b') + '">4. Вибрация: ' + (state.vibro ? '−43% риск' : 'нет') + '</text>' +
+          '<rect x="30" y="198" width="300" height="26" rx="13" fill="#cbd5e1"/>' +
+          '<rect x="30" y="198" width="' + barW + '" height="26" rx="13" fill="' + col + '"/>' +
+          '<text x="180" y="216" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">' + sec + '</text>' +
+        '</svg>';
+
+        document.getElementById('mBalanceSvgStage').innerHTML = svg;
+        document.getElementById('mBalanceText').innerHTML = msg;
+      }
+
+      function renderErgo() {
+        var sub = state.ergoSub;
+        document.getElementById('mSubHands').className = 'chip-btn center' + (sub === 'hands' ? ' active-blue' : '');
+        document.getElementById('mSubHernia').className = 'chip-btn center' + (sub === 'hernia' ? ' active-blue' : '');
+
+        if (sub === 'hands') {
+          document.getElementById('mErgoSvgStage').innerHTML =
+            '<svg viewBox="0 0 360 250">' +
+              '<rect x="12" y="10" width="336" height="106" rx="14" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>' +
+              '<text x="180" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9f1239">НЕУДОБНО: Щипок кончиками (−28,6% силы)</text>' +
+              '<path d="M 122 86 Q 158 52 178 72" fill="none" stroke="#e11d48" stroke-width="9" stroke-linecap="round"/>' +
+              '<path d="M 238 86 Q 202 52 182 72" fill="none" stroke="#e11d48" stroke-width="9" stroke-linecap="round"/>' +
+              '<circle cx="180" cy="72" r="6" fill="#f59e0b"/>' +
+              '<text x="180" y="104" text-anchor="middle" font-size="11.5" fill="#881337">Мелкий язычок выскальзывает без чутья подушечек</text>' +
+
+              '<rect x="12" y="130" width="336" height="110" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.5"/>' +
+              '<text x="180" y="154" text-anchor="middle" font-size="12.5" font-weight="800" fill="#065f46">НАДЁЖНО: Боковой хват «как ключ» + ЩЕЛЧОК</text>' +
+              '<rect x="126" y="182" width="108" height="20" rx="10" fill="#059669"/>' +
+              '<path d="M 114 166 L 176 182" fill="none" stroke="#047857" stroke-width="11" stroke-linecap="round"/>' +
+              '<rect x="164" y="170" width="46" height="10" rx="4" fill="#fbbf24"/>' +
+              '<text x="180" y="224" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">Сидя + локти на стол + кольцо со слышимым щелчком!</text>' +
+            '</svg>';
+          document.getElementById('mErgoText').innerHTML =
+            '<strong>Как менять стому спокойно:</strong> сила самого кулака у Вас сохранна, подводит только чувствительность кончиков. Зажимайте язычок пластины <strong>большим пальцем к боковой стороне согнутого указательного (как дверной ключ)</strong>, опирайтесь локтями о стол перед зеркалом и используйте фланец со <strong>щелчком</strong> — уши проконтролируют замок вместо пальцев.';
+        } else {
+          document.getElementById('mErgoSvgStage').innerHTML =
+            '<svg viewBox="0 0 360 250">' +
+              '<rect x="12" y="10" width="336" height="106" rx="14" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>' +
+              '<text x="180" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9f1239">ЗАПРЕЩЕНО: Качать пресс и задерживать вдох</text>' +
+              '<ellipse cx="180" cy="70" rx="84" ry="22" fill="#fecdd3" stroke="#e11d48" stroke-width="2.5"/>' +
+              '<circle cx="222" cy="52" r="14" fill="#fb7185" stroke="#be123c" stroke-width="2"/>' +
+              '<text x="180" y="104" text-anchor="middle" font-size="11.5" font-weight="700" fill="#be123c">Риск парастомальной грыжи 32–50% от натуживания!</text>' +
+
+              '<rect x="12" y="130" width="336" height="110" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.5"/>' +
+              '<text x="180" y="154" text-anchor="middle" font-size="12.5" font-weight="800" fill="#065f46">БЕЗОПАСНО: Выдох лёжа + цельный мягкий пояс</text>' +
+              '<ellipse cx="180" cy="188" rx="86" ry="20" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>' +
+              '<rect x="108" y="172" width="144" height="32" rx="10" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="6 4"/>' +
+              '<text x="180" y="226" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">Втягивать живот только на выдохе + пояс без дырки</text>' +
+            '</svg>';
+          document.getElementById('mErgoText').innerHTML =
+            '<strong>Защита живота (Larsen 2025):</strong> никаких классических скручиваний и подъёма двух прямых ног. Надевайте лёжа <strong>цельный эластичный пояс без жёсткого пластикового кольца</strong>. Стоп-сигналы для отдыха: головокружение стоя, сброс по стоме больше 1,5 л/сут или схваткообразная боль.';
+        }
+      }
+
+      // ==================== SCREEN 6: 5-STEP PLAN ====================
+      var stepsData = [
+        {
+          id: 'step1',
+          num: 'Шаг 1 · Без операций',
+          title: 'Забрать из архива больницы парафиновые блоки кишки (2022–2024) на 5 спец-окрасок',
+          plain: 'Ткань тонкой кишки уже лежит в архиве. Её пересмотр проверит разом иммунное воспаление узлов, клетки ритма Кахаля и сосудистый амилоидоз.',
+          doc: 'Полнослойные блоки FFPE подвздошной кишки: ИГХ HuC/D, PGP9.5, CD3/CD8, CD117 + ANO1, α-SMA + десмин + Congo Red 8–10 мкм с сосудами submucosa.'
+        },
+        {
+          id: 'step2',
+          num: 'Шаг 2 · Утренняя моча + железо',
+          title: 'Сдать разовую мочу на Натрий/Калий + кровь на Магний и восполнить железо',
+          plain: 'Покажет скрытую жажду стомы (почему натрий в крови 146+) и поможет врачу перевести Вас на раствор St Mark\'s и спокойно поднять ферритин (23,1).',
+          doc: 'Разовая утренняя моча U-Na и U-Na/K (цель U-Na > 20, U-Na/K > 1) + Mg²⁺ сыворотки; коррекция дефицита железа (ферритин 23,1 мкг/л, TSAT 18,2% при CRP 10,6).'
+        },
+        {
+          id: 'step3',
+          num: 'Шаг 3 · Точечная кровь и моча',
+          title: 'Проверить клеточный витамин B1, витамин E с липидами, белок GDF15 и лёгкие цепи',
+          plain: 'Закрывает сразу «ЖКТ-бери-бери», причину полоски на МРТ шеи, 87,5% взрослого гена POLG и слепую зону сентябрьской иммунофиксации.',
+          doc: 'Цельнокровный ThDP (HPLC); токоферол + ХС + ТГ + PIVKA-II; плазменный GDF15; sFLC (каппа/лямбда) + 24-ч UIFE + SAA.'
+        },
+        {
+          id: 'step4',
+          num: 'Шаг 4 · Полная генетика',
+          title: 'Сдать прицельный тест RP-PCR на ген RFC1 и полный геном (WGS)',
+          plain: 'Читает те самые «серые страницы» книги ДНК, где прячется треть всех сенсорных атаксий взрослых и скрытые гены кишки (LIG3, POLG, TYMP).',
+          doc: 'Flanking + трёхпраймерный RP-PCR на интрон 2 RFC1 + полногеномное секвенирование WGS + мтДНК (CNV + глубокий сплайсинг LIG3).'
+        },
+        {
+          id: 'step5',
+          num: 'Шаг 5 · Иммунитет + слюнная железа',
+          title: 'Живой тест anti-AGO1 (CBA) и крошечная биопсия губы «2-в-1» (Шегрен + амилоидоз)',
+          plain: 'Ищет лечимую иммунную причину без ложных тревог коммерческих панелей.',
+          doc: 'Конформационный anti-AGO1 (CBA) + anti-Hu; проба Ширмера + биопсия малой слюнной железы губы (focus score >= 1 + Congo Red 8–10 мкм).'
+        }
+      ];
+
+      function renderSteps() {
+        var done = 0;
+        var html = '';
+        for (var i = 0; i < stepsData.length; i++) {
+          var s = stepsData[i];
+          var isOk = !!state.checkedSteps[s.id];
+          if (isOk) done++;
+          html += '<label class="step-card' + (isOk ? ' done' : '') + '">' +
+            '<input type="checkbox" data-sid="' + s.id + '" class="step-chk" ' + (isOk ? 'checked' : '') + ' />' +
+            '<div style="flex:1;">' +
+              '<span class="badge ' + (isOk ? 'green' : '') + '" style="margin-bottom:4px;">' + s.num + '</span>' +
+              '<div style="font-size:0.92rem; font-weight:800; margin-bottom:4px;">' + s.title + '</div>' +
+              '<div style="font-size:0.83rem; color:#334155;">' + s.plain + '</div>' +
+              '<div class="doctor-box doc-only' + (state.doctorMode ? '' : ' hidden') + '">' +
+                '<div class="doc-head">Для врача:</div>' + s.doc +
+              '</div>' +
+            '</div>' +
+          '</label>';
+        }
+        document.getElementById('mPlanList').innerHTML = html;
+        document.getElementById('mPlanCounter').textContent = done + ' из ' + stepsData.length;
+
+        var chks = document.querySelectorAll('.step-chk');
+        for (var c = 0; c < chks.length; c++) {
+          chks[c].addEventListener('change', function (e) {
+            var id = e.target.getAttribute('data-sid');
+            state.checkedSteps[id] = e.target.checked;
+            try { localStorage.setItem('safeandrew_v2_steps', JSON.stringify(state.checkedSteps)); } catch (err) {}
+            renderSteps();
+          });
+        }
+      }
+
+      // ==================== NAVIGATION ====================
+      function goTab(tabId) {
+        state.activeTab = tabId;
+        var screens = document.querySelectorAll('.app-screen');
+        for (var i = 0; i < screens.length; i++) {
+          if (screens[i].id === 'screen-' + tabId) screens[i].classList.remove('hidden');
+          else screens[i].classList.add('hidden');
+        }
+        var navs = document.querySelectorAll('.bnav-btn');
+        for (var j = 0; j < navs.length; j++) {
+          if (navs[j].getAttribute('data-nav') === tabId) navs[j].classList.add('active');
+          else navs[j].classList.remove('active');
+        }
+
+        var idx = tabOrder.indexOf(tabId);
+        var prevBtn = document.getElementById('prevScreenBtn');
+        var nextBtn = document.getElementById('nextScreenBtn');
+        prevBtn.disabled = idx <= 0;
+        prevBtn.style.opacity = idx <= 0 ? '0.45' : '1';
+        if (idx >= tabOrder.length - 1) {
+          nextBtn.textContent = 'В начало (Экран 1) ↺';
+        } else {
+          nextBtn.textContent = 'Следующий экран (' + (idx + 2) + '/6) →';
+        }
+        window.scrollTo(0, 0);
+      }
+
+      // ==================== BINDINGS ====================
+      document.getElementById('fontToggleBtn').addEventListener('click', function () {
+        state.largeFont = !state.largeFont;
+        try { localStorage.setItem('safeandrew_v2_large_font', state.largeFont ? '1' : '0'); } catch (e) {}
+        syncGlobalToggles();
+      });
+
+      document.getElementById('btnPlainMode').addEventListener('click', function () {
+        state.doctorMode = false;
+        syncGlobalToggles();
+      });
+
+      document.getElementById('btnDocMode').addEventListener('click', function () {
+        state.doctorMode = true;
+        syncGlobalToggles();
+      });
+
+      var navBtns = document.querySelectorAll('.bnav-btn');
+      for (var n = 0; n < navBtns.length; n++) {
+        navBtns[n].addEventListener('click', function (e) {
+          goTab(e.currentTarget.getAttribute('data-nav'));
+        });
+      }
+
+      document.getElementById('prevScreenBtn').addEventListener('click', function () {
+        var idx = tabOrder.indexOf(state.activeTab);
+        if (idx > 0) goTab(tabOrder[idx - 1]);
+      });
+
+      document.getElementById('nextScreenBtn').addEventListener('click', function () {
+        var idx = tabOrder.indexOf(state.activeTab);
+        if (idx < tabOrder.length - 1) goTab(tabOrder[idx + 1]);
+        else goTab(tabOrder[0]);
+      });
+
+      var bmBtns = document.querySelectorAll('.bmode-btn');
+      for (var b = 0; b < bmBtns.length; b++) {
+        bmBtns[b].addEventListener('click', function (e) {
+          renderBody(e.currentTarget.getAttribute('data-bmode'));
+        });
+      }
+
+      var taps = document.querySelectorAll('#screen-body .svg-tap');
+      var tapMap = { drg: 'piezo', limbs: 'piezo', cord: 'cord', esoph: 'immune', gut: 'immune', archive: 'archive' };
+      for (var tp = 0; tp < taps.length; tp++) {
+        taps[tp].addEventListener('click', function (e) {
+          var sp = e.currentTarget.getAttribute('data-spot');
+          renderBody(tapMap[sp] || 'piezo');
+        });
+      }
+
+      var drBtns = document.querySelectorAll('.drink-btn');
+      for (var d = 0; d < drBtns.length; d++) {
+        drBtns[d].addEventListener('click', function (e) {
+          state.drinkMode = e.currentTarget.getAttribute('data-drink');
+          renderWater();
+        });
+      }
+
+      document.getElementById('mToggleMgBtn').addEventListener('click', function () {
+        state.mgFixed = !state.mgFixed;
+        renderWater();
+      });
+      document.getElementById('mwMgTap').addEventListener('click', function () {
+        state.mgFixed = !state.mgFixed;
+        renderWater();
+      });
+
+      document.getElementById('mCopyOrsBtn').addEventListener('click', function () {
+        copySafe(
+          'Раствор регидратации госпиталя St Mark\'s при илеостоме (на 1 л кипячёной воды): 20 г порошка глюкозы (декстрозы) + 3,5 г поваренной соли + 2,5 г пищевой соды. Пить дробно малыми глотками в течение дня.',
+          'Рецепт St Mark\'s скопирован!'
+        );
+      });
+
+      var blBtns = document.querySelectorAll('.blind-btn');
+      for (var bl = 0; bl < blBtns.length; bl++) {
+        blBtns[bl].addEventListener('click', function (e) {
+          state.blindKey = e.currentTarget.getAttribute('data-blind');
+          state.xrayOn = true;
+          renderBlind();
+        });
+      }
+
+      document.getElementById('mXrayToggleBtn').addEventListener('click', function () {
+        state.xrayOn = !state.xrayOn;
+        renderBlind();
+      });
+
+      var plBtns = document.querySelectorAll('.pill-btn');
+      for (var pl = 0; pl < plBtns.length; pl++) {
+        plBtns[pl].addEventListener('click', function (e) {
+          state.pillMode = e.currentTarget.getAttribute('data-pill');
+          renderPills();
+        });
+      }
+
+      var tlBtns = document.querySelectorAll('.tl-btn');
+      for (var tl = 0; tl < tlBtns.length; tl++) {
+        tlBtns[tl].addEventListener('click', function (e) {
+          state.trafficFilter = e.currentTarget.getAttribute('data-tl');
+          renderTraffic();
+        });
+      }
+
+      document.getElementById('mLightBtn').addEventListener('click', function () {
+        state.lightOn = !state.lightOn;
+        renderBalance();
+      });
+      document.getElementById('mTrainBtn').addEventListener('click', function () {
+        state.trained = !state.trained;
+        renderBalance();
+      });
+      document.getElementById('mVibroBtn').addEventListener('click', function () {
+        state.vibro = !state.vibro;
+        renderBalance();
+      });
+      document.getElementById('mSubHands').addEventListener('click', function () {
+        state.ergoSub = 'hands';
+        renderErgo();
+      });
+      document.getElementById('mSubHernia').addEventListener('click', function () {
+        state.ergoSub = 'hernia';
+        renderErgo();
+      });
+
+      document.getElementById('mCopyPlanBtn').addEventListener('click', function () {
+        var out = ['План 5 шагов дообследования без операций (SafeAndrew 2.0):'];
+        for (var i = 0; i < stepsData.length; i++) {
+          out.push((i + 1) + ') ' + stepsData[i].title + ' — ' + stepsData[i].doc);
+        }
+        copySafe(out.join('\n'), 'Шпаргалка из 5 шагов скопирована!');
+      });
+
+      document.getElementById('mToggleErBtn').addEventListener('click', function () {
+        state.erOpen = !state.erOpen;
+        var body = document.getElementById('mErBody');
+        var btn = document.getElementById('mToggleErBtn');
+        if (state.erOpen) {
+          body.classList.remove('hidden');
+          btn.textContent = 'Свернуть';
+        } else {
+          body.classList.add('hidden');
+          btn.textContent = 'Развернуть';
+        }
+      });
+
+      // Boot all views
+      renderBody('piezo');
+      renderWater();
+      renderBlind();
+      renderPills();
+      renderTraffic();
+      renderBalance();
+      renderErgo();
+      renderSteps();
+      syncGlobalToggles();
+      goTab('body');
+    })();
+  </script>
+</body>
+</html>
