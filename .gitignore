@@ -6,3 +6,7 @@ Thumbs.db
 desktop.ini
 .obsidian/plugins/
 .obsidian/community-plugins.json
+__pycache__/
+*.py[cod]
+.workpack/
+
