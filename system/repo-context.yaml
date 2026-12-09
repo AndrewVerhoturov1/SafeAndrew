@@ -1,26 +1,77 @@
-schema_version: 1
+schema_version: 2
 project:
   name: SafeAndrew
+  version: "2.0"
   repository: AndrewVerhoturov1/SafeAndrew
   primary_branch: main
   vault: Obsidian
   human_language: ru
   visible_names_language: ru
   technical_ids_language: en
+architecture:
+  paradigm: dual-showcase-clinical-and-ai-knowledge-base
+  doctor_showcase:
+    description: Публичная врачебная витрина для очных консультаций и консилиумов (обзор за 3-5 минут с прямой верификацией по первичным бланкам)
+    hubs:
+      - README.md
+      - 10 Врачи и приёмы/README.md
+      - 01 Медицинская картина/Общая картина.md
+      - 01 Медицинская картина/Итоговое медицинское резюме.md
+      - 01 Медицинская картина/Хронология.md
+      - 01 Медицинская картина/Лабораторная динамика.md
+      - 02 Первичные документы/README.md
+  external_ai_showcase:
+    description: Витрина холодного старта для внешних и облачных ИИ-агентов (клинический профиль без домыслов, граф литературы и 10 предохранителей безопасности)
+    hubs:
+      - system/AI_AGENT_ENTRYPOINT.md
+      - 07 Научная база/evidence-index.json
+      - 07 Научная база/README.md
+      - AGENTS.md
+      - .agents/skills/SKILLS_INDEX.md
+  scientific_pipeline:
+    stage_1_sources_dir: 07 Научная база/Источники
+    stage_2_derived_dir: 07 Научная база/Производные
+    stage_3_topics_dir: 07 Научная база/Темы
+    machine_graph_index: 07 Научная база/evidence-index.json
+    validator_tool: tools/validate_vault.py
+    harvester_tool: tools/harvest_sources.py
+metrics:
+  as_of: 2026-12-09
+  primary_medical_document_cards: 86
+  medical_domains_count: 5
+  scientific_sources_total: 221
+  scientific_source_languages:
+    - en
+    - fr
+    - ja
+    - de
+  derived_russian_reviews_total: 221
+  topic_syntheses_total: 45
+  local_verified_sha256_originals: 150
+  pubmed_errata_and_comments_tracked: 27
+  agent_skills_target_contour: 8
 workflow:
   large_task_branch_pattern: feature/YYYYMMDD-short-kebab-slug
   user_notes_may_write_main: true
+  voice_food_stoma_capture_writes_main: true
   agent_large_changes_require_branch: true
   one_task_one_branch: true
 medical_policy:
   primary_documents_are_canonical: true
+  primary_documents_are_immutable: true
+  patient_reported_history_is_explicitly_labeled: true
   facts_and_hypotheses_are_separate: true
   medical_claims_require_sources: true
   uncertainty_must_be_explicit: true
+  diagnostic_blind_spots_must_be_explicit: true
   emergency_risk_must_be_highlighted: true
 entry_points:
+  - README.md
   - AGENTS.md
   - 00 Главная.md
+  - system/AI_AGENT_ENTRYPOINT.md
+  - 07 Научная база/evidence-index.json
+  - 10 Врачи и приёмы/README.md
   - system/medical-domains.yaml
   - .agents/skills/SKILLS_INDEX.md
-updated: 2026-07-28
+updated: 2026-12-09
